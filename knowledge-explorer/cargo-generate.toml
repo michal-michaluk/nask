@@ -1,0 +1,20 @@
+# The example is a fixed application (Pi Web) with no liquid placeholders —
+# copy every file verbatim. `exclude` in cargo-generate means "do not run
+# liquid substitution on these files" (JSX `style={{...}}` and binary assets
+# would otherwise break liquid parsing).
+[template]
+exclude = ["**/*"]
+
+# Build artifacts that must never land in a generated project (removed
+# post-generation). The committed tree is clean, but a dirty local checkout
+# may contain these.
+ignore = [
+  ".next/**",
+  "node_modules/**",
+  "out/**",
+  "build/**",
+  "coverage/**",
+  "*.tsbuildinfo",
+  "next-env.d.ts",
+  ".factory/**",
+]

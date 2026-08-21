@@ -1,0 +1,61 @@
+{
+  "models": {
+    "deepseek:deepseek-v4-flash": "DeepSeek V4 Flash",
+    "deepseek:deepseek-v4-pro": "DeepSeek V4 Pro",
+    "opencode:claude-fable-5": "Claude Fable 5",
+    "opencode:claude-haiku-4-5": "Claude Haiku 4.5",
+    "opencode:claude-opus-4-5": "Claude Opus 4.5"
+  },
+  "modelList": [
+    {
+      "id": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "provider": "deepseek"
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "provider": "opencode"
+    }
+  ],
+  "defaultModel": {
+    "provider": "deepseek",
+    "modelId": "deepseek-v4-flash"
+  },
+  "thinkingLevels": {
+    "deepseek:deepseek-v4-flash": ["off", "low", "high", "max"],
+    "deepseek:deepseek-v4-pro": ["off", "high", "max"],
+    "opencode:claude-fable-5": ["minimal", "low", "medium", "high", "xhigh", "max"],
+    "opencode:claude-haiku-4-5": ["off", "minimal", "low", "medium", "high"],
+    "opencode:claude-opus-4-5": ["off", "minimal", "low", "medium", "high"]
+  },
+  "thinkingLevelMaps": {
+    "deepseek:deepseek-v4-flash": {
+      "minimal": null,
+      "low": "low",
+      "medium": null,
+      "high": "high",
+      "max": "max"
+    },
+    "deepseek:deepseek-v4-pro": {
+      "minimal": null,
+      "low": null,
+      "medium": null,
+      "high": "high",
+      "max": "max"
+    },
+    "opencode:claude-fable-5": {
+      "off": null,
+      "xhigh": "xhigh",
+      "max": "max"
+    },
+    "opencode:claude-opus-4-6": {
+      "max": "max"
+    },
+    "opencode:claude-opus-4-7": {
+      "xhigh": "xhigh",
+      "max": "max"
+    }
+  },
+  "thinkingLevelPins": {}
+}

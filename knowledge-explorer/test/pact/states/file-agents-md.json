@@ -1,0 +1,5 @@
+{
+  "path": "/Users/michal/workspace/bottega-ai-mind/AGENTS.md",
+  "content": "# AGENTS.md — fixture\n\nThis is the pact provider-verify fixture for the file viewer interaction.\nIt stands in for the real workspace AGENTS.md; no real file is read.\n\n- domain docs table (trimmed for the fixture)\n- nested repos gitlink auto-bump (fixture copy)\n",
+  "language": "markdown"
+}

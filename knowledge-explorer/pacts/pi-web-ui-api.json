@@ -1,0 +1,1333 @@
+{
+  "consumer": {
+    "name": "pi-web-ui"
+  },
+  "provider": {
+    "name": "pi-web-api"
+  },
+  "interactions": [
+    {
+      "description": "GET /api/agent/running",
+      "request": {
+        "method": "GET",
+        "path": "/api/agent/running"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "runningSessionIds": []
+        },
+        "matchingRules": {
+          "body": {
+            "$.runningSessionIds": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 0
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/files/Users/michal/workspace/bottega-ai-mind/AGENTS.md?type=read",
+      "request": {
+        "method": "GET",
+        "path": "/api/files/Users/michal/workspace/bottega-ai-mind/AGENTS.md",
+        "query": {
+          "type": [
+            "read"
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "content": "# AGENTS.md — bottega-ai-mind workspace\n\nnie wiem kiedy się to zapisuje, a kiedy nie.\n\n<br />\n\n## Domain docs\n\n| File                                    | When to read                                                         |\n| --------------------------------------- | -------------------------------------------------------------------- |\n| `skills/AGENTS.md`                      | read always when adding or improving skills                          |\n| `dotfiles/AGENTS.md`                    | read always when working on dotfiles — user or sandbox configuration |\n| `sandbox/AGENTS.md`                     | read always when working on sandbox image                            |\n| `blueprints/AGENTS.md`                  | read always when working on architecture blueprints                  |\n| `docs/harness-engine-knowledge-base.md` | read always when building opencode plugins (harness-engine)          |\n| `docs/specs/harness-engine-plugin.md`   | read always when implementing harness-engine plugin                  |\n\n<br />\n\n<br />\n\n## Nested repos — gitlink auto-bump\n\nEvery nested repo has a `post-commit` hook that, after each commit, bumps the gitlink\nin the nearest ancestor git repo — chained all the way up to this workspace root repo.\n\n```sh\n# example: commit in eval/eval-mbank/ automatically produces:\n#   eval/        chore: bump eval-mbank (...)\n#   <root repo>  chore: bump eval (...)\n```\n\n- Own repos (blueprints, dotfiles, eval, eval-mbank, eval-military, microsandbox, \n…[truncated by capture-contract (C3)]",
+          "language": "markdown",
+          "size": 2938
+        },
+        "matchingRules": {
+          "body": {
+            "$.content": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.language": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.size": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/home",
+      "request": {
+        "method": "GET",
+        "path": "/api/home"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "home": "/Users/michal"
+        },
+        "matchingRules": {
+          "body": {
+            "$.home": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/models?cwd=/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+      "request": {
+        "method": "GET",
+        "path": "/api/models",
+        "query": {
+          "cwd": [
+            "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example"
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "models": {
+            "deepseek:deepseek-v4-flash": "DeepSeek V4 Flash",
+            "deepseek:deepseek-v4-pro": "DeepSeek V4 Pro",
+            "opencode:claude-fable-5": "Claude Fable 5",
+            "opencode:claude-haiku-4-5": "Claude Haiku 4.5",
+            "opencode:claude-opus-4-5": "Claude Opus 4.5"
+          },
+          "modelList": [
+            {
+              "id": "big-pickle",
+              "name": "Big Pickle",
+              "provider": "opencode"
+            },
+            {
+              "id": "claude-fable-5",
+              "name": "Claude Fable 5",
+              "provider": "opencode"
+            },
+            {
+              "id": "claude-haiku-4-5",
+              "name": "Claude Haiku 4.5",
+              "provider": "opencode"
+            }
+          ],
+          "defaultModel": {
+            "provider": "deepseek",
+            "modelId": "deepseek-v4-flash"
+          },
+          "thinkingLevels": {
+            "deepseek:deepseek-v4-flash": [
+              "off",
+              "low",
+              "high",
+              "max"
+            ],
+            "deepseek:deepseek-v4-pro": [
+              "off",
+              "high",
+              "max"
+            ],
+            "opencode:claude-fable-5": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ],
+            "opencode:claude-haiku-4-5": [
+              "off",
+              "minimal",
+              "low",
+              "medium",
+              "high"
+            ],
+            "opencode:claude-opus-4-5": [
+              "off",
+              "minimal",
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "thinkingLevelMaps": {
+            "deepseek:deepseek-v4-flash": {
+              "minimal": null,
+              "low": "low",
+              "medium": null,
+              "high": "high",
+              "max": "max"
+            },
+            "deepseek:deepseek-v4-pro": {
+              "minimal": null,
+              "low": null,
+              "medium": null,
+              "high": "high",
+              "max": "max"
+            },
+            "opencode:claude-fable-5": {
+              "off": null,
+              "xhigh": "xhigh",
+              "max": "max"
+            },
+            "opencode:claude-opus-4-6": {
+              "max": "max"
+            },
+            "opencode:claude-opus-4-7": {
+              "xhigh": "xhigh",
+              "max": "max"
+            }
+          },
+          "thinkingLevelPins": {}
+        },
+        "matchingRules": {
+          "body": {
+            "$.models": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.modelList": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$.modelList[*].id": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.modelList[*].name": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.modelList[*].provider": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.defaultModel": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.thinkingLevels": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.thinkingLevelMaps": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.thinkingLevelPins": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/sessions",
+      "request": {
+        "method": "GET",
+        "path": "/api/sessions"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "sessions": [
+            {
+              "path": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-bottega-ai-mind--/2026-08-21T04-47-49-643Z_01a022a5-8b8b-7f97-ad01-c8988699b78b.jsonl",
+              "id": "01a022a5-8b8b-7f97-ad01-c8988699b78b",
+              "cwd": "/Users/michal/workspace/bottega-ai-mind",
+              "created": "2026-08-21T04:47:49.643Z",
+              "modified": "2026-08-21T05:12:09.922Z",
+              "messageCount": 236,
+              "firstMessage": "You are implementing T2 `capture-contract` of a quality-gates plan for the Pi Web example app. You WRITE CODE.\n\n**Goal:** generate a PACT contract file from REAL API responses of the running Pi Web app (Next.js 16, port 30141), plus response fixtures. The pact file will later (a) be verified against route handlers with mocked adapters, and (b) be served by a pact stub server for Storybook stories.\n\n**Source of truth (read first):** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md` — Phase 2 T2, \"PACT REST contract scope\", decisions C2 (pattern+example matchers for volatile fields) and C3 (one-time snapshot + manual distillation of oversized payloads), and the corrected G8 gate (bin is `pact`). Also read `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md` (never `next build` during dev).\n\n**Working dir:** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/` (node_modules installed incl. @pact-foundation/pact 17.1.2; dev server NOT running — you must start it).\n\n**Files you create (all committed):**\n1. `scripts/capture-contract.mjs` — Node script that:\n   - starts the Pi Web dev server (`npm run dev`, port 30141) as a child process, waits until `http://127.0.0.1:30141` returns 200 (timeout ~90s), \n   - curls (fetch) the REST scope endpoints listed in the spec: `GET /api/sessions`, then `GET /api/sessions/[id]` for 1–2 real ids from the response, `GET /api/files/[...path]` for a real path, `GET /api/models`, `GET /api/agent/running`, `GET /api/home`, `GET /api/skills`, `GET /api/worktrees`,\n   - writes `pacts/pi-web-ui-api.json` (Pact v3+ format: consumer \"pi-web-ui\", provider \"pi-web-api\", interactions with request/response per endpoint; consumer version metadata optional),\n   - **C2 — pattern+example**: for volatile fields (timestamps, ids, token counts, cost, modelId, provider names, running-state values) emit matchingRules with `like`/`eachLike` matchers while keeping the captured example values in the body. Apply matchers to: `timestamp`-like fields, any `id`/`sessionId`/`entryId`/`parentId`, numeric counters (tokens, cost, contextUsage), `modelId`/`provider` strings, and the `running` boolean (keep exact — it's stable), plus `eachLike` for arrays that vary in length (sessions list, messages).\n   - **C3 — distillation**: trim oversized payloads — sessions list to ≤3 entries, session detail messages to ≤2 entries, file content to a short snippet — while keeping shapes valid (comment the trimming in the script).\n   - kills the dev server child process on exit (finally block), prints a summary of captured endpoints + matcher count.\n2. `test/pact/fixtures/*.json` — raw captured responses (one file per endpoint) for review/debug.\n3. `scripts/assert-pact-scope.mjs` — Node assert script: loads `pacts/pi-web-ui-api.json`, asserts every endpoint from the spec list (sessions, sessions/[id], files/[...path], models, agent/running, home, skills, worktrees) has an interaction; asserts ≥1 `like`/`eachLike` matcher exists in matchingRules; exits 0/1.\n4. `package.json` script `\"pact:capture\": \"node scripts/capture-contract.mjs\"` (exists already from T1 — verify).\n\n**Do NOT touch:** components/, app/, lib/, .storybook/, other scripts. Do NOT run `next build`.\n\n**Contract:**\n- `node_modules/.bin/pact validate pacts/` exits 0 (this is the G8 gate).\n- `node scripts/assert-pact-scope.mjs` exits 0.\n- `pacts/` and `test/pact/fixtures/` are committed artifacts (not gitignored).\n- The dev server is reliably killed at the end (no orphan process on 30141).\n\n**Self-verify before finishing:** run `node scripts/capture-contract.mjs` end-to-end, then `node_modules/.bin/pact validate pacts/`, then `node scripts/assert-pact-scope.mjs`. If pact validate reports format issues, fix the emitted JSON. If the app takes long to boot, increase the readiness timeout. Note: if `GET /api/sessions` returns zero sessions, still write the interaction with an empty ar\n…[truncated by capture-contract (C3)]",
+              "transient": false,
+              "projectRoot": "/Users/michal/workspace/bottega-ai-mind",
+              "projectKey": "/Users/michal/workspace/bottega-ai-mind"
+            },
+            {
+              "path": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-bottega-ai-mind--/2026-08-21T04-59-10-343Z_01a022af-ee87-7c0e-82ac-914a6a6d8cc8.jsonl",
+              "id": "01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+              "cwd": "/Users/michal/workspace/bottega-ai-mind",
+              "created": "2026-08-21T04:59:10.343Z",
+              "modified": "2026-08-21T05:04:38.930Z",
+              "messageCount": 61,
+              "firstMessage": "Act as a code reviewer. First read the review skill at /Users/michal/.agents/skills/review/SKILL.md and follow its workflow.\n\nReview scope (folder): /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/ — pacts/pi-web-ui-api.json, test/pact/fixtures/, scripts/capture-contract.mjs, scripts/assert-pact-scope.mjs.\nFocus: **spec-coverage + contract correctness**.\n- Every endpoint from the spec REST scope is captured (sessions, sessions/[id], files/[...path], models, agent/running, home, skills, worktrees).\n- C2: volatile fields (timestamps, ids, token counts, cost, modelId, provider) use like/eachLike matchers with realistic example values — no exact volatile values that would break provider verification.\n- C3: payloads distilled to readable minimum (sessions ≤3, messages ≤2) without breaking shapes.\n- Pact file is valid v3+ format (`node_modules/.bin/pact validate pacts/` passes) — run it yourself to confirm.\n- The capture script reliably kills the dev server (no orphan on 30141).\n- Nothing outside the allowed scope was modified.\nReference the spec: /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md.\nReport: confirmed-OK items + concrete problems with file:line. Do not edit files — report only.\n\n[AGENT TASK]\nYou are implementing T2 `capture-contract` of a quality-gates plan for the Pi Web example app. You WRITE CODE.\n\n**Goal:** generate a PACT contract file from REAL API responses of the running Pi Web app (Next.js 16, port 30141), plus response fixtures. The pact file will later (a) be verified against route handlers with mocked adapters, and (b) be served by a pact stub server for Storybook stories.\n\n**Source of truth (read first):** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md` — Phase 2 T2, \"PACT REST contract scope\", decisions C2 (pattern+example matchers for volatile fields) and C3 (one-time snapshot + manual distillation of oversized payloads), and the corrected G8 gate (bin is `pact`). Also read `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md` (never `next build` during dev).\n\n**Working dir:** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/` (node_modules installed incl. @pact-foundation/pact 17.1.2; dev server NOT running — you must start it).\n\n**Files you create (all committed):**\n1. `scripts/capture-contract.mjs` — Node script that:\n   - starts the Pi Web dev server (`npm run dev`, port 30141) as a child process, waits until `http://127.0.0.1:30141` returns 200 (timeout ~90s), \n   - curls (fetch) the REST scope endpoints listed in the spec: `GET /api/sessions`, then `GET /api/sessions/[id]` for 1–2 real ids from the response, `GET /api/files/[...path]` for a real path, `GET /api/models`, `GET /api/agent/running`, `GET /api/home`, `GET /api/skills`, `GET /api/worktrees`,\n   - writes `pacts/pi-web-ui-api.json` (Pact v3+ format: consumer \"pi-web-ui\", provider \"pi-web-api\", interactions with request/response per endpoint; consumer version metadata optional),\n   - **C2 — pattern+example**: for volatile fields (timestamps, ids, token counts, cost, modelId, provider names, running-state values) emit matchingRules with `like`/`eachLike` matchers while keeping the captured example values in the body. Apply matchers to: `timestamp`-like fields, any `id`/`sessionId`/`entryId`/`parentId`, numeric counters (tokens, cost, contextUsage), `modelId`/`provider` strings, and the `running` boolean (keep exact — it's stable), plus `eachLike` for arrays that vary in length (sessions list, messages).\n   - **C3 — distillation**: trim oversized payloads — sessions list to ≤3 entries, session detail messages to ≤2 entries, file content to a short snippet — while keeping shapes valid (comment the trimming in the script).\n   - kills the dev server child process on exit (finally block), prints a summary of captured endpoints + matcher count.\n2. `test/pact/fixtures/\n…[truncated by capture-contract (C3)]",
+              "transient": false,
+              "projectRoot": "/Users/michal/workspace/bottega-ai-mind",
+              "projectKey": "/Users/michal/workspace/bottega-ai-mind"
+            },
+            {
+              "path": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-stem-bottega--/2026-08-19T04-45-05-816Z_01a01856-5398-700d-9f74-e0e3d907e725.jsonl",
+              "id": "01a01856-5398-700d-9f74-e0e3d907e725",
+              "cwd": "/Users/michal/workspace/stem/bottega",
+              "created": "2026-08-19T04:45:05.816Z",
+              "modified": "2026-08-21T04:53:10.836Z",
+              "messageCount": 641,
+              "firstMessage": "is there harness-engineering training agenda / outline ?",
+              "transient": false,
+              "projectRoot": "/Users/michal/workspace/stem/bottega",
+              "projectKey": "/Users/michal/workspace/stem/bottega"
+            }
+          ],
+          "runningSessionIds": []
+        },
+        "matchingRules": {
+          "body": {
+            "$.sessions": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$.sessions[*].id": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].path": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].cwd": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].created": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].modified": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].messageCount": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].firstMessage": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].projectRoot": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.sessions[*].projectKey": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.runningSessionIds": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 0
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/sessions/01a022a5-8b8b-7f97-ad01-c8988699b78b",
+      "request": {
+        "method": "GET",
+        "path": "/api/sessions/01a022a5-8b8b-7f97-ad01-c8988699b78b"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "sessionId": "01a022a5-8b8b-7f97-ad01-c8988699b78b",
+          "filePath": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-bottega-ai-mind--/2026-08-21T04-47-49-643Z_01a022a5-8b8b-7f97-ad01-c8988699b78b.jsonl",
+          "info": {
+            "path": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-bottega-ai-mind--/2026-08-21T04-47-49-643Z_01a022a5-8b8b-7f97-ad01-c8988699b78b.jsonl",
+            "id": "01a022a5-8b8b-7f97-ad01-c8988699b78b",
+            "cwd": "/Users/michal/workspace/bottega-ai-mind",
+            "name": "general#82cc404d",
+            "created": "2026-08-21T04:47:49.643Z",
+            "modified": "2026-08-21T05:12:22.785Z",
+            "messageCount": 236,
+            "firstMessage": "You are implementing T2 `capture-contract` of a quality-gates plan for the Pi Web example app. You WRITE CODE.\n\n**Goal:** generate a PACT contract file from REAL API responses of the running Pi Web app (Next.js 16, port 30141), plus response fixtures. The pact file will later (a) be verified against route handlers with mocked adapters, and (b) be served by a pact stub server for Storybook stories.\n\n**Source of truth (read first):** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md` — Phase 2 T2, \"PACT REST contract scope\", decisions C2 (pattern+example matchers for volatile fields) and C3 (one-time snapshot + manual distillation of oversized payloads), and the corrected G8 gate (bin is `pact`). Also read `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md` (never `next build` during dev).\n\n**Working dir:** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/` (node_modules installed incl. @pact-foundation/pact 17.1.2; dev server NOT running — you must start it).\n\n**Files you create (all committed):**\n1. `scripts/capture-contract.mjs` — Node script that:\n   - starts the Pi Web dev server (`npm run dev`, port 30141) as a child process, waits until `http://127.0.0.1:30141` returns 200 (timeout ~90s), \n   - curls (fetch) the REST scope endpoints listed in the spec: `GET /api/sessions`, then `GET /api/sessions/[id]` for 1–2 real ids from the response, `GET /api/files/[...path]` for a real path, `GET /api/models`, `GET /api/agent/running`, `GET /api/home`, `GET /api/skills`, `GET /api/worktrees`,\n   - writes `pacts/pi-web-ui-api.json` (Pact v3+ format: consumer \"pi-web-ui\", provider \"pi-web-api\", interactions with request/response per endpoint; consumer version metadata optional),\n   - **C2 — pattern+example**: for volatile fields (timestamps, ids, token counts, cost, modelId, provider names, running-state values) emit matchingRules with `like`/`eachLike` matchers while keeping the captured example values in the body. Apply matchers to: `timestamp`-like fields, any `id`/`sessionId`/`entryId`/`parentId`, numeric counters (tokens, cost, contextUsage), `modelId`/`provider` strings, and the `running` boolean (keep exact — it's stable), plus `eachLike` for arrays that vary in length (sessions list, messages).\n   - **C3 — distillation**: trim oversized payloads — sessions list to ≤3 entries, session detail messages to ≤2 entries, file content to a short snippet — while keeping shapes valid (comment the trimming in the script).\n   - kills the dev server child process on exit (finally block), prints a summary of captured endpoints + matcher count.\n2. `test/pact/fixtures/*.json` — raw captured responses (one file per endpoint) for review/debug.\n3. `scripts/assert-pact-scope.mjs` — Node assert script: loads `pacts/pi-web-ui-api.json`, asserts every endpoint from the spec list (sessions, sessions/[id], files/[...path], models, agent/running, home, skills, worktrees) has an interaction; asserts ≥1 `like`/`eachLike` matcher exists in matchingRules; exits 0/1.\n4. `package.json` script `\"pact:capture\": \"node scripts/capture-contract.mjs\"` (exists already from T1 — verify).\n\n**Do NOT touch:** components/, app/, lib/, .storybook/, other scripts. Do NOT run `next build`.\n\n**Contract:**\n- `node_modules/.bin/pact validate pacts/` exits 0 (this is the G8 gate).\n- `node scripts/assert-pact-scope.mjs` exits 0.\n- `pacts/` and `test/pact/fixtures/` are committed artifacts (not gitignored).\n- The dev server is reliably killed at the end (no orphan process on 30141).\n\n**Self-verify before finishing:** run `node scripts/capture-contract.mjs` end-to-end, then `node_modules/.bin/pact validate pacts/`, then `node scripts/assert-pact-scope.mjs`. If pact validate reports format issues, fix the emitted JSON. If the app takes long to boot, increase the readiness timeout. Note: if `GET /api/sessions` returns zero sessions, still write the interaction with an empty ar\n…[truncated by capture-contract (C3)]",
+            "parentSessionId": "01a0225f-999a-7cfb-bec2-ef8e7606ef86",
+            "transient": false
+          },
+          "leafId": "e95452b7",
+          "tree": [
+            {
+              "entry": {
+                "type": "custom",
+                "customType": "subagents:session",
+                "data": {
+                  "agentType": "general",
+                  "agentName": "general",
+                  "parentSessionId": "01a0225f-999a-7cfb-bec2-ef8e7606ef86"
+                },
+                "id": "b017a7ca",
+                "parentId": null,
+                "timestamp": "2026-08-21T04:47:49.643Z"
+              },
+              "children": [
+                {
+                  "entry": {
+                    "type": "message",
+                    "id": "e95452b7",
+                    "parentId": "c75ba6d9",
+                    "timestamp": "2026-08-21T05:12:22.785Z",
+                    "message": {
+                      "role": "assistant",
+                      "content": [
+                        {
+                          "type": "thinking",
+                          "thinking": "The probe now spawns the real binary directly and kills it cleanly — no orphans. Now full re-run of capture + all gates.",
+                          "thinkingSignature": "reasoning_content"
+                        },
+                        {
+                          "type": "text",
+                          "text": "Probe is clean now. Full end-to-end re-run."
+                        },
+                        {
+                          "type": "toolCall",
+                          "id": "call_00_2Jty4pXWCbsDmu8UFHZ98564",
+                          "name": "bash",
+                          "arguments": {
+                            "command": "cd /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example && node scripts/capture-contract.mjs 2>&1 | grep -E \"wrote|matchers|interactions:|parsed|OK|FAILED|stopping\"; echo \"CAPTURE EXIT: ${PIPESTATUS[0]}\"",
+                            "timeout": 600
+                          }
+                        }
+                      ],
+                      "api": "openai-completions",
+                      "provider": "deepseek",
+                      "model": "deepseek-v4-flash",
+                      "usage": {
+                        "input": 220,
+                        "output": 178,
+                        "cacheRead": 172672,
+                        "cacheWrite": 0,
+                        "reasoning": 28,
+                        "totalTokens": 173070,
+                        "cost": {
+                          "input": 0.0000308,
+                          "output": 0.000049840000000000004,
+                          "cacheRead": 0.00048348159999999995,
+                          "cacheWrite": 0,
+                          "total": 0.0005641216
+                        }
+                      },
+                      "stopReason": "toolUse",
+                      "timestamp": 1787289129922,
+                      "responseId": "2e3433cb-3145-4566-86fd-70d9cf205fe0",
+                      "rawStopReason": "tool_calls"
+                    }
+                  },
+                  "children": [],
+                  "compressedEntryIds": [
+                    "04bcbe7a",
+                    "1bda8248",
+                    "b00bbbfa",
+                    "1ae3fee3",
+                    "28da21d1",
+                    "10682bdc",
+                    "91db0142",
+                    "991e2048",
+                    "21b4dece",
+                    "549ce188",
+                    "99a32250",
+                    "6a44bac6"
+                  ],
+                  "branchPreview": {
+                    "role": "user",
+                    "text": "You are implementing T2 `capture-contrac…"
+                  }
+                }
+              ]
+            }
+          ],
+          "context": {
+            "messages": [
+              {
+                "role": "user",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "You are implementing T2 `capture-contract` of a quality-gates plan for the Pi Web example app. You WRITE CODE.\n\n**Goal:** generate a PACT contract file from REAL API responses of the running Pi Web app (Next.js 16, port 30141), plus response fixtures. The pact file will later (a) be verified against route handlers with mocked adapters, and (b) be served by a pact stub server for Storybook stories.\n\n**Source of truth (read first):** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md` — Phase 2 T2, \"PACT REST contract scope\", decisions C2 (pattern+example matchers for volatile fields) and C3 (one-time snapshot + manual distillation of oversized payloads), and the corrected G8 gate (bin is `pact`). Also read `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md` (never `next build` during dev).\n\n**Working dir:** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/` (node_modules installed incl. @pact-foundation/pact 17.1.2; dev server NOT running — you must start it).\n\n**Files you create (all committed):**\n1. `scripts/capture-contract.mjs` — Node script that:\n   - starts the Pi Web dev server (`npm run dev`, port 30141) as a child process, waits until `http://127.0.0.1:30141` returns 200 (timeout ~90s), \n   - curls (fetch) the REST scope endpoints listed in the spec: `GET /api/sessions`, then `GET /api/sessions/[id]` for 1–2 real ids from the response, `GET /api/files/[...path]` for a real path, `GET /api/models`, `GET /api/agent/running`, `GET /api/home`, `GET /api/skills`, `GET /api/worktrees`,\n   - writes `pacts/pi-web-ui-api.json` (Pact v3+ format: consumer \"pi-web-ui\", provider \"pi-web-api\", interactions with request/response per endpoint; consumer version metadata optional),\n   - **C2 — pattern+example**: for volatile fields (timestamps, ids, token counts, cost, modelId, provider names, running-state values) emit matchingRules with `like`/`eachLike` matchers while \n…[truncated by capture-contract (C3)]"
+                  }
+                ],
+                "timestamp": 1787287669646
+              },
+              {
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "thinking",
+                    "thinking": "Let me start by reading the source of truth documents, then explore the workspace structure to understand what I'm working with.",
+                    "thinkingSignature": "reasoning_content"
+                  },
+                  {
+                    "type": "toolCall",
+                    "toolCallId": "call_00_LdvvTrOoGy4SL3SXRa8h6626",
+                    "toolName": "read",
+                    "input": {
+                      "path": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md"
+                    }
+                  },
+                  {
+                    "type": "toolCall",
+                    "toolCallId": "call_01_0KefdV3cuSplJn961ubY6170",
+                    "toolName": "read",
+                    "input": {
+                      "path": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md"
+                    }
+                  }
+                ],
+                "api": "openai-completions",
+                "provider": "deepseek",
+                "model": "deepseek-v4-flash",
+                "usage": {
+                  "input": 1265,
+                  "output": 153,
+                  "cacheRead": 14848,
+                  "cacheWrite": 0,
+                  "reasoning": 24,
+                  "totalTokens": 16266,
+                  "cost": {
+                    "input": 0.00017710000000000002,
+                    "output": 0.00004284,
+                    "cacheRead": 0.0000415744,
+                    "cacheWrite": 0,
+                    "total": 0.0002615144
+                  }
+                },
+                "stopReason": "toolUse",
+                "timestamp": 1787287669646,
+                "responseId": "d53a783b-2c62-43a6-b713-56e90abacecb",
+                "rawStopReason": "tool_calls"
+              }
+            ],
+            "entryIds": [
+              "1ae3fee3",
+              "28da21d1"
+            ],
+            "thinkingLevel": "high",
+            "model": {
+              "provider": "deepseek",
+              "modelId": "deepseek-v4-flash"
+            }
+          },
+          "totalActiveMs": 1120536
+        },
+        "matchingRules": {
+          "body": {
+            "$.sessionId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.filePath": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.info": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.leafId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.tree": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.thinkingLevel": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.model": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.entryIds": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$.context.messages[*].content": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[*].timestamp": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].usage": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].model": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].provider": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].api": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].responseId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].stopReason": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].rawStopReason": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.totalActiveMs": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/sessions/01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+      "request": {
+        "method": "GET",
+        "path": "/api/sessions/01a022af-ee87-7c0e-82ac-914a6a6d8cc8"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "sessionId": "01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+          "filePath": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-bottega-ai-mind--/2026-08-21T04-59-10-343Z_01a022af-ee87-7c0e-82ac-914a6a6d8cc8.jsonl",
+          "info": {
+            "path": "/Users/michal/.pi/agent/sessions/--Users-michal-workspace-bottega-ai-mind--/2026-08-21T04-59-10-343Z_01a022af-ee87-7c0e-82ac-914a6a6d8cc8.jsonl",
+            "id": "01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+            "cwd": "/Users/michal/workspace/bottega-ai-mind",
+            "name": "general#e34990cb",
+            "created": "2026-08-21T04:59:10.343Z",
+            "modified": "2026-08-21T05:05:02.850Z",
+            "messageCount": 61,
+            "firstMessage": "Act as a code reviewer. First read the review skill at /Users/michal/.agents/skills/review/SKILL.md and follow its workflow.\n\nReview scope (folder): /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/ — pacts/pi-web-ui-api.json, test/pact/fixtures/, scripts/capture-contract.mjs, scripts/assert-pact-scope.mjs.\nFocus: **spec-coverage + contract correctness**.\n- Every endpoint from the spec REST scope is captured (sessions, sessions/[id], files/[...path], models, agent/running, home, skills, worktrees).\n- C2: volatile fields (timestamps, ids, token counts, cost, modelId, provider) use like/eachLike matchers with realistic example values — no exact volatile values that would break provider verification.\n- C3: payloads distilled to readable minimum (sessions ≤3, messages ≤2) without breaking shapes.\n- Pact file is valid v3+ format (`node_modules/.bin/pact validate pacts/` passes) — run it yourself to confirm.\n- The capture script reliably kills the dev server (no orphan on 30141).\n- Nothing outside the allowed scope was modified.\nReference the spec: /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md.\nReport: confirmed-OK items + concrete problems with file:line. Do not edit files — report only.\n\n[AGENT TASK]\nYou are implementing T2 `capture-contract` of a quality-gates plan for the Pi Web example app. You WRITE CODE.\n\n**Goal:** generate a PACT contract file from REAL API responses of the running Pi Web app (Next.js 16, port 30141), plus response fixtures. The pact file will later (a) be verified against route handlers with mocked adapters, and (b) be served by a pact stub server for Storybook stories.\n\n**Source of truth (read first):** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md` — Phase 2 T2, \"PACT REST contract scope\", decisions C2 (pattern+example matchers for volatile fields) and C3 (one-time snapshot + manual distillation of oversized payloads), and the corrected G8 gate (bin is `pact`). Also read `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md` (never `next build` during dev).\n\n**Working dir:** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/` (node_modules installed incl. @pact-foundation/pact 17.1.2; dev server NOT running — you must start it).\n\n**Files you create (all committed):**\n1. `scripts/capture-contract.mjs` — Node script that:\n   - starts the Pi Web dev server (`npm run dev`, port 30141) as a child process, waits until `http://127.0.0.1:30141` returns 200 (timeout ~90s), \n   - curls (fetch) the REST scope endpoints listed in the spec: `GET /api/sessions`, then `GET /api/sessions/[id]` for 1–2 real ids from the response, `GET /api/files/[...path]` for a real path, `GET /api/models`, `GET /api/agent/running`, `GET /api/home`, `GET /api/skills`, `GET /api/worktrees`,\n   - writes `pacts/pi-web-ui-api.json` (Pact v3+ format: consumer \"pi-web-ui\", provider \"pi-web-api\", interactions with request/response per endpoint; consumer version metadata optional),\n   - **C2 — pattern+example**: for volatile fields (timestamps, ids, token counts, cost, modelId, provider names, running-state values) emit matchingRules with `like`/`eachLike` matchers while keeping the captured example values in the body. Apply matchers to: `timestamp`-like fields, any `id`/`sessionId`/`entryId`/`parentId`, numeric counters (tokens, cost, contextUsage), `modelId`/`provider` strings, and the `running` boolean (keep exact — it's stable), plus `eachLike` for arrays that vary in length (sessions list, messages).\n   - **C3 — distillation**: trim oversized payloads — sessions list to ≤3 entries, session detail messages to ≤2 entries, file content to a short snippet — while keeping shapes valid (comment the trimming in the script).\n   - kills the dev server child process on exit (finally block), prints a summary of captured endpoints + matcher count.\n2. `test/pact/fixtures/\n…[truncated by capture-contract (C3)]",
+            "parentSessionId": "01a0225f-999a-7cfb-bec2-ef8e7606ef86",
+            "transient": false
+          },
+          "leafId": "58499d0d",
+          "tree": [
+            {
+              "entry": {
+                "type": "custom",
+                "customType": "subagents:session",
+                "data": {
+                  "agentType": "general",
+                  "agentName": "general",
+                  "parentSessionId": "01a0225f-999a-7cfb-bec2-ef8e7606ef86"
+                },
+                "id": "95ceb85d",
+                "parentId": null,
+                "timestamp": "2026-08-21T04:59:10.343Z"
+              },
+              "children": [
+                {
+                  "entry": {
+                    "type": "message",
+                    "id": "58499d0d",
+                    "parentId": "91d3a995",
+                    "timestamp": "2026-08-21T05:05:02.849Z",
+                    "message": {
+                      "role": "assistant",
+                      "content": [
+                        {
+                          "type": "thinking",
+                          "thinking": "I have all the evidence. Now let me write the final review report. The user asked for: \"Report: confirmed-OK items + concrete problems with file:line. Do not edit files — report only.\"\n\nAlso — one note: my verification run regenerated pacts/ and fixtures. I should disclose this in the report as a side effect (the artifacts in the working tree now reflect a fresh capture — internally consistent; the previously-present 1.5MB session-01a01856.json fixture is now stale/unreferenced).\n\nLet me structure per the review skill: verdict, digest, findings with severity and evidence, confirmed-OK, open topics. Use the spec-coverage auditor lens. Keep scannable.",
+                          "thinkingSignature": "reasoning_content"
+                        },
+                        {
+                          "type": "text",
+                          "text": "# Review: T2 capture-contract — spec-coverage + contract correctness\n\n**Verdict:** ⚠️ **Mostly Compliant** — the contract itself (pacts/pi-web-ui-api.json) is well-formed, C2/C3-correct, and internally consistent; the endpoint scope is fully covered. One **High** finding: the task's own contract — `node_modules/.bin/pact validate pacts/` exits 0 — is **unmet** (the binary has no `validate` subcommand), so the spec's G8 gate line and CI must be amended. Plus 2 medium robustness issues in the capture script and a few low items.\n\n**Scope reviewed:** `scripts/capture-contract.mjs`, `scripts/assert-pact-scope.mjs`, `pacts/pi-web-ui-api.json`, `test/pact/fixtures/` (spec: `docs/specs/ui-quality-gates.md`, Phase 2 T2, C2/C3, G8).\n\n---\n\n## Problems\n\n**P1 — HIGH: G8 gate command fails; task contract unmet.**\n`node_modules/.bin/pact validate pacts/` exits 1 (`error: unexpected argument 'validate'`). Verified twice (the run you attached + mine). pact-cli 18.1.1's `pact` binary ships only `broker / pactflow / completions / extension / plugin / mock / verifier / stub / help` — no `validate`. The task contract (\"`node_modules/.bin/pact validate pacts/` exits 0 — this is the G8 gate\") is therefore not met, and the spec's G8 row (`node_modules/.bin/pact validate ./pacts`) cannot run as written.\nThe substitute validation works — I started the stub myself: the Rust core loaded the pact (\"Loaded 1 pacts (9 total interactions)\") and served all 9 interactions 200, so the file is structurally sound — but the spec line and the T8 CI gate need amending (agent flagged this as its open topic; confirmed by review, not a code defect). `scripts/capture-contract.mjs:457` (`validateWithStub`).\n\n**P2 — MEDIUM: `validateWithStub` is not self-contained — hardcoded port + foreign-stub false results.**\n`STUB_PORT = 18_090` (`scripts/capture-contract.mjs:44`); the validator spawns a stub there, then `checkReady` fetches `127.0.0.1:18090/api/sessions` and treats *any* 200 as \"contract valid\" (`:489`). It never verifies the responder is its own child. If a foreign process occupies 18090, the child exits at bind → the `exit` handler rejects \"stub server exited … contract invalid\" (false FAIL, `:473-478`), or the foreign stub answers first → false PASS against a different dir. This is not hypothetical: the agent left orphaned `pact stub` processes running on 18090/18099/18100/18101 (including one serving `/tmp/pacttest`), i.e. the delivered environment already broke this step until I cleared them. Fix: bind an ephemeral/free port and match the child pid.\n\n**P3 — MEDIUM: fixtures dir never pruned — stale artifacts accumulate.**\n`writeFixture` (`scripts/capture-contract.mjs:185`) only overwrites the names it writes; nothing removes old `session-*.json` files. Session ids churn between captures, so stale detail fixtures accumulate: my verification run left `test/pact/fixtures/session-01a01856.json` (1.5 MB) unreferenced by pact or README, alongside the live `session-01a022a5.json` / `session-01a022af.json`. The committed fixture set (2.6 MB total) silently carries dead 1.5 MB. Fix: wipe `FIXTURES_DIR` at start of `main` (or prune unreferenced `session-*.json`).\n\n**P4 — LOW: `$.currentWorktreePath` null kept exact.**\n`scripts/capture-contract.mjs:405` — `like()` only when non-null; the capture has `null`, so the body carries an exact `null` (pacts/pi-web-ui-api.json, worktrees interaction). Null in Pact only matches null, so a T3 mocked provider returning a path would fail verification. Guarded and defensible (no `like(null)` in hand-built matchers), but it's the single C2 exception — document it or drop the field.\n\n**P5 — LOW: `stopReason` / `rawStopReason` exact on `messages[1]`.**\npacts/pi-web-ui-api.json:528-531 (and :612). Not in the index-specific volatile list (`[\"usage\",\"model\",\"provider\",\"api\",\"responseId\"]`, capture-contract.mjs:322-324) and not universal across message shapes, so they stay exact. Outside C2's enumerated volatile categories (timestamps/ids/toke\n…[truncated by capture-contract (C3)]"
+                        }
+                      ],
+                      "api": "openai-completions",
+                      "provider": "deepseek",
+                      "model": "deepseek-v4-flash",
+                      "usage": {
+                        "input": 693,
+                        "output": 2581,
+                        "cacheRead": 81536,
+                        "cacheWrite": 0,
+                        "reasoning": 147,
+                        "totalTokens": 84810,
+                        "cost": {
+                          "input": 0.00009702,
+                          "output": 0.0007226800000000001,
+                          "cacheRead": 0.0002283008,
+                          "cacheWrite": 0,
+                          "total": 0.0010480008
+                        }
+                      },
+                      "stopReason": "stop",
+                      "timestamp": 1787288678930,
+                      "responseId": "189a4313-9546-4026-85c3-63e1f33a5457",
+                      "rawStopReason": "stop"
+                    }
+                  },
+                  "children": [],
+                  "compressedEntryIds": [
+                    "4f201912",
+                    "993fc66c",
+                    "8dd04585",
+                    "1a4dea00",
+                    "79b6b655",
+                    "85825aea",
+                    "3b66a9b5",
+                    "23eddb99",
+                    "9b78698f",
+                    "4dca8bc2",
+                    "3aec16a8",
+                    "77845e00"
+                  ],
+                  "branchPreview": {
+                    "role": "user",
+                    "text": "Act as a code reviewer. First read the r…"
+                  }
+                }
+              ]
+            }
+          ],
+          "context": {
+            "messages": [
+              {
+                "role": "user",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "Act as a code reviewer. First read the review skill at /Users/michal/.agents/skills/review/SKILL.md and follow its workflow.\n\nReview scope (folder): /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/ — pacts/pi-web-ui-api.json, test/pact/fixtures/, scripts/capture-contract.mjs, scripts/assert-pact-scope.mjs.\nFocus: **spec-coverage + contract correctness**.\n- Every endpoint from the spec REST scope is captured (sessions, sessions/[id], files/[...path], models, agent/running, home, skills, worktrees).\n- C2: volatile fields (timestamps, ids, token counts, cost, modelId, provider) use like/eachLike matchers with realistic example values — no exact volatile values that would break provider verification.\n- C3: payloads distilled to readable minimum (sessions ≤3, messages ≤2) without breaking shapes.\n- Pact file is valid v3+ format (`node_modules/.bin/pact validate pacts/` passes) — run it yourself to confirm.\n- The capture script reliably kills the dev server (no orphan on 30141).\n- Nothing outside the allowed scope was modified.\nReference the spec: /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md.\nReport: confirmed-OK items + concrete problems with file:line. Do not edit files — report only.\n\n[AGENT TASK]\nYou are implementing T2 `capture-contract` of a quality-gates plan for the Pi Web example app. You WRITE CODE.\n\n**Goal:** generate a PACT contract file from REAL API responses of the running Pi Web app (Next.js 16, port 30141), plus response fixtures. The pact file will later (a) be verified against route handlers with mocked adapters, and (b) be served by a pact stub server for Storybook stories.\n\n**Source of truth (read first):** `/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md` — Phase 2 T2, \"PACT REST contract scope\", decisions C2 (pattern+example matchers for volatile fields) and C3 (one-time snapshot + manual distillation of oversized pay\n…[truncated by capture-contract (C3)]"
+                  }
+                ],
+                "timestamp": 1787288350347
+              },
+              {
+                "role": "assistant",
+                "content": [
+                  {
+                    "type": "thinking",
+                    "thinking": "Let me understand the task. The user wants me to act as a code reviewer. I need to:\n\n1. First read the review skill at /Users/michal/.agents/skills/review/SKILL.md and follow its workflow.\n2. Review scope (folder): /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/ — pacts/pi-web-ui-api.json, test/pact/fixtures/, scripts/capture-contract.mjs, scripts/assert-pact-scope.mjs.\n3. Focus: spec-coverage + contract correctness.\n4. Report: confirmed-OK items + concrete problems with file:line. Do not edit files — report only.\n\nThere's an AGENT RESULT embedded (from a previous subagent that implemented T2 capture-contract). The CHECKS run 1 shows that `pact validate pacts/` fails — the G8 gate. So one of the review findings is likely already that the spec's G8 gate command doesn't work.\n\nLet me start by reading the review skill.",
+                    "thinkingSignature": "reasoning_content"
+                  },
+                  {
+                    "type": "toolCall",
+                    "toolCallId": "call_00_spqlghilZ3GuoIRrxLNr5497",
+                    "toolName": "read",
+                    "input": {
+                      "path": "/Users/michal/.agents/skills/review/SKILL.md"
+                    }
+                  }
+                ],
+                "api": "openai-completions",
+                "provider": "deepseek",
+                "model": "deepseek-v4-flash",
+                "usage": {
+                  "input": 3478,
+                  "output": 285,
+                  "cacheRead": 14848,
+                  "cacheWrite": 0,
+                  "reasoning": 227,
+                  "totalTokens": 18611,
+                  "cost": {
+                    "input": 0.00048692,
+                    "output": 0.0000798,
+                    "cacheRead": 0.0000415744,
+                    "cacheWrite": 0,
+                    "total": 0.0006082944
+                  }
+                },
+                "stopReason": "toolUse",
+                "timestamp": 1787288350347,
+                "responseId": "bfb25677-4c9f-4d76-9fb0-bc795883a290",
+                "rawStopReason": "tool_calls"
+              }
+            ],
+            "entryIds": [
+              "1a4dea00",
+              "79b6b655"
+            ],
+            "thinkingLevel": "high",
+            "model": {
+              "provider": "deepseek",
+              "modelId": "deepseek-v4-flash"
+            }
+          },
+          "totalActiveMs": 352502
+        },
+        "matchingRules": {
+          "body": {
+            "$.sessionId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.filePath": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.info": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.leafId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.tree": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.thinkingLevel": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.model": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.entryIds": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$.context.messages[*].content": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[*].timestamp": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].usage": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].model": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].provider": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].api": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].responseId": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].stopReason": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.context.messages[1].rawStopReason": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.totalActiveMs": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/skills?cwd=/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+      "request": {
+        "method": "GET",
+        "path": "/api/skills",
+        "query": {
+          "cwd": [
+            "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example"
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "skills": [
+            {
+              "name": "api-docs",
+              "description": "Browse API docs quickly and provide usage snippets; optionally curate/generate API docs with a structured workflow. Always run this skill as a subagent.",
+              "filePath": "/Users/michal/.agents/skills/api-docs/SKILL.md",
+              "baseDir": "/Users/michal/.agents/skills/api-docs",
+              "sourceInfo": {
+                "path": "/Users/michal/.agents/skills/api-docs/SKILL.md",
+                "source": "auto",
+                "scope": "user",
+                "origin": "top-level",
+                "baseDir": "/Users/michal/.agents"
+              },
+              "disableModelInvocation": false
+            },
+            {
+              "name": "ast-grep",
+              "description": "Guide for writing ast-grep rules to perform structural code search and analysis. Use when users need to search codebases using Abstract Syntax Tree (AST) patterns, find specific code structures, or perform complex code queries that go beyond simple text search. This skill should be used when users ask to search for code patterns, find specific language constructs, or locate code with particular structural characteristics.",
+              "filePath": "/Users/michal/.agents/skills/ast-grep/SKILL.md",
+              "baseDir": "/Users/michal/.agents/skills/ast-grep",
+              "sourceInfo": {
+                "path": "/Users/michal/.agents/skills/ast-grep/SKILL.md",
+                "source": "auto",
+                "scope": "user",
+                "origin": "top-level",
+                "baseDir": "/Users/michal/.agents"
+              },
+              "disableModelInvocation": false
+            },
+            {
+              "name": "compress-video",
+              "description": "Compress video files locally with hardware acceleration preferred by default.",
+              "filePath": "/Users/michal/.agents/skills/compress-video/SKILL.md",
+              "baseDir": "/Users/michal/.agents/skills/compress-video",
+              "sourceInfo": {
+                "path": "/Users/michal/.agents/skills/compress-video/SKILL.md",
+                "source": "auto",
+                "scope": "user",
+                "origin": "top-level",
+                "baseDir": "/Users/michal/.agents"
+              },
+              "disableModelInvocation": false
+            }
+          ],
+          "diagnostics": [],
+          "projectResourcesLoaded": true
+        },
+        "matchingRules": {
+          "body": {
+            "$.skills": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$.skills[*].name": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.skills[*].description": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.skills[*].filePath": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.skills[*].baseDir": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.skills[*].sourceInfo": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.diagnostics": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 0
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "GET /api/worktrees?cwd=/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+      "request": {
+        "method": "GET",
+        "path": "/api/worktrees",
+        "query": {
+          "cwd": [
+            "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example"
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "projectRoot": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+          "projectKey": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+          "isGit": true,
+          "isTopLevel": false,
+          "currentWorktreePath": null,
+          "worktrees": [
+            {
+              "path": "/Users/michal/workspace/bottega-ai-mind/blueprints",
+              "branch": "main",
+              "isMain": true
+            }
+          ]
+        },
+        "matchingRules": {
+          "body": {
+            "$.projectRoot": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.projectKey": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.worktrees": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type",
+                  "min": 1
+                }
+              ]
+            },
+            "$.worktrees[*].path": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            },
+            "$.worktrees[*].branch": {
+              "combine": "AND",
+              "matchers": [
+                {
+                  "match": "type"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "pactSpecification": {
+      "version": "3.0.0"
+    },
+    "pact-js": {
+      "version": "17.1.2"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "skills": [
+    {
+      "name": "api-docs",
+      "description": "Browse API docs quickly and provide usage snippets; fixture copy for pact verification.",
+      "filePath": "/fixtures/skills/api-docs/SKILL.md",
+      "baseDir": "/fixtures/skills/api-docs",
+      "sourceInfo": {
+        "path": "/fixtures/skills/api-docs/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/fixtures/skills"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "ast-grep",
+      "description": "Structural code search and analysis; fixture copy for pact verification.",
+      "filePath": "/fixtures/skills/ast-grep/SKILL.md",
+      "baseDir": "/fixtures/skills/ast-grep",
+      "sourceInfo": {
+        "path": "/fixtures/skills/ast-grep/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/fixtures/skills"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "compress-video",
+      "description": "Compress video files locally; fixture copy for pact verification.",
+      "filePath": "/fixtures/skills/compress-video/SKILL.md",
+      "baseDir": "/fixtures/skills/compress-video",
+      "sourceInfo": {
+        "path": "/fixtures/skills/compress-video/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/fixtures/skills"
+      },
+      "disableModelInvocation": false
+    }
+  ],
+  "diagnostics": [],
+  "projectResourcesLoaded": true
+}

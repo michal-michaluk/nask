@@ -1,0 +1,40 @@
+{
+  "sessions": [
+    {
+      "path": "/fixtures/sessions/2026-08-21T04-47-49-643Z_01a022a5-8b8b-7f97-ad01-c8988699b78b.jsonl",
+      "id": "01a022a5-8b8b-7f97-ad01-c8988699b78b",
+      "cwd": "/Users/michal/workspace/bottega-ai-mind",
+      "created": "2026-08-21T04:47:49.643Z",
+      "modified": "2026-08-21T05:12:09.922Z",
+      "messageCount": 2,
+      "firstMessage": "Pact provider verification fixture session A (capture-contract)",
+      "transient": false,
+      "projectRoot": "/Users/michal/workspace/bottega-ai-mind",
+      "projectKey": "/Users/michal/workspace/bottega-ai-mind"
+    },
+    {
+      "path": "/fixtures/sessions/2026-08-21T04-59-10-343Z_01a022af-ee87-7c0e-82ac-914a6a6d8cc8.jsonl",
+      "id": "01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+      "cwd": "/Users/michal/workspace/bottega-ai-mind",
+      "created": "2026-08-21T04:59:10.343Z",
+      "modified": "2026-08-21T05:04:38.930Z",
+      "messageCount": 2,
+      "firstMessage": "Pact provider verification fixture session B (code review)",
+      "transient": false,
+      "projectRoot": "/Users/michal/workspace/bottega-ai-mind",
+      "projectKey": "/Users/michal/workspace/bottega-ai-mind"
+    },
+    {
+      "path": "/fixtures/sessions/2026-08-19T04-45-05-816Z_01a01856-5398-700d-9f74-e0e3d907e725.jsonl",
+      "id": "01a01856-5398-700d-9f74-e0e3d907e725",
+      "cwd": "/Users/michal/workspace/stem/bottega",
+      "created": "2026-08-19T04:45:05.816Z",
+      "modified": "2026-08-21T04:53:10.836Z",
+      "messageCount": 2,
+      "firstMessage": "is there harness-engineering training agenda / outline ?",
+      "transient": false,
+      "projectRoot": "/Users/michal/workspace/stem/bottega",
+      "projectKey": "/Users/michal/workspace/stem/bottega"
+    }
+  ]
+}

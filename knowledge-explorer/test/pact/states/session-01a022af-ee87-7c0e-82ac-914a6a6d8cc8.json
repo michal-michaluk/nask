@@ -1,0 +1,73 @@
+{
+  "sessionId": "01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+  "filePath": "/fixtures/sessions/2026-08-21T04-59-10-343Z_01a022af-ee87-7c0e-82ac-914a6a6d8cc8.jsonl",
+  "header": {
+    "id": "01a022af-ee87-7c0e-82ac-914a6a6d8cc8",
+    "cwd": "/Users/michal/workspace/bottega-ai-mind",
+    "timestamp": "2026-08-21T04:59:10.343Z",
+    "parentSession": "/fixtures/sessions/2026-08-21T04-40-00-000Z_parent.jsonl"
+  },
+  "sessionName": "general#e34990cb",
+  "leafId": "58499d0d",
+  "tree": [],
+  "context": {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Act as a code reviewer for the pact provider-verify gate."
+          }
+        ],
+        "timestamp": 1787288350347
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "thinking",
+            "thinking": "Let me understand the task. The user wants me to act as a code reviewer. I need to:\n\n1. First read the review skill at /Users/michal/.agents/skills/review/SKILL.md and follow its workflow.\n2. Review scope (folder): /Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/ — pacts/pi-web-ui-api.json, test/pact/fixtures/, scripts/capture-contract.mjs, scripts/assert-pact-scope.mjs.\n3. Focus: spec-coverage + contract correctness.\n4. Report: confirmed-OK items + concrete problems with file:line.\n\nLet me start by reading the review skill.",
+            "thinkingSignature": "reasoning_content"
+          },
+          {
+            "type": "toolCall",
+            "toolCallId": "call_00_spqlghilZ3GuoIRrxLNr5497",
+            "toolName": "read",
+            "input": {
+              "path": "/Users/michal/.agents/skills/review/SKILL.md"
+            }
+          }
+        ],
+        "api": "openai-completions",
+        "provider": "deepseek",
+        "model": "deepseek-v4-flash",
+        "usage": {
+          "input": 20,
+          "output": 15,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "reasoning": 3,
+          "totalTokens": 38,
+          "cost": {
+            "input": 0.000001,
+            "output": 0.000001,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0.000002
+          }
+        },
+        "stopReason": "stop",
+        "timestamp": 1787288350347,
+        "responseId": "mock-response-id-b",
+        "rawStopReason": "stop"
+      }
+    ],
+    "entryIds": ["1a4dea00", "79b6b655"],
+    "thinkingLevel": "high",
+    "model": {
+      "provider": "deepseek",
+      "modelId": "deepseek-v4-flash"
+    }
+  }
+}

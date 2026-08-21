@@ -67,7 +67,12 @@ Thumbs.db
 # Temp
 .tmp/
 tmp/
-.agents/tmp/
+
+# Agent scaffolding cache
+.agents/
+
+# Pi runtime task tracking
+.pi/tasks/
 
 # Misc
 .cache/

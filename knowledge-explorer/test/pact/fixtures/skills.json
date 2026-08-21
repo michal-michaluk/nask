@@ -1,0 +1,440 @@
+{
+  "skills": [
+    {
+      "name": "api-docs",
+      "description": "Browse API docs quickly and provide usage snippets; optionally curate/generate API docs with a structured workflow. Always run this skill as a subagent.",
+      "filePath": "/Users/michal/.agents/skills/api-docs/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/api-docs",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/api-docs/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "ast-grep",
+      "description": "Guide for writing ast-grep rules to perform structural code search and analysis. Use when users need to search codebases using Abstract Syntax Tree (AST) patterns, find specific code structures, or perform complex code queries that go beyond simple text search. This skill should be used when users ask to search for code patterns, find specific language constructs, or locate code with particular structural characteristics.",
+      "filePath": "/Users/michal/.agents/skills/ast-grep/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/ast-grep",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/ast-grep/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "compress-video",
+      "description": "Compress video files locally with hardware acceleration preferred by default.",
+      "filePath": "/Users/michal/.agents/skills/compress-video/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/compress-video",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/compress-video/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "contract-testing",
+      "description": "Consumer-driven contract testing for microservices using Pact V3, schema validation, API versioning, and backward compatibility testing. Use when testing API contracts or coordinating distributed teams.",
+      "filePath": "/Users/michal/.agents/skills/contract-testing/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/contract-testing",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/contract-testing/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "ddd-breakdown",
+      "description": "This skill should be used when the user asks for a detailed engineering / DDD design for a bounded context - aggregates with invariants, value objects, ports, context map, package layout, and testing approach. Mirrors the strict hexagonal + Java 25 conventions in the repo's CLAUDE.md. Produces docs/NNv_< slug>.engineering.md. Not for business pitches - use /pitch-create for that.",
+      "filePath": "/Users/michal/.agents/skills/ddd-breakdown/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/ddd-breakdown",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/ddd-breakdown/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "decompose-domain",
+      "description": "Subdomain Identification in business raw materials",
+      "filePath": "/Users/michal/.agents/skills/decompose-domain/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/decompose-domain",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/decompose-domain/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "document-arch",
+      "description": "Generate, architecture and patterns documentation from source code",
+      "filePath": "/Users/michal/.agents/skills/document-arch/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/document-arch",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/document-arch/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "document-domain",
+      "description": "Generate, improve, update documentation",
+      "filePath": "/Users/michal/.agents/skills/document-domain/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/document-domain",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/document-domain/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "document-userdocs",
+      "description": "Generates end-user documentation with screenshots using Playwright. Creates easy-to-understand guides for non-technical users. Use after features are implemented to create user-facing documentation.",
+      "filePath": "/Users/michal/.agents/skills/document-userdocs/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/document-userdocs",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/document-userdocs/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "filePath": "/Users/michal/.agents/skills/find-skills/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/find-skills",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/find-skills/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "implement",
+      "description": "Manage the internal Eval-Retry Loop for AI coding agents (opencode, pi, claude code, mock) via a small Rust CLI. Runs an agent against a prompt, executes sequential --check commands, and retries with a repair prompt on failure up to --max-retries. Provides JSON + human dual output and semantic exit codes for clean Taskfile integration.",
+      "filePath": "/Users/michal/.agents/skills/implement/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/implement",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/implement/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "initialize-workspace",
+      "description": "Initialize or extend a workspace's engineering tooling — security (SAST/SCA/IaC), git-history secrets scan (gitleaks), e2e test skills, run skills, database tooling, architecture dependency rules — for a whole workspace, a selection, or a new component (microservice / microfrontend). Trigger words: initialize workspace, setup workspace tooling, add security, add secrets scan, gitleaks, scan git history for secrets, add e2e, add run skill, add db tools, add database tools, add arch / architecture rules, new component, new microservice, new microfrontend.",
+      "filePath": "/Users/michal/.agents/skills/initialize-workspace/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/initialize-workspace",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/initialize-workspace/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "knowledge",
+      "description": "Full lifecycle of a knowledge base — build it (IO surface docs, endpoint/table/page docs, glossary, domain knowledge) and use it (local semantic search via the rag CLI, indexing, git hooks, collections, usage snippets for API calls and DB queries). Trigger words: knowledge base, kb, build knowledge, document endpoint/table/page/flow, glossary, ubiquitous language, domain knowledge, search the docs, rag, re-index, init rag, semantic search, usage snippet, how do I call, call endpoint, query table, SQL example.",
+      "filePath": "/Users/michal/.agents/skills/knowledge/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/knowledge",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/knowledge/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "lsif-java",
+      "description": "Generate and query LSIF (Language Server Index Format) dumps for Java projects. Handles SCIP/LSIF tooling installation, index generation, efficient querying without loading entire files, and complete cleanup. Works on Windows, macOS, and Linux.",
+      "filePath": "/Users/michal/.agents/skills/lsif-java/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/lsif-java",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/lsif-java/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "microsandbox",
+      "description": "Create and manage isolated microsandbox microVMs for safe code execution, testing, development, and agent workflows. Use when the user needs to run untrusted code, create ephemeral or persistent sandboxes, execute commands, copy files, inspect logs and metrics, configure networking or secrets, mount volumes, manage images or snapshots, or use the microsandbox CLI and SDKs.\n",
+      "filePath": "/Users/michal/.agents/skills/microsandbox/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/microsandbox",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/microsandbox/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "filePath": "/Users/michal/.agents/skills/pdf/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/pdf",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/pdf/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "pdf-designer",
+      "description": "Generates PDF documents using a React + Vite (HMR) dev server and Playwright, with live preview for iterating on document templates. Use when designing, previewing, or generating PDF documents and print layouts.",
+      "filePath": "/Users/michal/.agents/skills/pdf-designer/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/pdf-designer",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/pdf-designer/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "platform-engineering",
+      "description": "Umbrella for platform & agent-workflow meta-engineering. Session surfaced platform friction (tooling bugs, stale docs, skill errors, build issues, quality gates) → use: retrospective. Also covers agent-workflow procedures: extract a skill from a session (session-to-skill), build promptfoo evals from sessions (sessions-to-eval), enhance prompts (enhance-prompt). Plus blueprint engineering: create blueprints from researched architectures (blueprints-create), develop cargo-generate templates from real apps (blueprint-development).",
+      "filePath": "/Users/michal/.agents/skills/platform-engineering/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/platform-engineering",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/platform-engineering/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "playwright-cli",
+      "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+      "filePath": "/Users/michal/.agents/skills/playwright-cli/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/playwright-cli",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/playwright-cli/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "research",
+      "description": "Use when need to research / deep research public internet. Umbrella entry point for all web research — general lookups, deep research, academic, financial, GitHub analysis, bulk enrichment. Routes to specialized sub-skills (references/) and enforces the standard workflow: delegate to explore subagent, always compare exa + parallel results, and add a *-deep-research skill when the use case matches.",
+      "filePath": "/Users/michal/.agents/skills/research/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/research",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/research/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "review",
+      "description": "Code review umbrella — entry point. Determines review scope (uncommitted, commit, branch, PR, all codebase), produces a descriptive PR/branch digest, then routes to the substantive review procedures: complexity, tests, arch, security, bugs, backward-compatibility, spec-coverage, pragmatic, reality-check.",
+      "filePath": "/Users/michal/.agents/skills/review/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/review",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/review/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "scaffold",
+      "description": "Scaffold new projects from architecture blueprints — microservice, webapp, cli, mobile, or desktop",
+      "filePath": "/Users/michal/.agents/skills/scaffold/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/scaffold",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/scaffold/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "ship",
+      "description": "Use when the user wants to commit, push, and open a pull request for the current changes. Stages relevant files, writes a descriptive commit message, pushes the branch, opens a PR against main, and posts an /oc review comment so opencode automatically reviews and approves if ready.",
+      "filePath": "/Users/michal/.agents/skills/ship/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/ship",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/ship/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "software-delivery-platform",
+      "description": "Create tasks/issues, update status, manage repos, collaborator rights, PRs/MRs, releases, run and inspect CI/CD, and log timetracking. Use when asked to operate a code-hosting / delivery platform (Forgejo, GitHub, GitLab, Azure DevOps, Jira, Confluence).",
+      "filePath": "/Users/michal/.agents/skills/software-delivery-platform/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/software-delivery-platform",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/software-delivery-platform/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "spec-define",
+      "description": "Specify features: intake raw materials, gap / impact analysis, prototype ui and api, define task, verify Definition of Ready",
+      "filePath": "/Users/michal/.agents/skills/spec-define/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/spec-define",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/spec-define/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "spec-plan",
+      "description": "Plan implementation from a spec file — decompose into tasks with quality gates, produce plan + spec corrections, delegate everything to subagents",
+      "filePath": "/Users/michal/.agents/skills/spec-plan/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/spec-plan",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/spec-plan/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "to-tickets",
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "filePath": "/Users/michal/.agents/skills/to-tickets/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/to-tickets",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/to-tickets/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": true
+    },
+    {
+      "name": "transcribe",
+      "description": "Local CLI transcription for audio/video files using your Handy Parakeet model.",
+      "filePath": "/Users/michal/.agents/skills/transcribe/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/transcribe",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/transcribe/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "ui-prototype",
+      "description": "Build fast low-fidelity UI prototypes (wireframes) using Storybook. Supports two modes — existing UI project or isolated `.storybook/` scaffold. Use for quick UI exploration, stakeholder demos, and spec visualization.",
+      "filePath": "/Users/michal/.agents/skills/ui-prototype/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/ui-prototype",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/ui-prototype/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "usage",
+      "description": "Extract token usage and per-tool attribution from opencode sessions. Use to analyze cost drivers, track usage trends, and compare with `opencode stats`.",
+      "filePath": "/Users/michal/.agents/skills/usage/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/usage",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/usage/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    },
+    {
+      "name": "view-pdf",
+      "description": "Interactive PDF viewer. Use when the user wants to open, show, or view a PDF and collaborate on it visually — annotate, highlight, stamp, fill form fields, place signature/initials, or review markup together. Not for summarization or text extraction (use native Read instead).",
+      "filePath": "/Users/michal/.agents/skills/view-pdf/SKILL.md",
+      "baseDir": "/Users/michal/.agents/skills/view-pdf",
+      "sourceInfo": {
+        "path": "/Users/michal/.agents/skills/view-pdf/SKILL.md",
+        "source": "auto",
+        "scope": "user",
+        "origin": "top-level",
+        "baseDir": "/Users/michal/.agents"
+      },
+      "disableModelInvocation": false
+    }
+  ],
+  "diagnostics": [],
+  "projectResourcesLoaded": true
+}

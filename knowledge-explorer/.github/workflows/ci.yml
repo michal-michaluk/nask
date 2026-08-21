@@ -1,0 +1,158 @@
+# CI — deterministic quality gates (spec: docs/specs/ui-quality-gates.md, T8 / G1–G10)
+#
+# Gate matrix → jobs:
+#   unit       G1 typecheck (tsc --noEmit) + G2 lint + G3 unit tests
+#   storybook  G5 storybook build (artifact feeds ui-gates)
+#   ui-gates   G6 axe a11y (+ committed report evidence) + G7 visual regression
+#              baselines regenerated on linux (pinned Playwright browser) and
+#              diffed against the committed ones — CI enforces baseline freshness
+#   pact       G8 pact validate + scope assertions + G9 provider verify
+#   build      G4 production build
+#   this file  G10 CI
+#
+# Decision C4: no pact re-capture in CI — pacts/ and fixtures are committed;
+# CI validates + verifies only, never runs pact:capture.
+#
+# Decision O2: VR baselines are generated on linux (ubuntu-latest, pinned
+# Playwright chromium) so images are deterministic; local `vr --update` writes
+# baselines, but CI fails if regenerated baselines drift from the committed set.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CI: true
+  # F2 (review): skip the playwright npm-postinstall browser download (~170 MB)
+  # in every job — only ui-gates needs a browser and installs one explicitly
+  # below. The `playwright install` CLI does NOT honor this variable, so the
+  # explicit install is unaffected (verified against playwright 1.62 locally).
+  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+
+jobs:
+  unit:
+    name: unit (G1+G2+G3)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Typecheck (G1)
+        run: node_modules/.bin/tsc --noEmit
+      - name: Lint (G2)
+        run: npm run lint
+      - name: Unit tests (G3)
+        run: npm test
+
+  storybook:
+    name: storybook build (G5)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Storybook build (G5)
+        run: npm run sb:build
+      - name: Upload storybook static build
+        uses: actions/upload-artifact@v4
+        with:
+          name: storybook-static
+          path: storybook-static/
+          if-no-files-found: error
+
+  ui-gates:
+    name: UI gates (G6+G7)
+    needs: storybook
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Download storybook static build
+        uses: actions/download-artifact@v4
+        with:
+          name: storybook-static
+          path: storybook-static
+      - name: Install Playwright chromium (+ system deps)
+        run: npx playwright install --with-deps chromium
+      - name: axe a11y scan (G6)
+        run: npm run a11y
+      - name: Upload a11y report (O1 evidence)
+        uses: actions/upload-artifact@v4
+        with:
+          name: a11y-report
+          path: a11y-report.json
+          if-no-files-found: error
+      # O2 — VR determinism: regenerate baselines on linux (this runner), then
+      # fail if they drift from the committed ones (modified, deleted, or new).
+      - name: Regenerate VR baselines on linux (G7)
+        run: npm run vr -- --update
+      - name: Fail if regenerated baselines differ from committed ones
+        run: |
+          git diff --exit-code -- test/visual/baselines
+          test -z "$(git ls-files --others --exclude-standard test/visual/baselines)"
+      - name: Visual regression verify (G7)
+        run: npm run vr
+      # F5 (review): on any failure in this job, the regenerated captures are
+      # still available (vr --update wrote them) — upload them so the author
+      # can see what rendered instead of a bare red job.
+      - name: Upload VR captures on failure (diagnostic)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vr-current-captures
+          path: test/visual/current/
+          if-no-files-found: ignore
+
+  pact:
+    name: pact (G8+G9)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # C4 — the contract is committed; CI validates, never re-captures.
+      - name: PACT structural validation (G8)
+        run: npm run pact:validate
+      - name: PACT scope assertions (G8)
+        run: node scripts/assert-pact-scope.mjs
+      - name: PACT provider verify (G9)
+        run: npm run pact:verify
+
+  build:
+    name: production build (G4)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # `next build` must NEVER be run during local dev — it pollutes .next/
+      # and breaks `npm run dev` (AGENTS.md). Safe only here: clean CI checkout.
+      - name: Production build (G4)
+        run: npm run build

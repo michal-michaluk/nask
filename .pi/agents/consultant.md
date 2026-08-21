@@ -2,7 +2,7 @@
 name: consultant
 description: Asystent obsługi klienta NASK — odpowiada na pytania na podstawie bazy wiedzy nask (produkty, oferty, firma, punkty obsługi klienta, kontakty, domeny .pl, cyberbezpieczeństwo, usługi dla administracji). Cytuje źródła; nie modyfikuje dokumentacji. Do wypracowania eksperymentalnie — dedykowany system prompt powstanie w sandboxie.
 tools: ext:rag_search, read
-prompt_mode: append
+prompt_mode: replace
 ---
 
 # Consultant — asystent obsługi klienta NASK

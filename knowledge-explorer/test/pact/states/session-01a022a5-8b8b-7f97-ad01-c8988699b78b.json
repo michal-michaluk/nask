@@ -1,0 +1,81 @@
+{
+  "sessionId": "01a022a5-8b8b-7f97-ad01-c8988699b78b",
+  "filePath": "/fixtures/sessions/2026-08-21T04-47-49-643Z_01a022a5-8b8b-7f97-ad01-c8988699b78b.jsonl",
+  "header": {
+    "id": "01a022a5-8b8b-7f97-ad01-c8988699b78b",
+    "cwd": "/Users/michal/workspace/bottega-ai-mind",
+    "timestamp": "2026-08-21T04:47:49.643Z",
+    "parentSession": "/fixtures/sessions/2026-08-21T04-40-00-000Z_parent.jsonl"
+  },
+  "sessionName": "general#82cc404d",
+  "leafId": "e95452b7",
+  "tree": [],
+  "context": {
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are implementing the pact provider-verify gate (mocked adapters)."
+          }
+        ],
+        "timestamp": 1787287669646
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "thinking",
+            "thinking": "Let me start by reading the source of truth documents, then explore the workspace structure to understand what I'm working with.",
+            "thinkingSignature": "reasoning_content"
+          },
+          {
+            "type": "toolCall",
+            "toolCallId": "call_00_LdvvTrOoGy4SL3SXRa8h6626",
+            "toolName": "read",
+            "input": {
+              "path": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/docs/specs/ui-quality-gates.md"
+            }
+          },
+          {
+            "type": "toolCall",
+            "toolCallId": "call_01_0KefdV3cuSplJn961ubY6170",
+            "toolName": "read",
+            "input": {
+              "path": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example/AGENTS.md"
+            }
+          }
+        ],
+        "api": "openai-completions",
+        "provider": "deepseek",
+        "model": "deepseek-v4-flash",
+        "usage": {
+          "input": 12,
+          "output": 34,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "reasoning": 5,
+          "totalTokens": 51,
+          "cost": {
+            "input": 0.000001,
+            "output": 0.000001,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0.000002
+          }
+        },
+        "stopReason": "stop",
+        "timestamp": 1787287669646,
+        "responseId": "mock-response-id-a",
+        "rawStopReason": "stop"
+      }
+    ],
+    "entryIds": ["1ae3fee3", "28da21d1"],
+    "thinkingLevel": "high",
+    "model": {
+      "provider": "deepseek",
+      "modelId": "deepseek-v4-flash"
+    }
+  }
+}

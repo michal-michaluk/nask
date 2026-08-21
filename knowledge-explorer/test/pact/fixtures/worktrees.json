@@ -1,0 +1,14 @@
+{
+  "projectRoot": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+  "projectKey": "/Users/michal/workspace/bottega-ai-mind/blueprints/web-agentic/example",
+  "isGit": true,
+  "isTopLevel": false,
+  "currentWorktreePath": null,
+  "worktrees": [
+    {
+      "path": "/Users/michal/workspace/bottega-ai-mind/blueprints",
+      "branch": "main",
+      "isMain": true
+    }
+  ]
+}
