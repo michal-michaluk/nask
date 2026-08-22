@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Verify research tooling and scaffold TARGET workspace",
+      "description": "Check EXA_API_KEY, parallel-cli, jq availability. Create TARGET dir structure (breach-leak-data/) with subfolders. Write research-log.md skeleton. Confirm issues-log.md at sibling path is untouched.",
+      "status": "completed",
+      "activeForm": "Verifying tooling and scaffolding TARGET",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319398486,
+      "updatedAt": 1787320028820
+    },
+    {
+      "id": "2",
+      "subject": "Research + write leaf 1: breach aggregation & notification (HIBP, HPI, GDPR/NIS2/HIPAA)",
+      "description": "Deep-dive HIBP API v3 (breach index, data classes, range search, k-anonymity, rate limits), Pwned Passwords, Domain Search, subscription notifications; HPI Identity Leak Checker; GDPR 72h / NIS2 / HIPAA breach notification. Fetch official pages. Write focused .md files under TARGET.",
+      "status": "completed",
+      "activeForm": "Researching and writing leaf 1 (breach aggregation & notification)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319398487,
+      "updatedAt": 1787320220855
+    },
+    {
+      "id": "3",
+      "subject": "Research + write leaf 2: leak & credential search engines",
+      "description": "Dehashed, LeakCheck, Snusbase, IntelX, CheckLeaked, Leakpeek, ScatteredSecrets; normalization/telemetry of breach dumps; legitimate IR/OSINT use cases. Write focused .md files under TARGET.",
+      "status": "completed",
+      "activeForm": "Researching and writing leaf 2 (leak & credential search engines)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319398487,
+      "updatedAt": 1787320425922
+    },
+    {
+      "id": "4",
+      "subject": "Research + write leaf 3: dark web & underground markets",
+      "description": "BreachForums, Exploit.in, XSS.is, legacy RaidForums, Telegram leak channels/bots, ransomware leak sites (LockBit, BlackCat/ALPHV, Cl0p), Tor/onion services, dark-web monitoring vendors (Recorded Future, Flashpoint, Searchlight Cyber, Digital Shadows). Write focused .md files under TARGET.",
+      "status": "completed",
+      "activeForm": "Researching and writing leaf 3 (dark web & underground markets)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319398488,
+      "updatedAt": 1787320630413
+    },
+    {
+      "id": "5",
+      "subject": "Research + write leaf 4: compromised passwords & credential-stuffing defense",
+      "description": "HIBP Pwned Passwords SHA-1 prefix range API + offline NTLM/SHA-1 downloads, k-anonymity mechanics, NIST SP 800-63B guidance, credential stuffing vs password spraying, breached-password blocklists, zxcvbn. Write focused .md files under TARGET.",
+      "status": "completed",
+      "activeForm": "Researching and writing leaf 4 (compromised passwords & credential-stuffing defense)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319398489,
+      "updatedAt": 1787320876713
+    },
+    {
+      "id": "6",
+      "subject": "Write README.md, sources-and-references.md, finalize research-log.md",
+      "description": "Produce area index README.md with TOC + glossary + quick links; sources-and-references.md with every URL cited; finalize research-log.md. Validate all Mermaid diagrams and cross-links.",
+      "status": "completed",
+      "activeForm": "Finalizing README, sources, and research log",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319398489,
+      "updatedAt": 1787321148846
+    }
+  ]
+}

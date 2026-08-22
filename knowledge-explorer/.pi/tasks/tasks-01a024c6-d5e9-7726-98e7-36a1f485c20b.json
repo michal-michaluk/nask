@@ -1,0 +1,65 @@
+{
+  "nextId": 6,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research: authentication standards (SPF/DKIM/DMARC/BIMI/ARC)",
+      "description": "Research SPF (RFC 7208), DKIM (RFC 6376/8301/8463), DMARC (RFC 7489), BIMI, ARC (RFC 8617), DNS syntax + alignment relaxed/strict. Both exa + parallel engines. Primary sources: RFC editor.",
+      "status": "in_progress",
+      "activeForm": "Researching authentication standards",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323487118,
+      "updatedAt": 1787323503715
+    },
+    {
+      "id": "2",
+      "subject": "Research: transport security (MTA-STS/DANE/TLSA/STARTTLS/TLS-RPT)",
+      "description": "Research MTA-STS (RFC 8461), DANE/TLSA (RFC 6698/7671/7672), STARTTLS (RFC 3207), TLS-RPT (RFC 8460). Both engines.",
+      "status": "pending",
+      "activeForm": "Researching transport security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323487119,
+      "updatedAt": 1787323487119
+    },
+    {
+      "id": "3",
+      "subject": "Research: filtering & anti-spam tooling",
+      "description": "Research Rspamd, SpamAssassin, OpenDMARC, OpenDKIM, MailScanner, greylisting, Spamhaus/URIBL blocklists. Both engines + project docs.",
+      "status": "pending",
+      "activeForm": "Researching filtering and anti-spam",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323487119,
+      "updatedAt": 1787323487119
+    },
+    {
+      "id": "4",
+      "subject": "Research: phishing defense & simulation",
+      "description": "Research GoPhish, anti-phishing headers, BIMI brand indicators, user awareness, spear-phishing TTPs (MITRE ATT&CK). Both engines.",
+      "status": "pending",
+      "activeForm": "Researching phishing defense",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323487120,
+      "updatedAt": 1787323487120
+    },
+    {
+      "id": "5",
+      "subject": "Write knowledge repository files",
+      "description": "Write all .md files under TARGET: leaf topic files, README.md (index+TOC+glossary+quick links), sources-and-references.md, research-log.md. Valid Mermaid diagrams, no truncation.",
+      "status": "pending",
+      "activeForm": "Writing knowledge repository",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323487120,
+      "updatedAt": 1787323487120
+    }
+  ]
+}

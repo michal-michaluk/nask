@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Load research skill + reference instructions",
+      "description": "Read research/SKILL.md and research/references/ (exa-search, parallel-web-search, exa-contents, parallel-web-extract, parallel-deep-research) to understand mandated workflow.",
+      "status": "completed",
+      "activeForm": "Loading research skill instructions",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787320498459,
+      "updatedAt": 1787320584837
+    },
+    {
+      "id": "2",
+      "subject": "Research SBOM & provenance leaf topics",
+      "description": "Deep research on CycloneDX ECMA-424, SPDX 3.0 ISO/IEC 5962, SWID ISO/IEC 19770-2, VEX, SLSA levels 1-4, in-toto, Sigstore (cosign/Fulcio/Rekor), TUF/Notary, GUAC using exa + parallel engines, cross-checked.",
+      "status": "completed",
+      "activeForm": "Researching SBOM & provenance topics",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787320498459,
+      "updatedAt": 1787321174317
+    },
+    {
+      "id": "3",
+      "subject": "Research scanning & dependency analysis topics",
+      "description": "Deep research on Syft, Grype, Trivy, osv-scanner, Dependabot, Dependency-Track, Snyk, Sonatype OSS Index using exa + parallel engines, cross-checked.",
+      "status": "completed",
+      "activeForm": "Researching scanning tools",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787320498460,
+      "updatedAt": 1787321174318
+    },
+    {
+      "id": "4",
+      "subject": "Research supply-chain threats topics",
+      "description": "Deep research on dependency confusion, typosquatting, compromised CI/CD, backdoored dependencies (xz-utils), malicious packages, OWASP Top 10 CI/CD, signed commits (git sigstore, GPG/SSH).",
+      "status": "completed",
+      "activeForm": "Researching supply-chain threats",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787320498460,
+      "updatedAt": 1787321174319
+    },
+    {
+      "id": "5",
+      "subject": "Research fuzzing & hardening topics",
+      "description": "Deep research on OSS-Fuzz, AFL++/libFuzzer, Honggfuzz, SLSA provenance in practice, SBOM registries (GUAC).",
+      "status": "completed",
+      "activeForm": "Researching fuzzing & hardening",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787320498460,
+      "updatedAt": 1787321174320
+    },
+    {
+      "id": "6",
+      "subject": "Write knowledge repository files under TARGET",
+      "description": "Produce README.md, sources-and-references.md, research-log.md, and per-leaf-topic .md files with valid Mermaid diagrams, exact standards versions, no truncation. All under TARGET.",
+      "status": "in_progress",
+      "activeForm": "Writing knowledge repository files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787320498461,
+      "updatedAt": 1787321174320
+    }
+  ]
+}

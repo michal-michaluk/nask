@@ -1,0 +1,78 @@
+{
+  "search_id": "search_796240fed3615958c0937332da9ff503",
+  "session_id": "session_796240fed3615958c0937332da9ff503",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://slcyber.io/dark-web/breachforums/",
+      "title": "BreachForums: Dark Web Data Leaks | Searchlight Cyber",
+      "publish_date": "2026-06-29",
+      "excerpts": [
+        "[](https://slcyber.io)\n\nContact us\n\n* [The Dark Web Hub](https://slcyber.io/dark-web-hub)\n* BreachForums\n\n# BreachForums\n\n### Active Since\n\n### March 2022\n\n### Dark web or Clear web\n\n### Dark web and clear web\n\n### Predominant Language\n\n### English\n\n### Known admins / moderators\n\n### Baphomet, ShinyHunters, Manitora, dedale\n\n### BreachForums is the successor to RaidForums, a site that was seized in operation \u201cTOURNIQUET\u201d in a complex law enforcement effort that led to the forum\u2019s administrator and two of his accomplices being arrested.\n\nLike its predecessor, BreachForums specializes in trading leaked databases and other cybercrime, with its users sharing exploits, tips, and tools. Also like RaidForums, BreachForums has run into trouble with law enforcement.\n\nThe forum was temporarily shut down in March 2023 following the [arrest](https://www.darkreading.\n\n...\n\nMuch of the userbase has turned against the previous administrator pompompurin after the charges against him included child pornography possession.\n\n### update may 2024\n\nOnce again, BreachForums has gone through a cycle of disappearing and re-appearing. On Wednesday May 15, popular hacking and data leaks forum was [seized](https://www.bleepingcomputer.com/news/security/fbi-seize-breachforums-hacking-forum-used-to-leak-stolen-data/?utm_campaign=News%20and%20Insights&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz-93OH-_QngtuOGutYmsng4Xox2eImDn7JkMKcYQulosPgJtsomr8ZwId6SIO0BsomOeWZBy) by the FBI. The site\u2019s clear web and dark web domains showed a seizure notice, and its Telegram groups displayed a message warning that they were now under the control of the FBI.\n\nHowever, just two weeks later the forum [returned](https://www.hackread.com/breach-forums-return-clearnet-dark-web-fbi-seizure/) , with its admins regaining control of its clear web domain and starting a new dark web site.\n\n...\n\nRuTor has been a prominent forum in the Russian dark web scene since 2015, with threads that span multiple pages - and years - on topics ranging from drugs, fraud, computer programming and current affairs.\n\n[Read](https://slcyber.io/dark-web/rutor/)\n\nThe Dark Web Hub\n\n### LeakBase [offline]\n\nLeakBase is a relative newcomer that gained popularity during the period of BreachForum disruption as an alternative source of hacked or leaked databases.\n\n[Read](https://slcyber.io/dark-web/leakbase/)\n\nThe Dark Web Hub\n\n### Dread\n\nDread is a dark web forum that was born out of Reddit\u2019s clampdown on discussions around dark web markets. It is popular among dark web netizens involved in the market scene or interested in cybercrime.\n\n[Read](https://slcyber.io/dark-web/dread/)\n\nThe Dark Web Hub\n\n### Cracked\n\nCracked is a clear web hacking forum that takes its name from the act of \u201ccracking\u201d, slang for breaking into accounts or software.\n\n[Read](https://slcyber.io/dark-web/cracked/)"
+      ]
+    },
+    {
+      "url": "https://www.drupal.org/project/pwned_passwords",
+      "title": "Pwned Passwords (Have I Been Pwned / HIBP) | Drupal.org",
+      "publish_date": "2026-08-03",
+      "excerpts": [
+        "... project-images/Pwned_Password___Admin.jpg)\n\nThis module uses the [Have I Been Pwned - HIBP \"Passwords\" API v2](https://haveibeenpwned.com/API/v2#PwnedPasswords) to validate passwords entered by a user ... Hunt explains in [this article](https://w"
+      ]
+    },
+    {
+      "url": "https://cipherssecurity.com/tools/hibp-check",
+      "title": "HIBP Password Check \u2014 Free Breach Lookup (k-Anonymity)",
+      "publish_date": "2026-05-15",
+      "excerpts": [
+        "... Skip to content](#content)\n\n[TOOLS](/tools/) /  HIBP CHECK\n\n# Have I Been Pwned \u2014 Password Check\n\nCheck whether a password appears in known data breaches using HIBP\u2019s k-anonymity API. We SHA-1 the password in your browser and only send the first"
+      ]
+    },
+    {
+      "url": "https://www.bleepingcomputer.com/news/security/credentials-are-still-king-leaked-credentials-data-breaches-and-dark-web-markets",
+      "title": "Credentials are Still King: Leaked Credentials, Data Breaches and Dark Web Markets",
+      "publish_date": "2024-01-18",
+      "excerpts": [
+        "Tier 1 leaked credentials result from a third-party application/service breaches, and all of the users of that service having their passwords compromised and distributed in a data dump on the dark web. This is what most people think of when they talk about \u201cleaked credentials.\u201d\n\nAs an example, let\u2019s say the fictional corporation Scatterholt has user logins with hundreds of thousands of consumer logins. Attackers breach Scatterholt and access the identity and access management system, then they steal these credentials and leak them onto the dark web.\n\nIt\u2019s easy enough for Scatterholt corporation  to force a password reset across all users, but chances are these users have reused the same password across many services.\n\nThis leak allows threat actors to use brute forcing/pentesting tools to attempt to brute force credentials for thousands of users on other applications that they may have used the same password for.\n\n#### Defending Against Tier 1 Leaked Credentials"
+      ]
+    },
+    {
+      "url": "https://sugggest.com/software/dehashed",
+      "title": "DeHashed: OSINT Tool for Breach Data Search | Sugggest",
+      "publish_date": "2024-02-16",
+      "excerpts": [
+        "com/software/dehashed \"Share on Facebook\") [](https://twitter.com/intent/tweet?url=https://sugggest.com/software/dehashed&text=DeHashed \"Share on X\") [](https://www.reddit.com/submit?url=https://sugggest.com/software/dehashed&title=DeHashed \"Share on Reddit\")\n\n## DeHashed: OSINT Tool for Breach Data Search\n\nDiscover if your personal info has been leaked in data breaches with DeHashed, an OSINT tool searching emails, usernames, passwords and more.\n\n## What is DeHashed?\n\nDeHashed is an online threat intelligence tool used to check if personal information like emails, usernames, passwords, domains, IP addresses, or phone numbers have been compromised in data breaches and exposed online. It has one of the largest databases of leaked databases, with over 19 billion records collected from thousands of breaches.\n\n...\n\nOverall, DeHashed helps individuals and businesses discover if and where their information has been compromised online so they can take action to avoid further misuse or fraud.\n\n## DeHashed Features\n\n### Features\n\n1. Search leaked databases for email addresses, usernames, passwords, IP addresses, domains, phone numbers\n2. View breach details like date, origin, severity, and number of accounts leaked\n3. Monitor accounts and assets to get alerts on new leaks and compromises\n4. Analyze account hygiene and recommend steps to improve security\n5. Integrate with other security tools through API\n\n### Pricing\n\n* Freemium\n* Subscription-Based\n\n### Pros\n\nComprehensive database of leaked credentials and accounts\n\n  \nEasy to search for compromised accounts\n\n  \nMonitoring helps secure accounts proactively\n\n  \nDetailed breach information and impact analysis\n\n  \nAPI enables automation and workflows\n\n### Cons\n\nDoes not prevent credential stuffing or abuse of leaked data\nMonitoring limited to known breaches in database\n\n  \nRequires manual steps to secure compromised accounts\n\n  \nDoes not confirm if leaked credentials are valid/in use\n\n  \nAPI has usage limits for free tier\n\n## Official Links\n\n[**Official Website** https://www.dehashed.com/](https://www.dehashed.com/)\n\n## Reviews & Ratings\n\n[Login to Review](https://sugggest.com/login?next=/software/dehashed/review/)\n\n##### No reviews yet\n\nBe the first to share your experience with DeHashed!\n\n[Login to Review](https://sugggest.com/login?next=/software/dehashed/review/)\n\n## The Best DeHashed Alternatives\n\nView all DeHashed alternatives with detailed comparison \u2192\n\n#### Top Security & Privacy\nand Password Management\nand other similar apps like DeHashed\n\n  \nHave I been pwned? icon 0\n\n## Have I been pwned?\n\nHave I been pwned? is a website created by security expert Troy Hunt in 2013 after a series of major data breaches resulted in millions of user account details being leaked online.\n\n...\n\nKey features of Snusbase CRM include:Contact Management - Store all contact details including emails,...\n\nCompare Snusbase and DeHashed\n\nSnusbase image\n\nLeakBase icon 0\n\n## LeakBase\n\nLeakBase is a database that contains email addresses and passwords that have been obtained from data breaches and illegal hacking activities. The database can be searched to see if your email address and any associated passwords have been compromised in a data breach.The database contains information on billions of email...\n\nCompare LeakBase and DeHashed\n\nLeakBase image\n\nWe Leak Info icon 0\n\n## We Leak Info\n\nWe Leak Info is a website that has compiled and published personal information on individuals without their consent. This includes full names, addresses, phone numbers, email addresses, IP addresses, and other sensitive details.While the site claims to promote transparency, publishing private information without permission is unethical and in many places...\n\nCompare We Leak Info and DeHashed\n\n...\n\nBreachNet is an open-source network mapping and scanning tool developed as an alternative to Nmap. It provides much of the same functionality as Nmap for discovering hosts, open ports, services, and potential vulnerabilities on a network.Key features of BreachNet include:Host discovery - it can ping sweep a network to find...\n\nCompare BreachNet and DeHashed\n\nLeakCheck icon 0\n\n## LeakCheck\n\nLeakCheck is an open-source memory leak detection library for C/C++ applications. It helps developers identify and fix memory leaks during development, avoiding difficult-to-diagnose issues later on.Integrating LeakCheck only requires linking the library during compilation. From there, it automatically intercepts common memory allocation functions like malloc and new to track allocations....\n\nCompare LeakCheck and DeHashed\n\nLeakCheck image\n\nLeakedSource icon 0\n\n## LeakedSource\n\n...\n\nIt works by maintaining a database of emails and passwords that have been leaked in data breaches from various websites and online services.Users can enter their email addresses or passwords on BreachNet.pw...\n\nCompare BreachNet.pw and DeHashed\n\nLeakCheck.cc icon 0\n\n## LeakCheck.cc\n\nLeakCheck.cc is an open-source memory leak detection library for C++ applications. It allows developers to easily integrate leak checking into their C++ code base with minimal effort.LeakCheck.cc tracks all allocations made in the program using custom overloads of the new and delete operators. At any time, developers can dump a...\n\nCompare LeakCheck.cc and DeHashed\n\nLeakCheck"
+      ]
+    },
+    {
+      "url": "https://checkleaked.cc/",
+      "title": "Data Breach Search Engine & Leak Checker \u2014 CheckLeaked",
+      "publish_date": null,
+      "excerpts": [
+        "CHECKLEAKED.CC\n\nLoading\n\nSkip to main content\n\nCheckLeaked Breach Intelligence\n\nHome\n\nSearch & Check\n\nDeep Search\n\nCheck your Account\n\nDehashed Search\n\nGoogle Checker\n\nGet Whatsapp Profile Information\n\nLeakRadar NEW\n\nIntelligence\n\nBreaches\n\nNews\n\nIs your password strong enough?\n\nTools & Bots\n\nTools\n\nBots\n\nWormGPT Bot\n\nChrome Extension\n\nAccount & Help\n\nPricing\n\nRedeem\n\nFAQ\n\nContact\n\nTour this page\n\nSRV 2026/08/17 15:20:48 UTC\n\n[Updates](https://x.com/checkleaked)\n\nDark Mode\n\nParticles\n\nHide Chat Box\n\nWe have no relation with leakcheck.io besides using their api to provide part of our service Powered by Leakcheck.io\n\nCheckLeaked.cc\n\nClassic site English Login / Register\n\nCheckLeaked.cc \u25b8 Live breach intelligence\n\n# Your credentials are already out there. Find them first.\n\nProtect your account, discover its leaks, avoid using insecure passwords. Secure your company and your person, know the passwords and information that hackers already have about you.\n\n\u25b8 Search"
+      ]
+    },
+    {
+      "url": "https://dailydarkweb.net/breachforums-database-allegedly-leaked",
+      "title": "BreachForums Database Allegedly Leaked  - Daily Dark Web",
+      "publish_date": "2024-07-24",
+      "excerpts": [
+        "No Result\n\nView All Result\n\n[Daily Dark Web](https://dailydarkweb.net/)\n\nNo Result\n\nView All Result\n\n[Home](https://dailydarkweb.net) [Data Breaches](https://dailydarkweb.net/data-breaches/)\n\n# BreachForums Database Allegedly Leaked\n\n[July 24, 2024](https://dailydarkweb.net/breachforums-database-allegedly-leaked/)\n\nReading Time: 1 min read\n\n[BreachForums Database Allegedly Leaked](https://dailydarkweb.net/wp-content/uploads/2024/07/breach_data_1_f.png)\n\nA threat actor published a database allegedly belongs to Breach Forums on a Telegram channel. Breach Forums, was an online platform and community primarily used by cybercriminals and hackers that serves as a marketplace and discussion board for trading and selling stolen data, hacking tools, and other illicit goods and services.\n\nThe alleged leak of the full BreachForum v1 database reportedly contains comprehensive records up to November 29, 2022."
+      ]
+    },
+    {
+      "url": "https://haveibeenpwned.com/api/v3",
+      "title": "Have I Been Pwned: API Documentation",
+      "publish_date": null,
+      "excerpts": [
+        "A range search typically returns approximately 800 hash suffixes, although this number will differ depending on the hash prefix being searched for and will increase as more passwords are added. There are 1,048,576 different hash prefixes between 00000 and FFFFF (16^5) and every single one will return HTTP 200; there is no circumstance in which the API should return HTTP 404. Read more about how k-anonymity and the Pwned Passwords range search protects searched passwords."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    }
+  ],
+  "warnings": []
+}

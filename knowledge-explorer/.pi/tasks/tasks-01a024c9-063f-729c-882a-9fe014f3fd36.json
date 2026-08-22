@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Load research skill and references",
+      "description": "Read /Users/michal/.agents/skills/research/SKILL.md and all reference files (exa-search-instructions.md, parallel-web-search-instructions.md, exa-contents-instructions.md, parallel-web-extract-instructions.md, parallel-deep-research-instructions.md) to establish the research workflow.",
+      "status": "completed",
+      "activeForm": "Loading research skill and references",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323560238,
+      "updatedAt": 1787323741916
+    },
+    {
+      "id": "2",
+      "subject": "Research SOAR & security automation",
+      "description": "Research Shuffle, n8n, StackStorm, TheHive + Cortex, playbook/runbook automation, incident enrichment using exa + parallel web search. Verify with official docs.",
+      "status": "completed",
+      "activeForm": "Researching SOAR & security automation",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323560238,
+      "updatedAt": 1787324384965
+    },
+    {
+      "id": "3",
+      "subject": "Research BAS (Breach & Attack Simulation)",
+      "description": "Research Atomic Red Team, Infection Monkey, MITRE Caldera, SafeBreach, automated adversary emulation. Verify with official docs/GitHub.",
+      "status": "in_progress",
+      "activeForm": "Researching BAS tools",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323560238,
+      "updatedAt": 1787324384966
+    },
+    {
+      "id": "4",
+      "subject": "Research purple teaming & continuous validation",
+      "description": "Research purple-team methodology, ATT&CK coverage mapping, detection validation (attack → detect loop), metrics. Verify against MITRE docs.",
+      "status": "pending",
+      "activeForm": "Researching purple teaming",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323560239,
+      "updatedAt": 1787323560239
+    },
+    {
+      "id": "5",
+      "subject": "Research SOC operations",
+      "description": "Research SOC tiers/roles, alert triage, use-case engineering, detection lifecycle, MTTD/MTTR, 24x7 ops. Verify with authoritative sources.",
+      "status": "pending",
+      "activeForm": "Researching SOC operations",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323560239,
+      "updatedAt": 1787323560239
+    },
+    {
+      "id": "6",
+      "subject": "Write knowledge repository files",
+      "description": "Write README.md (index + TOC + glossary + quick links), leaf topic .md files, sources-and-references.md, research-log.md under TARGET /Users/michal/.agents/knowledge/cryptography-cybersecurity/soc-soar-bas/. Valid Mermaid diagrams, exact tool names, ATT&CK mappings.",
+      "status": "pending",
+      "activeForm": "Writing knowledge repository files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323560239,
+      "updatedAt": 1787323560239
+    }
+  ]
+}

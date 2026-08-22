@@ -1,0 +1,113 @@
+{
+  "nextId": 10,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Scaffold TARGET directory structure and research-log skeleton",
+      "description": "Create subfolders under /Users/michal/.agents/knowledge/cryptography-cybersecurity/crypto-engineering/ for the 7 leaf topics. Initialize research-log.md skeleton (coverage gaps, broken resources, rejected sources).",
+      "status": "completed",
+      "activeForm": "Scaffolding TARGET directory",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477094,
+      "updatedAt": 1787319726607
+    },
+    {
+      "id": "2",
+      "subject": "Topic 1: Crypto libraries & frameworks knowledge files",
+      "description": "Research (exa+parallel) and write focused .md files covering OpenSSL 3.x, BoringSSL, LibreSSL, libsodium/NaCl, Tink, Botan, mbedTLS, wolfSSL, ring, crypto++, WebCrypto, age/rage, GnuPG/libgcrypt, EverCrypt/HACL*, RustCrypto; API design low-level vs misuse-resistant; comparison. Exact names, RFC/FIPS/PKCS numbers, URLs.",
+      "status": "completed",
+      "activeForm": "Writing crypto libraries files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477095,
+      "updatedAt": 1787319874271
+    },
+    {
+      "id": "3",
+      "subject": "Topic 2: Transport protocols knowledge files",
+      "description": "TLS 1.2/1.3 handshake, forward secrecy, 0-RTT, ALPN; DTLS; QUIC/HTTP3; mTLS; SSH; IPsec/IKEv2; Noise; WireGuard; PKCS#1/#5/#7/#8/#11/#12; CMS/S-MIME. Exact RFC numbers, URLs.",
+      "status": "completed",
+      "activeForm": "Writing transport protocols files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477095,
+      "updatedAt": 1787320052171
+    },
+    {
+      "id": "4",
+      "subject": "Topic 3: PQC engineering knowledge files",
+      "description": "liboqs, Open Quantum Safe, PQClean, OpenSSL/BoringSSL PQC providers, hybrid KEM X25519+ML-KEM, crypto-agility & crypto inventory. FIPS 203/204/205/206. Exact versions and URLs.",
+      "status": "completed",
+      "activeForm": "Writing PQC engineering files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477095,
+      "updatedAt": 1787320099397
+    },
+    {
+      "id": "5",
+      "subject": "Topic 4: Advanced crypto tooling knowledge files",
+      "description": "FHE (SEAL, OpenFHE, TFHE-rs, HElib, Lattigo, Concrete), MPC (MP-SPDZ), ZK (Circom, Halo2, libsnark, Arkworks). Exact project names, languages, URLs.",
+      "status": "completed",
+      "activeForm": "Writing advanced tooling files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477096,
+      "updatedAt": 1787320187405
+    },
+    {
+      "id": "6",
+      "subject": "Topic 5: Key & secret management knowledge files",
+      "description": "Vault, OpenBao, SOPS, External Secrets Operator, sealed-secrets, Conjur, Infisical, Doppler; KEK/DEK envelope encryption, key rotation, BYOK/HYOK; NIST SP 800-57. Exact URLs.",
+      "status": "completed",
+      "activeForm": "Writing key management files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477097,
+      "updatedAt": 1787320271554
+    },
+    {
+      "id": "7",
+      "subject": "Topic 6: PKI & X.509 knowledge files",
+      "description": "CA hierarchy, CSR, CRL, OCSP stapling, CT (RFC 6962), ACME (RFC 8555), Let's Encrypt, Certbot, step-ca, Boulder, EJBCA, Dogtag, OpenXPKI, XiPKI, cert-manager, mkcert, CFSSL. Exact URLs.",
+      "status": "completed",
+      "activeForm": "Writing PKI/X.509 files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477097,
+      "updatedAt": 1787320371601
+    },
+    {
+      "id": "8",
+      "subject": "Topic 7: HSM / TPM / TEE knowledge files",
+      "description": "HSM (Thales Luna, Utimaco, Entrust, YubiHSM, Nitrokey HSM), TPM 2.0 (sealed storage, remote attestation), TEE (SGX/TDX, SEV-SNP, TrustZone/CCA), smart cards (OpenSC, libp11, SoftHSM2, YubiKey PIV/OpenPGP/FIDO); PKCS#11, FIPS 140-2/140-3, CC EAL, SP 800-73. Exact URLs.",
+      "status": "completed",
+      "activeForm": "Writing HSM/TPM/TEE files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477098,
+      "updatedAt": 1787320504191
+    },
+    {
+      "id": "9",
+      "subject": "Write README.md index, sources-and-references.md, finalize research-log.md",
+      "description": "Area index README (overview, TOC, glossary, quick links), full bibliography sources-and-references.md, complete research-log.md with coverage gaps/broken resources/rejected sources. Validate Mermaid blocks and markdown.",
+      "status": "completed",
+      "activeForm": "Writing index and bibliography",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319477099,
+      "updatedAt": 1787320864900
+    }
+  ]
+}

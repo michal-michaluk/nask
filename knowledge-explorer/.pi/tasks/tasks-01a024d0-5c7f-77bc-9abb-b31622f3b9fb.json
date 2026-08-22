@@ -1,0 +1,71 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research differential privacy (topic 1)",
+      "description": "Research epsilon/δ-DP definitions, mechanisms (Laplace, Gaussian, exponential), composition theorems, and libraries (OpenDP, Google Differential Privacy, SmartNoise/SQL, Tumult Analytics). Use exa + parallel search engines, cross-check, extract content from official docs (opendp.org, google/differential-privacy GitHub, smartnoise-sdk, tumult).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787324424043,
+      "updatedAt": 1787324424043
+    },
+    {
+      "id": "2",
+      "subject": "Research anonymization & de-identification (topic 2)",
+      "description": "Research k-anonymity, l-diversity, t-closeness, pseudonymization vs anonymization GDPR distinction, re-identification risks. Sources: gdpr.eu, academic papers (Sweeney, Machanavajjhala, Li), NIST guidance.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787324424043,
+      "updatedAt": 1787324424043
+    },
+    {
+      "id": "3",
+      "subject": "Research anonymity networks (topic 3)",
+      "description": "Research Tor (onion routing, hidden services), I2P, mixnets; threat models, traffic-analysis resistance. Sources: torproject.org, geti2p.net, mixnet papers (Katzenbeisser, Loopix, Nym).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787324424044,
+      "updatedAt": 1787324424044
+    },
+    {
+      "id": "4",
+      "subject": "Research synthetic data & PET deployment (topic 4)",
+      "description": "Research synthetic data generation (SDV, CTGAN), PET integration in analytics pipelines, MPC/FHE-based private analytics. Sources: NIST synthetic data report, OpenMined, PySyft, TF Encrypted, SEAL, HELib.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787324424044,
+      "updatedAt": 1787324424044
+    },
+    {
+      "id": "5",
+      "subject": "Write leaf topic MD files",
+      "description": "Write focused, production-grade .md files for each leaf topic under TARGET: differential-privacy.md, anonymization-de-identification.md, anonymity-networks.md, synthetic-data-pet-deployment.md. Valid mermaid diagrams, exact definitions, no truncation.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787324424044,
+      "updatedAt": 1787324424044
+    },
+    {
+      "id": "6",
+      "subject": "Write README, sources, research log",
+      "description": "Write README.md (area index + TOC + glossary + quick links), sources-and-references.md (full bibliography), research-log.md (coverage gaps, broken resources). Validate all mermaid blocks parse.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787324424045,
+      "updatedAt": 1787324424045
+    }
+  ]
+}

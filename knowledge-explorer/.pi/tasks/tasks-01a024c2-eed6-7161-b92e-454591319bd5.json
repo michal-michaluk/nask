@@ -1,0 +1,53 @@
+{
+  "nextId": 5,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research Android security (platform model, APK/signing, tools, root detection)",
+      "description": "Run exa + parallel searches on: Android SELinux/app sandboxing/permission model; APK structure + APK signing v1/v2/v3; tools MobSF, Frida, objection, APKTool, JADX, Magisk, ADB, drozer; root detection + certificate pinning bypass. Collect URLs + extract content for accurate tool names, versions, and mechanisms.",
+      "status": "in_progress",
+      "activeForm": "Researching Android security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323231689,
+      "updatedAt": 1787323244931
+    },
+    {
+      "id": "2",
+      "subject": "Research iOS security (platform model, tools, jailbreak detection)",
+      "description": "Run exa + parallel searches on: iOS Secure Enclave, code signing, App Transport Security, App Store review; tools checkra1n, Corellium, libimobiledevice, Frida, objection; jailbreak detection techniques. Collect URLs + extract content.",
+      "status": "pending",
+      "activeForm": "Researching iOS security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323231690,
+      "updatedAt": 1787323231690
+    },
+    {
+      "id": "3",
+      "subject": "Research OWASP MASVS/MASTG/Mobile Top 10",
+      "description": "Run exa + parallel searches on: OWASP MASVS v2.x (levels, control IDs, MASWE), MASTG (chapters, testing techniques, tools), OWASP Mobile Top 10 (2024/2025 list). Extract exact control IDs like MSTG-PLATFORM-1, MASVS-STORAGE-1, etc.",
+      "status": "pending",
+      "activeForm": "Researching OWASP mobile standards",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323231690,
+      "updatedAt": 1787323231690
+    },
+    {
+      "id": "4",
+      "subject": "Write mobile-security knowledge repo files",
+      "description": "Write all Markdown files under /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/: README.md, sources-and-references.md, research-log.md, per-leaf-topic files in 01-android-security/, 02-ios-security/, 03-mobile-appsec-standards/ with index.md each. Valid Mermaid diagrams, exact control IDs, no truncation.",
+      "status": "pending",
+      "activeForm": "Writing knowledge repo files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323231690,
+      "updatedAt": 1787323231690
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "nextId": 5,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research Android security (platform model, APK/signing, tools, bypasses)",
+      "description": "Background research agent: exa + parallel-cli searches on Android security model (SELinux, app sandboxing, permissions), APK structure & signing v1/v2/v3, tools (MobSF, Frida, objection, APKTool, JADX, Magisk, ADB, drozer), root detection & cert pinning bypass. Save notes + raw JSON under TARGET/research-raw/. Report facts with exact tool names, versions, MASVS control IDs, official doc URLs.",
+      "status": "in_progress",
+      "activeForm": "Researching Android security",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322300689,
+      "updatedAt": 1787322390604
+    },
+    {
+      "id": "2",
+      "subject": "Research iOS security (platform model, tools, jailbreak detection)",
+      "description": "Background research agent: exa + parallel-cli searches on iOS security (Secure Enclave, code signing, App Transport Security, App Store review), tools (checkra1n, Corellium, libimobiledevice, Frida, objection), jailbreak detection. Save notes + raw JSON under TARGET/research-raw/. Report facts with exact tool names, versions, official doc URLs.",
+      "status": "in_progress",
+      "activeForm": "Researching iOS security",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322300689,
+      "updatedAt": 1787322390605
+    },
+    {
+      "id": "3",
+      "subject": "Research OWASP MASVS/MASTG/Mobile Top 10 standards",
+      "description": "Background research agent: exa + parallel-cli searches on OWASP MASVS v2.x (levels, control IDs e.g. MASVS-STORAGE, MASVS-CODE), MASTG (test cases e.g. MASTG-TEST-0001), OWASP Mobile Top 10 2024/2025. Extract from mas.owasp.org official docs. Save notes + raw JSON under TARGET/research-raw/. Report exact control/test IDs, version numbers, dates.",
+      "status": "in_progress",
+      "activeForm": "Researching OWASP mobile standards",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322300690,
+      "updatedAt": 1787322390606
+    },
+    {
+      "id": "4",
+      "subject": "Write mobile-security knowledge repository docs",
+      "description": "After research agents complete, write all knowledge .md files under mobile-security/: README.md (index+TOC+glossary+quick links), sources-and-references.md, research-log.md, and per-leaf-topic files in 01-android-security/, 02-ios-security/, 03-mobile-appsec-standards/. Validate Mermaid diagrams, no truncation. Verify facts against research-raw JSON.",
+      "status": "pending",
+      "activeForm": "Writing knowledge docs",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322390607,
+      "updatedAt": 1787322390607
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "nextId": 14,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Setup TARGET dir + research tooling validation",
+      "description": "Create /Users/michal/.agents/knowledge/cryptography-cybersecurity/governance-compliance/ structure, verify exa + parallel-cli work, keep research artifacts under TARGET/research-notes/.",
+      "status": "completed",
+      "activeForm": "Setting up workspace and validating research tooling",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303257,
+      "updatedAt": 1787323436733
+    },
+    {
+      "id": "2",
+      "subject": "Leaf 1: NIST frameworks (CSF 2.0, SP 800-53 rev5, 800-30, 800-171/171A, RMF, OSCAL, Privacy Framework)",
+      "description": "Research via exa+parallel, cross-check NIST official pages, write focused .md files under TARGET. Exact function/category/subcategory counts, 800-53 control families and baselines, tiers, profiles, 800-30 risk process, RMF steps, OSCAL layers/models.",
+      "status": "in_progress",
+      "activeForm": "Researching and writing NIST frameworks leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303257,
+      "updatedAt": 1787323436733
+    },
+    {
+      "id": "3",
+      "subject": "Leaf 2: ISO/IEC 27000 series",
+      "description": "27001:2022 Annex A 93 controls/4 themes, 27002:2022, 27005, 27701, 27017/27018, 27006. Verify counts and dates from ISO and secondary sources.",
+      "status": "pending",
+      "activeForm": "Researching and writing ISO 27000 leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303258,
+      "updatedAt": 1787323303258
+    },
+    {
+      "id": "4",
+      "subject": "Leaf 3: Audit & attestation (SOC 1/2/3, SSAE 18, ISAE 3402, Type I/II, bridge letters, FedRAMP)",
+      "description": "AICPA TSC criteria, SOC report types, SSAE 18 AT-C 105/205, ISAE 3402, Type I vs II, bridge letters, FedRAMP program (Low/Moderate/High, 3PAO).",
+      "status": "pending",
+      "activeForm": "Researching and writing audit & attestation leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303258,
+      "updatedAt": 1787323303258
+    },
+    {
+      "id": "5",
+      "subject": "Leaf 4: Payment security (PCI DSS v4.0.1, SAQ, ROC, ASV, SSF, 3-D Secure 2, PTS/PIN)",
+      "description": "PCI DSS v4.0/v4.0.1 12 requirements, 6 goals, customized vs defined approach, SAQ A-EP/D/C etc., ROC, ASV, PA-DSS sunset + SSF, 3-D Secure 2.x, PTS/POI PIN. Verify current version/dates (v3.2.1 retirement).",
+      "status": "pending",
+      "activeForm": "Researching and writing payment security leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303258,
+      "updatedAt": 1787323303258
+    },
+    {
+      "id": "6",
+      "subject": "Leaf 5: Healthcare (HIPAA, HITECH, HITRUST CSF, FDA)",
+      "description": "HIPAA Privacy/Security/Breach Notification Rules, ePHI, BAAs, HITECH, HITRUST CSF 11.x, FDA premarket/postmarket cybersecurity (Section 524B, FD&C Act).",
+      "status": "pending",
+      "activeForm": "Researching and writing healthcare leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303259,
+      "updatedAt": 1787323303259
+    },
+    {
+      "id": "7",
+      "subject": "Leaf 6: Privacy (GDPR, ePrivacy, CCPA/CPRA, LGPD, PIPEDA)",
+      "description": "GDPR controller/processor, Art 33/34, DPIA (Art 35), SCCs, DPF; ePrivacy Directive; CCPA/CPRA; LGPD; PIPEDA. Exact article numbers and dates.",
+      "status": "pending",
+      "activeForm": "Researching and writing privacy leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303259,
+      "updatedAt": 1787323303259
+    },
+    {
+      "id": "8",
+      "subject": "Leaf 7: EU cyber resilience (NIS2, CRA, DORA, EU CSA + EUCC)",
+      "description": "NIS2 (Directive 2022/2555), CRA (Reg 2024/2847), DORA (Reg 2022/2554, TLPT, register of information), EU Cybersecurity Act (Reg 2019/881), EUCC. Exact dates: transposition, applicability.",
+      "status": "pending",
+      "activeForm": "Researching and writing EU cyber resilience leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303259,
+      "updatedAt": 1787323303259
+    },
+    {
+      "id": "9",
+      "subject": "Leaf 8: Product & device certification (Common Criteria, FIPS 140-3, FIPS 201/PIV, NIAP, EUCC, CCRA)",
+      "description": "ISO/IEC 15408, EAL1-7, Protection Profiles, CCRA, SOG-IS, NIAP PPs, FIPS 140-3 (Levels 1-4, CMVP), FIPS 201-3 PIV, EUCC under EU CSA.",
+      "status": "pending",
+      "activeForm": "Researching and writing product certification leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303260,
+      "updatedAt": 1787323303260
+    },
+    {
+      "id": "10",
+      "subject": "Leaf 9: Defense & government (CMMC 2.0, STIG/SRG, ATO, RMF)",
+      "description": "CMMC 2.0 levels 1-3, C3PAO, rulemaking status; NIST 800-171 rev3; DISA STIG/SRG; FedRAMP; ATO; RMF in DoD context (DIARMF). Verify dates.",
+      "status": "pending",
+      "activeForm": "Researching and writing defense & government leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303260,
+      "updatedAt": 1787323303260
+    },
+    {
+      "id": "11",
+      "subject": "Leaf 10: Baseline controls & hardening (CIS Controls v8.1, CIS Benchmarks, OWASP ASVS 4.x, Top 10:2025)",
+      "description": "CIS Controls v8.1: 18 controls, 153 safeguards, IG1-3; CIS Benchmarks; OWASP ASVS 4.0.3 (chapters, L1-3); OWASP Top 10 2021 vs 2025 (new release with 12 categories incl. A05 misconfiguration etc.). Verify 2025 Top 10 details.",
+      "status": "pending",
+      "activeForm": "Researching and writing baseline controls leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303261,
+      "updatedAt": 1787323303261
+    },
+    {
+      "id": "12",
+      "subject": "Leaf 11: Standards bodies & coordination orgs",
+      "description": "CISA, ENISA, FIRST, NIST, ISO/IEC JTC 1/SC 27, IETF, OWASP, MITRE, EFF, CERT/CC, CNAs, CSIRTs, ISACs/ISAOs. Founding years, mandates, key products.",
+      "status": "pending",
+      "activeForm": "Researching and writing standards bodies leaf",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303261,
+      "updatedAt": 1787323303261
+    },
+    {
+      "id": "13",
+      "subject": "README.md + sources-and-references.md + research-log.md",
+      "description": "Area index with TOC, glossary, quick links; full bibliography with URLs and access dates; research log with coverage gaps and broken resources.",
+      "status": "pending",
+      "activeForm": "Writing README, bibliography and research log",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323303262,
+      "updatedAt": 1787323303262
+    }
+  ]
+}

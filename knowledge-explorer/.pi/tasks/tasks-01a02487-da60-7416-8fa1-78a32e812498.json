@@ -1,0 +1,131 @@
+{
+  "nextId": 10,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research & write leaf 1: CVE Program & CNA ecosystem",
+      "description": "Subfolder: 01-cve-program/\nFiles to write:\n1) cve-program-and-cna-ecosystem.md — CVE Program governance (CVE Board, Program Secretariat, root CNAs, CNAs, sub-CNAs), CVE ID format CVE-YYYY-NNNNN (sequence number, zero-padding), CNA rules + onboarding steps, CVE Services API (auth, orgs, users, IDs/reserve, records, publish, reject), record states RESERVED/PUBLISHED/REJECTED, cvelistV5 repository and its release cadence.\n2) cve-record-format-v5.md — FULL CVE Record Format v5 JSON schema reproduction. Fetch https://raw.githubusercontent.com/CVEProject/cve-schema/main/schema/CVE_Record_Format.json via curl and reproduce the authoritative schema COMPLETELY: dataType, dataVersion, cveMetadata (cveId, assignerOrgId, assignerShortName, serial, datePublished, dateUpdated, dateReserved, dateRejected, state, requestId, issuer, cveStatus, cveLevels, cveAvailability, plus CNA/ADP container metadata: title, descriptions, affected, problemTypes, references, metrics cvssV3_1/cvssV4_0/ssvc/epss, configurations, impacts, timeline, credits, source, tags, taxonomyMappings, workaround, solution, exploit, providerMetadata). Document record types (CVE, CNAREJECT, ADPFROMPRODUCER/ADPFROMPROVIDER), states, ADP container purpose, and include one full example record.\nCanonical URLs to fetch/search: https://www.cve.org/ , https://www.cve.org/ResourcesSupport/AllResources/CNARules , https://cveproject.github.io/cve-schema/ , https://cveproject.github.io/cve-services-doc/ , https://github.com/CVEProject/cvelistV5 , https://github.com/CVEProject/cve-schema .",
+      "status": "completed",
+      "activeForm": "Researching CVE Program & CNA ecosystem",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457837,
+      "updatedAt": 1787320090774
+    },
+    {
+      "id": "2",
+      "subject": "Research & write leaf 2: NVD & SCAP/CPE/OVAL",
+      "description": "Subfolder: 02-nvd-scap/\nFiles to write:\n1) nvd-api-2.0.md — NVD API 2.0: endpoints (/rest/json/cves/2.0, /rest/json/cpe/2.0, /rest/json/cpematch/2.0, /rest/json/cvehistory/2.0, /rest/json/cvechanged/2.0, /rest/json/source/2.0, /rest/json/cvss/2.0, /rest/json/cvssv4/2.0), query params (cveId, cpeName, cveTag, keywordSearch, keywordExactMatch, virtualMatchString, datePublished/dateModified ranges, cvssV2/V3/V4 filters, resultsPerPage 1-2000, startIndex, noRejected, hasCertAlerts/Notes/KEV/vulnrichment), API key header, rate limits, response JSON (vulnerabilities[].cve with id, sourceIdentifier, published, lastModified, vulnStatus, descriptions, metrics cvssMetricV2/V30/V31/V40, weaknesses, configurations[].nodes[].cpeMatch[].criteria/matchCriteriaId/vulnerable, references), NVD vulnStatus values (Received, Awaiting Analysis, Undergoing Analysis, Analyzed, Modified, Rejected, Deferred).\n2) cpe-2.3.md — CPE 2.3 (NIST SP 800-126r3 / NISTIR 7697): WFN model, URI binding cpe:2.3:part:vendor:product:version:update:edition:language:sw_edition:target_sw:target_hw:other:, formatted string binding, attribute values and allowed chars, part a/o/h, wildcards ANY=* and NA=-, CPE Name generation rules, NVD CPE dictionary + match feed, CPE deprecation, example names.\n3) scap-1.3-oval-xccdf-arf.md — SCAP 1.3 overview (NIST SP 800-126 rev 3) + component spec versions table (CPE 2.3, CCE 5.0, CVE, CVSS 3.1, OVAL 5.11.2, XCCDF 1.2, OCIL 2.0, ARF 1.1, TMSAD 1.0, SWID, etc.), OVAL 5.11.x language (Core, definitions/tests/objects/states/variables, schema families Independent/Windows/Linux/Unix/Apple/etc., OVAL repositories oval.mitre.org), XCCDF 1.2 (Benchmark/Profile/Rule/Group/Value/TestResult/check system), ARF 1.1 (asset identification + results), and CVE<->CPE matching (NVD configurations applicability, cpeMatch feed, matchCriteriaId, deprecated CPE handling).\nCanonical URLs: https://nvd.nist.gov/developers , https://nvd.nist.gov/developers/vulnerabilities , https://nvd.nist.gov/developers/api-workflows , https://csrc.nist.gov/projects/security-content-automation-protocol , https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-126r3.pdf (PDF), https://oval.mitre.org/ , https://oval.mitre.org/language/ , https://scap.nist.gov/ , https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/xccdf , https://csrc.nist.gov/projects/security-content-automation-protocol/specifications/arf .",
+      "status": "completed",
+      "activeForm": "Researching NVD & SCAP/CPE/OVAL",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457837,
+      "updatedAt": 1787320248118
+    },
+    {
+      "id": "3",
+      "subject": "Research & write leaf 3: CWE & CAPEC",
+      "description": "Subfolder: 03-cwe-capec/\nFiles to write:\n1) cwe-top-25-2024.md — FULL 2024 CWE Top 25 Most Dangerous Software Weaknesses: reproduce complete table (Rank, CWE-ID, Name, Score, KEV count/rank change vs 2023, plus verbatim ranking). Document scoring methodology (normalization, frequency from NVD CVE counts, severity from KEV/CVSS, formula) and notable changes vs 2023 (e.g., CWE-787 OOB Write, CWE-79 XSS, CWE-89 SQLi, CWE-352 CSRF, CWE-20 Improper Input Validation, CWE-125 OOB Read, CWE-22 Path Traversal, CWE-78 OS Command Injection, CWE-416 UAF, CWE-862 Missing AuthZ, etc.).\n2) cwe-kev-top-10.md — CWE Top 10 KEV Weaknesses (CWE-658 view, \"Weaknesses in the 2024 CWE Top 10 Most Frequently Exploited Weaknesses\"): reproduce full list + descriptions + mitigations for each.\n3) cwe-hardware-weaknesses.md — CWE Hardware Design view (CWE-1194): reproduce the FULL hardware weakness list (IDs + names + brief descriptions), plus CWE taxonomy structure (Weakness/Base, Class, Variant, Compound; Category; View), CWE ID scheme, main views (CWE-1000 Research Concepts, CWE-1003 Weaknesses for Simplified Mapping, CWE-699 Software Development, CWE-1194 Hardware Design, CWE-1037 OWASP Top Ten, CWE-1200), and how to browse/query the CWE dictionary (XML/CSV downloads).\n4) capec-attack-patterns.md — CAPEC: attack pattern schema fields (ID, Name, Abstraction Meta/Standard/Detailed, Status Draft/Stable/Deprecated, Description, Extended Description, Likelihood of Attack, Typical Severity, Prerequisites, Skills Required, Resources Required, Indicators, Consequences, Mitigations, Example Instances, Related Weaknesses CWE-*, Related Attack Patterns, Taxonomy Mappings ATT&CK). Reproduce CAPEC-1000 \"Mechanisms of Attack\" view top-level categories and their CAPEC-ID mapping. Document CWE<->CAPEC<->ATT&CK mapping with concrete examples (CAPEC-66 SQL Injection -> CWE-89 -> ATT&CK T1190/T1505.003; CAPEC-92 Forced Integer Overflow -> CWE-190; etc.) and the formal mapping feeds (capec.mitre.org/data/downloads, CWE capec.xml).\nCanonical URLs: https://cwe.mitre.org/top25/archive/2024/2024_cwe_top25.html , https://cwe.mitre.org/top25/ , https://cwe.mitre.org/data/definitions/658.html , https://cwe.mitre.org/data/definitions/1194.html , https://cwe.mitre.org/data/index.html , https://capec.mitre.org/ , https://capec.mitre.org/data/definitions/1000.html , https://capec.mitre.org/data/index.html , https://capec.mitre.org/data/downloads.html .",
+      "status": "completed",
+      "activeForm": "Researching CWE & CAPEC",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457838,
+      "updatedAt": 1787320714848
+    },
+    {
+      "id": "4",
+      "subject": "Research & write leaf 4: CVSS & EPSS & SSVC",
+      "description": "Subfolder: 04-cvss-epss-ssvc/\nFiles to write (full codebooks — no omissions):\n1) cvss-v3.1.md — FULL CVSS v3.1 Specification: Base metrics (AV N/A/L/P, AC L/H, PR N/L/H, UI N/R, S U/C, C/I/A H/L/N) with each value's numeric score and definition; Base score formula (ISS, Impact, Exploitability, Scope handling); Temporal (E X/U/P/F/H, RL X/O/T/W/U, RC X/U/R/C); Environmental (CR/IR/AR X/L/M/H and modified base metrics MAV/MAC/MPR/MUI/MS/MC/MI/MA); vector string syntax + full worked example; qualitative severity scale (None 0.0 / Low 0.1-3.9 / Medium 4.0-6.9 / High 7.0-8.9 / Critical 9.0-10.0); vector abbreviation table.\n2) cvss-v4.0.md — FULL CVSS v4.0: Base group (AV, AC, AT, PR, UI, VC/VI/VA, SC/SI/SA) with macrovectors and exact scores; Supplemental (Safety S, Automatable A, Recovery R, Value Density V, Vulnerability Response Effort RE, Provider Urgency U); Threat (Exploit Maturity E); Environmental (modified base + CR/IR/AR); metric naming (CVSS-B base only, CVSS-BT base+threat, CVSS-BE base+environmental), NVD metric combinations, severity names, full worked example, differences vs 3.1, JSON format (cvssV4_0 object).\n3) epss.md — EPSS: what it is, score 0-1, percentile (percentile tells you the score's position relative to all CVEs), model versions (v1 logistic regression; v2 2022 RandomForest; v3 2023 gradient-boosted with 30-day exploit window), inputs, daily updates, API (https://api.first.org/data/v1/epss?cve=CVE-XXXX-XXXXX returning epss, percentile, date), bulk CSV/JSON downloads, how to interpret (e.g., EPSS 0.95 = 95% probability of exploitation within 30 days), limitations.\n4) ssvc.md — SSVC: decision tree, decision points (Exploitation: none/PoC/active; Automatable: no/yes; Technical Impact: partial/total; Mission & Well-being Impact; Safety Impact), outcomes (Track, Track*, Attend, Act), versions (1.0, 1.1, 2.0.x), CISA SSVC v2 adoption with examples, CERT/CC reference implementation certcc.github.io/SSVC.\n5) vpr.md — VPR (Tenable Vulnerability Priority Rating): 0-10 scale, vs CVSS (VPR = dynamic risk/exploitability, updated with threat intel; CVSS = static technical severity), inputs (exploit code maturity, malware, age of vuln, vendor fix), interpretation bands, comparison table CVSS vs EPSS vs SSVC vs VPR.\nCanonical URLs: https://www.first.org/cvss/v3-1/ , https://www.first.org/cvss/v3-1/specification-document , https://www.first.org/cvss/v4-0/ , https://www.first.org/cvss/v4-0/specification-document , https://www.first.org/cvss/v4-0/user-guide , https://www.first.org/epss/ , https://www.first.org/epss/model , https://www.first.org/epss/data_stats , https://api.first.org/data/v1/epss?cve=CVE-2021-44228 , https://www.cisa.gov/ssvc , https://certcc.github.io/SSVC/ , https://www.tenable.com/blog/cvss-vs-vpr-whats-the-difference .",
+      "status": "completed",
+      "activeForm": "Researching CVSS & EPSS & SSVC",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457838,
+      "updatedAt": 1787320983635
+    },
+    {
+      "id": "5",
+      "subject": "Research & write leaf 5: CISA KEV & BOD",
+      "description": "Subfolder: 05-cisa-kev-bod/\nFiles to write:\n1) cisa-kev-catalog.md — CISA Known Exploited Vulnerabilities (KEV) Catalog: fetch https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json via curl and reproduce its EXACT JSON schema (title, catalogVersion, dateReleased, count, vulnerabilities[] with cveID, vendorProject, product, vulnerabilityName, dateAdded, requiredAction, dueDate, knownRansomwareCampaignUse, notes, cwes[]). Document the CSV feed https://www.cisa.gov/sites/default/files/csv/known_exploited_vulnerabilities.csv (columns order). Explain KEV inclusion criteria (3 requirements), due dates (BOD 22-01 remediation timeline), ransomwareCampaign flag meaning. Record the current catalogVersion/dateReleased/count snapshot from the live feed.\n2) bod-22-01.md — Binding Operational Directive 22-01 \"Reducing the Significant Risk of Known Exploited Vulnerabilities\": authority (FCEB, 44 U.S.C. 3553), scope, requirements (remediate within due dates by catalog entries, catalog updated continuously, agencies report), CISA roles, enforcement.\n3) bod-26-04.md — Research the CURRENT binding operational directive list at https://www.cisa.gov/binding-operational-directives and document the actual BOD 26-04 (title, issue date, scope, required actions, deadlines). If 26-04 exists, document fully; otherwise document the latest BOD and note the 26-04 numbering. Include a complete table of notable BODs (15-01, 16-03, 17-01, 18-01, 18-02, 19-02, 20-01, 22-01, 23-01, 23-02, 24-01, 25-01, 26-02, 26-04 as applicable) with title/date.\nCanonical URLs: https://www.cisa.gov/known-exploited-vulnerabilities-catalog , https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json , https://www.cisa.gov/sites/default/files/csv/known_exploited_vulnerabilities.csv , https://www.cisa.gov/binding-operational-directives , https://www.cisa.gov/binding-operational-directive-22-01 , https://www.cisa.gov/news-events/directives/bod-26-04 .",
+      "status": "completed",
+      "activeForm": "Researching CISA KEV & BOD",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457839,
+      "updatedAt": 1787321167547
+    },
+    {
+      "id": "6",
+      "subject": "Research & write leaf 6: Open-source & ecosystem vuln DBs",
+      "description": "Subfolder: 06-ecosystem-vuln-dbs/\nFiles to write:\n1) osv-schema-and-osv-dev.md — FULL OSV schema: curl https://raw.githubusercontent.com/ossf/osv-schema/main/validation/schema.json and reproduce fields COMPLETELY (schema_version, id, modified, published, withdrawn, aliases, related, summary, details, severity[] with type CVSS_V3/CVSS_V4 and score, affected[] with package {ecosystem,name,purl}, ranges[] {type GIT/ECOSYSTEM/SEMVER, events introduced/fixed/limit/last_affected}, versions[], ecosystem_specific, database_specific, severity), references[], credits[], database_specific. Document osv.dev API (GET /v1/vulns/{id}, POST /v1/query, POST /v1/querybatch, GET /v1/vulns, ecosystems list), aggregation model (OSV as aggregator of GHSA/GSD/RustSec/PyPA/Go/etc.).\n2) ghsa.md — GitHub Advisory Database: GHSA-xxxx-xxxx-xxxx ID format, https://github.com/advisories, GitHub GraphQL API (securityAdvisories, securityVulnerabilities), severity levels (Low/Moderate/High/Critical) mapping to CVSS scores, ecosystems, withdrawn advisories, CVSS vector.\n3) gsd.md — GSD (Global Security Database): GSD-YYYY-NNNN ID, Cloud Security Alliance project, OSV/JSON format + GSD namespace model (namespaces per DB), how it complements CVE with broader identifiers, github.com/cloudsecurityalliance/gsd-database structure.\n4) rustsec.md — RustSec Advisory Database: RUSTSEC-YYYY-NNNN ID, advisory TOML/json format (advisory id/package/date/aliases/affected/functions/versions/cvss/references), rustsec.org, cargo-audit / cargo-deny integration, OSV export.\n5) pypa-advisories.md — PyPA Advisory Database: PYSEC-YYYY-NNNN ID, YAML/OSV format, aggregation from NVD/GHSA/etc., pip-audit integration, github.com/pypa/advisory-database.\n6) npm-audit.md — npm audit: command (npm audit, npm audit fix, npm audit signatures, --json), auditReportV2 JSON shape (auditReportVersion, vulnerabilities {name,severity,isDirect,via,effects,range,nodes,fixAvailable}, metadata {vulnerabilities info/low/moderate/high/critical totals,dependencies}), severity mapping, GitHub advisory integration, bulk advisory endpoint https://registry.npmjs.org/-/npm/v1/security/advisories/bulk.\n7) go-vuln-db.md — Go Vulnerability Database (vuln.go.dev): GO-YYYY-NNNN ID format, OSV-based, govulncheck, stdlib/toolchain vulnerabilities (GO-2022-xxxx), module path + affected version ranges.\n8) osv-scanner.md — osv-scanner (Google): install, scan modes (SBOM SPDX/CycloneDX, lockfiles, docker images, source, offline), supported lockfiles (package-lock.json, yarn.lock, pnpm-lock.yaml, go.mod, Cargo.lock, Gemfile.lock, Pipfile.lock, requirements.txt, pom.xml, gradle.lockfile, composer.lock, pubspec.lock, mix.lock, conan.lock, etc.), output formats (table, JSON, SARIF, CycloneDX), --lockfile flag, CI GitHub Action, comparison Trivy/Grype, github.com/google/osv-scanner.\n9) dependabot.md — GitHub Dependabot: version updates vs security updates, supported ecosystems (bundler, cargo, composer, docker, github-actions, gomod, gradle, maven, mix, npm, nuget, pip, pub, swift, terraform), dependabot.yml config (version, updates[].package-ecosystem/directory/schedule/ignore/groups/registries), Dependabot alerts, auto-triage rules, grouped updates, docs.github.com.\nCanonical URLs: https://osv.dev , https://google.github.io/osv.dev/ , https://ossf.github.io/osv-schema/ , https://raw.githubusercontent.com/ossf/osv-schema/main/validation/schema.json , https://github.com/advisories , https://docs.github.com/en/code-security/dependabot , https://github.com/cloudsecurityalliance/gsd-database , https://rustsec.org , https://github.com/pypa/advisory-database , https://docs.npmjs.com/cli/commands/npm-audit , https://vuln.go.dev , https://github.com/google/osv-scanner .",
+      "status": "completed",
+      "activeForm": "Researching open-source & ecosystem vuln DBs",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457839,
+      "updatedAt": 1787321341168
+    },
+    {
+      "id": "7",
+      "subject": "Research & write leaf 7: MITRE ATT&CK / D3FEND / CTID / Caldera",
+      "description": "Subfolder: 07-mitre-attack-d3fend/\nFiles to write:\n1) attack-matrices.md — MITRE ATT&CK: Enterprise matrix — FULL list of 14 tactics (Reconnaissance TA0043, Resource Development TA0042, Initial Access TA0001, Execution TA0002, Persistence TA0003, Privilege Escalation TA0004, Defense Evasion TA0005, Credential Access TA0006, Discovery TA0007, Lateral Movement TA0008, Collection TA0009, Command and Control TA0011, Exfiltration TA0010, Impact TA0040) with technique/sub-technique ID scheme (Txxxx / Txxxx.00x); Cloud matrices (IaaS, Identity, Network, SaaS, Compute, Data); Mobile matrices (Device Access, Network-Based Effects); ICS matrix (12 tactics); object types (tactics, techniques, sub-techniques, groups Gxxxx, software Sxxxx, campaigns Cxxxx, data sources DSxxxx, mitigations Mxxxx); current ATT&CK version; technique/sub-technique/group/software counts snapshot. Fetch counts from attack.mitre.org/resources/versions/ or the STIX JSON.\n2) attack-navigator.md — ATT&CK Navigator: layer model, technique annotations (score, comment, enabled/disabled, color), creating/combining layers, layer JSON schema, domains (Enterprise/ICS/Mobile), export SVG/Excel/JSON, online vs self-hosted, mitre-attack.github.io/attack-navigator.\n3) attack-data-sources-mitigations.md — ATT&CK Data Sources (DSxxxx) + Data Components, Mitigations (Mxxxx) with full list, Groups (Gxxxx) and Software (Sxxxx) with examples, relationships, STIX 2.1 representation, TAXII 2.1 server (cti-taxii.mitre.org), attack-stix-data GitHub repo, ATT&CK Workbench.\n4) d3fend-ontology.md — D3FEND: knowledge graph, Digital Artifact Ontology (DAO), Defensive Technique (D3-*) countermeasure IDs, relationship types (analyzes, detects, defends, hardens, isolates, mitigates, models, remediates, resolves, restricts, limits, prevents, decrypts, etc.), Offensive Technique mapping D3FEND->ATT&CK, ATT&CK->D3FEND mapping, the \"how\" vs \"what\" distinction, model page, SPARQL/RDF, lookup examples (e.g., D3-SDM Software Update, D3-NTA Network Traffic Analysis).\n5) ctid-adversary-emulation.md — CTID (Center for Threat-Informed Defense): ATT&CK Evaluations (MITRE Engenuity; rounds, emulation plans, detections scoring, e.g., Carbanak+FIN7 2023, Turla, Wizard Spider, Sandworm, Lazarus, Volt Typhoon/MenuPass); Adversary Emulation Library (adversary-emulation-plans); micro emulation plans; ATT&CK Workbench; Summiting the Pyramid; security stack mapping (SSM); methodology. Correct the domain: ctid.mitre-engenuity.org.\n6) caldera.md — CALDERA: architecture (core server, agents sandcat/manx, plugins stockpile/magma/cald/emu/atomic/response/compass/debrief/manx/deidre/sandcat/human/training/fieldmanual/gameboard/builder), abilities/adversaries/operations/facts, adversary profiles (APTs), plugins list, REST API, blue/red/plugin docs, github.com/mitre/caldera.\nCanonical URLs: https://attack.mitre.org/ , https://attack.mitre.org/matrices/enterprise/ , https://attack.mitre.org/resources/versions/ , https://attack.mitre.org/resources/attack-data-and-tools/ , https://mitre-attack.github.io/attack-navigator/ , https://d3fend.mitre.org/ , https://d3fend.mitre.org/ontologies/ , https://d3fend.mitre.org/techniques/ , https://ctid.mitre-engenuity.org/ , https://attackevals.mitre-engenuity.org/ , https://github.com/center-for-threat-informed-defense/adversary_emulation_library , https://caldera.mitre.org/ , https://github.com/mitre/caldera .",
+      "status": "completed",
+      "activeForm": "Researching ATT&CK / D3FEND / CTID / Caldera",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457839,
+      "updatedAt": 1787321539306
+    },
+    {
+      "id": "8",
+      "subject": "Research & write leaf 8: Exploit & PoC databases",
+      "description": "Subfolder: 08-exploit-poc-dbs/\nFiles to write:\n1) exploitdb.md — ExploitDB (exploit-db.com): EDB-ID format, categories (remote, local, webapps, dos, hardware, papers, shellcode), platforms list, search, searchsploit CLI (searchsploit -t, -m, --nmap, update), GHDB (Google Hacking Database), exploit-db API, Offensive Security ownership, current exploit count snapshot.\n2) metasploit.md — Metasploit Framework: module types (exploit, auxiliary, post, payload, encoder, evasion, nop), module path naming convention (module/type/os/service/name, e.g., exploit/linux/http/foo), module metadata fields (Name, Rank, Platform, Disclosures, References CVE/BID/EDB/URL, Description, Options), metasploit-framework GitHub (rapid7/metasploit-framework), payload types (staged/stageless, singles/stagers, meterpreter), auxiliary scanners, module counts snapshot, msfconsole.\n3) nuclei-templates.md — Nuclei templates (ProjectDiscovery): YAML template structure with id, info (name, author, severity info/low/medium/high/critical/unknown, description, reference, tags, classification cvss/cwe), protocols (http, dns, tcp, ssl, file, javascript, code, headless, websocket, network, whois), http request fields (method, path, headers, body, matchers-condition, matchers word/regex/status/size/binary/dsl, extractors, fuzzing, payloads, raw), workflows, template tags, nuclei CLI flags, github.com/projectdiscovery/nuclei-templates, CVE template coverage.\n4) poc-in-github.md — PoC-in-GitHub (nomi-sec/PoC-in-GitHub): what it is, how it monitors GitHub for CVE PoCs, data structure (year folders, CVE-ID folders), update cadence, README format, limitations (deduplication, false positives).\n5) packet-storm.md — Packet Storm Security (packetstormsecurity.com): file archive, sections (advisories, exploits, tools, papers, whitepapers, files), vendor index, what it hosts (0day/advisories mirrors).\n6) vulndb.md — VulnDB (Flashpoint, formerly Risk Based Security): commercial vuln database, VulnDB IDs, aggregation breadth (vs NVD coverage gap — RBS claimed ~30% more entries), fields (CVSS, exploit availability, solution, affected vendors), API, cyberriskanalytics.com history.\n7) vulners.md — Vulners (vulners.com): security content search engine, collections/databases (exploit DB, metasploit, OVAL, CVE, bulletins), API endpoints (/api/v3/search/lucene/, /api/v3/burp/plugin/, /api/v3/audit/audit/), Linux security data, scanner integrations (OpenVAS, Nessus, Qualys), vulners-bot, free vs paid.\n8) gtfobins-lolbas.md — GTFOBins (gtfobins.github.io): Unix binaries that can be abused to break out of restricted shells, escalate privileges (SUID/Sudo/Capabilities), file read/write/download, reverse shell, bind shell; each entry fields (Description, SUID/Sudo/Capabilities categories, Functions, Examples); MITRE ATT&CK mapping. LOLBAS (lolbas-project.github.io): Windows Living Off The Land Binaries, Scripts and Libraries, categories (Execute, Execute Code, Download, Upload, UAC Bypass, Credentials, Persistence, AWL Bypass, Reconnaissance, etc.), entry fields (Paths, Category, Privileges, Resources, Examples), ATT&CK mapping.\nCanonical URLs: https://www.exploit-db.com , https://www.metasploit.com , https://docs.metasploit.com , https://github.com/rapid7/metasploit-framework , https://github.com/projectdiscovery/nuclei-templates , https://docs.projectdiscovery.io/templates/introduction , https://github.com/nomi-sec/PoC-in-GitHub , https://packetstormsecurity.com , https://vulndb.cyberriskanalytics.com , https://vulners.com , https://vulners.com/docs , https://gtfobins.github.io , https://lolbas-project.github.io .",
+      "status": "completed",
+      "activeForm": "Researching exploit & PoC databases",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457840,
+      "updatedAt": 1787321590872
+    },
+    {
+      "id": "9",
+      "subject": "Integrate: README.md, sources-and-references.md, research-log.md",
+      "description": "After all 8 leaf topics complete, write README.md (area index + TOC + glossary + quick links), aggregate sources-and-references.md, finalize research-log.md, verify all files exist and quality.",
+      "status": "in_progress",
+      "activeForm": "Integrating final repository files",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319457841,
+      "updatedAt": 1787321590873
+    }
+  ]
+}

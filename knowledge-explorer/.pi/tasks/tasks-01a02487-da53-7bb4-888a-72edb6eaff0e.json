@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research leaf 1: NSM/IDS/IPS tools and formats",
+      "description": "Run exa + parallel searches for Zeek, Suricata, Snort 3, Arkime, ntopng, Malcolm, packet capture tools, rules, PCAP/flow/log formats. Save findings and sources.",
+      "status": "completed",
+      "activeForm": "Researching NSM/IDS/IPS",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319447363,
+      "updatedAt": 1787319657680
+    },
+    {
+      "id": "2",
+      "subject": "Research leaf 2: SIEM & detection engineering",
+      "description": "Run exa + parallel searches for Wazuh, Elastic Stack/Elastic Security, Graylog, Matano, Sigma, YARA, detection-as-code, MITRE ATT&CK, collectors, log sources.",
+      "status": "completed",
+      "activeForm": "Researching SIEM & detection engineering",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319447363,
+      "updatedAt": 1787319657681
+    },
+    {
+      "id": "3",
+      "subject": "Research leaf 3: Endpoint security",
+      "description": "Run exa + parallel searches for osquery, Fleet/Kolide, Wazuh agent, OSSEC, Velociraptor, GRR, auditd, Sysmon, ClamAV, FIM, behavioral detection, ETW.",
+      "status": "completed",
+      "activeForm": "Researching endpoint security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319447363,
+      "updatedAt": 1787319657681
+    },
+    {
+      "id": "4",
+      "subject": "Research leaf 4: DFIR",
+      "description": "Run exa + parallel searches for TSK/Autopsy, Volatility 3, Plaso, KAPE, FTK Imager, Timesketch, TheHive/Cortex, DFIR-IRIS, chain of custody, imaging, artifacts, NIST 800-61.",
+      "status": "completed",
+      "activeForm": "Researching DFIR",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319447364,
+      "updatedAt": 1787319657682
+    },
+    {
+      "id": "5",
+      "subject": "Research leaf 5: Malware analysis & RE",
+      "description": "Run exa + parallel searches for Ghidra, radare2/iaito/Cutter, x64dbg, gdb/lldb, Capstone, Unicorn, QEMU, Angr, Frida, sandboxes, VT/MalwareBazaar/ANY.RUN, PE/ELF/Mach-O, packers.",
+      "status": "completed",
+      "activeForm": "Researching malware analysis & RE",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319447364,
+      "updatedAt": 1787319657682
+    },
+    {
+      "id": "6",
+      "subject": "Write all knowledge base .md files under TARGET",
+      "description": "Write focused markdown files per leaf topic plus README.md, sources-and-references.md, research-log.md. Valid Mermaid diagrams, exact tool names and formats.",
+      "status": "in_progress",
+      "activeForm": "Writing knowledge base files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319447364,
+      "updatedAt": 1787319657683
+    }
+  ]
+}

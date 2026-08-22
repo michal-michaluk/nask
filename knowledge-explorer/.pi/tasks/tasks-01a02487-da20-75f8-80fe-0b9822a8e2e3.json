@@ -1,0 +1,96 @@
+{
+  "nextId": 8,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research & write Firewalls leaf topic",
+      "description": "Research pfSense, OPNsense, IPFire, VyOS, iptables/nftables/firewalld, OpenBSD pf via exa+parallel. Write focused .md under TARGET/01-firewalls/ with exact versions, feature comparison, command syntax, Mermaid diagrams.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404421,
+      "updatedAt": 1787319739078
+    },
+    {
+      "id": "2",
+      "subject": "Research & write VPN & remote access leaf topic",
+      "description": "Research WireGuard, OpenVPN, SoftEther, StrongSwan, Libreswan, OpenConnect; mesh overlays (Tailscale, Headscale, Netmaker, Nebula, ZeroTier, Innernet); hub-and-spoke vs mesh + NAT traversal. Write .md under TARGET/02-vpn-remote-access/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404421,
+      "updatedAt": 1787319836587
+    },
+    {
+      "id": "3",
+      "subject": "Research & write DDoS mitigation leaf topic",
+      "description": "Research FastNetMon, Gatekeeper, WireFilter, BGP flowspec (RFC 8955/8956). Write .md under TARGET/03-ddos-mitigation/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404421,
+      "updatedAt": 1787319905345
+    },
+    {
+      "id": "4",
+      "subject": "Research & write Segmentation & NAC leaf topic",
+      "description": "Research VLAN/VXLAN, microsegmentation (Cilium, OVN), PacketFence, FreeRADIUS (802.1X, EAP). Write .md under TARGET/04-segmentation-nac/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404422,
+      "updatedAt": 1787319985479
+    },
+    {
+      "id": "5",
+      "subject": "Research & write DNS security leaf topic",
+      "description": "Research DNSSEC, DoH/DoT (RFC 8484/7858), Pi-hole, Unbound, dnscrypt-proxy, DNS sinkhole. Write .md under TARGET/05-dns-security/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404422,
+      "updatedAt": 1787320056570
+    },
+    {
+      "id": "6",
+      "subject": "Research & write Cloud-native/K8s security leaf topic",
+      "description": "Research Falco, kube-bench, kube-hunter, kubeaudit, OPA Gatekeeper, Kyverno, Trivy, Kubescape, Cilium/Tetragon, Hubble; CSPM (Prowler, ScoutSuite, Cloudsploit, Cloud Custodian, Steampipe, CloudQuery); IaC (tfsec, Checkov, KICS, cfn-nag); eBPF (Tracee, KubeArmor). Write .md under TARGET/06-cloud-native-kubernetes-security/ (split sub-files).",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404423,
+      "updatedAt": 1787320259482
+    },
+    {
+      "id": "7",
+      "subject": "Write README, sources-and-references, research-log",
+      "description": "Write TARGET/README.md (area index + TOC + glossary + quick links), sources-and-references.md, research-log.md. Never touch research/issues-log.md.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319404423,
+      "updatedAt": 1787320455431
+    }
+  ]
+}

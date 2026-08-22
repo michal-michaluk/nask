@@ -1,0 +1,29 @@
+{
+  "nextId": 11,
+  "tasks": [
+    {
+      "id": "5",
+      "subject": "Write README.md, sources-and-references.md, research-log.md",
+      "description": "Consolidate: write top-level README.md (area index + TOC + glossary + quick links), sources-and-references.md (all sources), research-log.md (consolidated research activities).",
+      "status": "completed",
+      "activeForm": "Writing index and consolidation files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319516135,
+      "updatedAt": 1787321024969
+    },
+    {
+      "id": "6",
+      "subject": "Final quality verification pass",
+      "description": "Spot-check exact facts (detector counts, rule formats, API facets), verify all files exist with proper naming, verify Mermaid validity, verify no TODOs/truncation.",
+      "status": "completed",
+      "activeForm": "Verifying knowledge repository quality",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319516136,
+      "updatedAt": 1787321024970
+    }
+  ]
+}

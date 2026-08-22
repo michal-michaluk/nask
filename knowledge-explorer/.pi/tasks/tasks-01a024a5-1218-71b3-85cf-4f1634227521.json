@@ -1,0 +1,134 @@
+{
+  "nextId": 8,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research & write Android security leaf (topic 1)",
+      "description": "Research Android security deeply using BOTH engines (Exa Search via cURL x-api-key $EXA_API_KEY per research/references/exa-search-instructions.md, AND parallel-cli search/extract per parallel-web-search-instructions.md + parallel-web-extract-instructions.md), cross-check, prefer official docs (source.android.com, developer.android.com, project GitHub repos), and write 5 production-grade Markdown files under /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/01-android-security/:\n\n01-platform-security-model.md — Android layered security model: Linux kernel hardening, application sandboxing (UID isolation, seccomp, app data isolation), SELinux (enforcing mode, sepolicy, neverallow rules, seccomp), permissions model (normal/dangerous/signature, runtime permissions), verified boot (AVB, vbmeta, dm-verity), full-disk/file-based encryption (FBE, CE/DE storage), Android Keystore / StrongBox / hardware-backed Keymaster (Keymaster 1-4 / Keystore 2.0), Play Protect, Google Play Integrity API. Include a Mermaid diagram of the layered model.\n02-apk-structure-signing.md — APK/ZIP structure (AndroidManifest.xml, classes.dex, resources.arsc, lib/, META-INF, res/), DEX format, v1 (JAR signing), v2 (APK Signature Scheme v2), v3 (APK Signature Scheme v3, key rotation), v3.1/v4 (APK Signature Scheme v4, .idsig, incremental install), apksigner/apksig, Play App Signing, key rotation, certificate pinning in-app vs Play.\n03-static-analysis-tooling.md — MobSF (Mobile-Security-Framework-MobSF): install, `python3 -m mobsf` / docker, static analyzer features, API; APKTool (`apktool d/b`, smali/baksmali); JADX GUI + jadx CLI (`jadx -d out app.apk`, `jadx-gui`), dex decompilation to Java; apksigner verify, zipalign, aapt/aapt2; optional androguard. Exact commands, outputs, usage in workflows.\n04-dynamic-analysis-tooling.md — Frida (frida-server on device, `frida -U -l script.js`, `frida-trace`, `frida-ps -U`, gadgets, objection is Frida-based); objection (`objection -g com.app device-type`, `android sslpinning disable`, `android root disable`); ADB (`adb devices`, `adb shell`, `adb logcat`, `adb forward`, `adb install`); Magisk (root, Zygisk, MagiskHide/DenyList, modules); drozer (`drozer console connect`, dz commands, `run app.package.list`). Exact commands.\n05-root-detection-pinning-bypass.md — root detection techniques (su binary, Magisk, SafetyNet/Play Integrity attestation, build tags, root cloaking), Play Integrity API verdicts, certificate pinning (how apps implement, Network Security Config `pinset`), pinning bypass methods (objection/Frida, Xposed/LSPosed modules like TrustMeAlready/JustTrustMe, Burp/ProxyDroid + user CA), limitations. Exact commands.\n\nCONVENTIONS (hard): filenames lowercase-kebab-case.md as above; valid Mermaid only (```mermaid, no ASCII art); never use \"// TODO\", \"etc.\", \"...\", or truncation; exact tool names and exact command flags; exact MASVS/MASTG control IDs where relevant; cite sources inline as markdown links or reference the sources file; no emojis.\n\nSOURCES to use at minimum: https://github.com/MobSF/Mobile-Security-Framework-MobSF, https://frida.re, https://github.com/withsecure/objection, https://apktool.org, https://github.com/skylot/jadx, https://github.com/topjohnwu/Magisk, plus official source.android.com and developer.android.com docs.\n\nDELIVERABLES returned in final message: (a) list of files written with paths, (b) a \"Sources\" list (URLs grouped by file) for merging into the root sources-and-references.md, (c) research-log notes: method used, coverage gaps, broken/unreachable resources, rejected sources, any facts that could not be pinned. Do NOT write README.md, research-log.md, or sources-and-references.md at root — the main agent owns those.",
+      "status": "in_progress",
+      "activeForm": "Researching Android security",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [
+        "4",
+        "5",
+        "6"
+      ],
+      "blockedBy": [],
+      "createdAt": 1787321338859,
+      "updatedAt": 1787321413109,
+      "owner": "main"
+    },
+    {
+      "id": "2",
+      "subject": "Research & write iOS security leaf (topic 2)",
+      "description": "Research iOS security deeply using BOTH engines (Exa Search via cURL x-api-key $EXA_API_KEY per research/references/exa-search-instructions.md, AND parallel-cli search/extract per parallel-web-search-instructions.md + parallel-web-extract-instructions.md), cross-check, prefer official docs (support.apple.com security guide \"Apple Platform Security\", developer.apple.com), and write 4 production-grade Markdown files under /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/02-ios-security/:\n\n01-ios-security-model.md — iOS layered security: Secure Boot chain (Boot ROM, LLB, iBoot, Secure Enclave OS), Secure Enclave Processor (SEP) and its key operations (Keychain, biometrics Touch ID/Face ID via SEP), Data Protection (file encryption classes NSFileProtectionNone/Complete/CompleteUnlessOpen/CompleteUntilFirstUserAuthentication, FileProtection keys, effaceable storage), app sandboxing (container, entitlements), kernel protections (KPP/KTRR/PTRR memory protections). Include a Mermaid diagram of the layered model / boot chain.\n02-code-signing-app-transport-security.md — code signing (mandatory, Apple root CA, provisioning profiles, entitlements, ad-hoc/development/App Store distribution, App Thinning), App Transport Security (ATS: NSAppTransportSecurity, NSAllowsArbitraryLoads, NSAllowsLocalNetworking, NSExceptionDomains, requirements for TLS 1.2+, forward secrecy ciphers, cert validity), DeviceCheck/App Attest (DCAppAttestService, Apple App Attest), and secure enclave-backed signing/attestation.\n03-analysis-tooling.md — checkra1n (checkm8 bootrom exploit, jailbreak, SSH access); Corellium (virtualized iOS devices, cloud, for research); libimobiledevice (idevice_id, ideviceinfo, ideviceinstaller, idevicedebug, usbmuxd); Frida on iOS (`frida-ps -U`, frida-server/gadget for jailbroken, `frida-trace`); objection (`objection -g <app> explore`, `ios sslpinning disable`, `ios jailbreak disable`, `ios keychain dump`). Exact commands.\n04-jailbreak-detection.md — jailbreak detection techniques (Cydia/Sileo/checkra1n file presence, fork() sandbox escape check, URL scheme canOpenURL cydia://, dylib inspection, dyld environment vars, STAT detection of /Applications/Cydia.app, writing outside sandbox), jailbreak types (untethered, semi-tethered, semi-untethered, rootless), detection vs bypass (Frida/objection), limitations and false positives.\n\nCONVENTIONS (hard): filenames lowercase-kebab-case.md as above; valid Mermaid only (```mermaid, no ASCII art); never use \"// TODO\", \"etc.\", \"...\", or truncation; exact tool names and exact command flags; cite sources inline or reference the sources file; no emojis.\n\nSOURCES to use at minimum: https://checkra.in, https://libimobiledevice.org, https://frida.re, https://github.com/withsecure/objection, plus official Apple Platform Security guide (https://support.apple.com/guide/security/welcome/web) and developer.apple.com documentation.\n\nDELIVERABLES returned in final message: (a) list of files written with paths, (b) a \"Sources\" list (URLs grouped by file) for merging into the root sources-and-references.md, (c) research-log notes: method used, coverage gaps, broken/unreachable resources, rejected sources, facts that could not be pinned. Do NOT write README.md, research-log.md, or sources-and-references.md at root — the main agent owns those.",
+      "status": "pending",
+      "activeForm": "Researching iOS security",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [
+        "4",
+        "5",
+        "6"
+      ],
+      "blockedBy": [],
+      "createdAt": 1787321338860,
+      "updatedAt": 1787321367944
+    },
+    {
+      "id": "3",
+      "subject": "Research & write Mobile AppSec standards leaf (topic 3)",
+      "description": "Research Mobile AppSec standards deeply using BOTH engines (Exa Search via cURL x-api-key $EXA_API_KEY per research/references/exa-search-instructions.md, AND parallel-cli search/extract per parallel-web-search-instructions.md + parallel-web-extract-instructions.md), cross-check, prefer official docs (mas.owasp.org — the official OWASP MASVS/MSTG site — plus OWASP wiki, Google Play and Apple App Store developer docs), and write 3 production-grade Markdown files under /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/03-mobile-appsec-standards/:\n\n01-owasp-masvs-mstg.md — OWASP MASVS (Mobile Application Security Verification Standard): exact current version (MASVS v2.0), the three verification levels L1/L2 (and resilience R — MASVS-R), the control groups with EXACT control IDs: MASVS-STORAGE, MASVS-CRYPTO, MASVS-AUTH, MASVS-NETWORK, MASVS-PLATFORM, MASVS-CODE, MASVS-RESILIENCE (enumerate each control, e.g., MASVS-STORAGE-1/2, MASVS-CRYPTO-1..4, MASVS-AUTH-1..3, MASVS-NETWORK-1..3, MASVS-PLATFORM-1..4, MASVS-CODE-1..4, MASVS-RESILIENCE-1..4). Also cover MASTG (Mobile Application Security Testing Guide): its structure (MASTG-TEST tests, MASTG-TECHNIQUE techniques, MASTG-TOOL tools, MASTG-APP demos, MASTG-IDS), how MSTG maps to MASVS controls (MSTG-STORAGE-1 etc.), and the testing methodology. Include a Mermaid diagram of MASVS structure / testing flow.\n02-owasp-mobile-top-10.md — OWASP Mobile Top 10: exact list for BOTH the 2016 edition (M1 Improper Platform Usage, M2 Insecure Data Storage, M3 Insecure Communication, M4 Insecure Authentication, M5 Insufficient Cryptography, M6 Insecure Authorization, M7 Client Code Quality, M8 Code Tampering, M9 Reverse Engineering, M10 Extraneous Functionality) and the current/2023-2024 edition (verify exact titles and order — do not guess; report the exact list and mapping table). Explain each category with examples, prevention, and relation to MASVS controls.\n03-store-review.md — Google Play and Apple App Store platform review security: Google Play Protect, Play Integrity API (MEETS_DEVICE_INTEGRITY, MEETS_BASIC_INTEGRITY, MEETS_STRONG_INTEGRITY verdicts), Play App Signing, Google Play Data Safety, App Review process and malware scanning; Apple App Store review guidelines (security sections), App Store app review process, notarization (note: notarization is macOS, distinguish), App Attest, privacy labels, TestFlight. Exact feature/API names and any exact policy section numbers.\n\nCONVENTIONS (hard): filenames lowercase-kebab-case.md as above; valid Mermaid only (```mermaid, no ASCII art); never use \"// TODO\", \"etc.\", \"...\", or truncation; exact control IDs (MASVS-*, MSTG-*) and exact API/feature names; cite sources inline or reference the sources file; no emojis.\n\nSOURCES to use at minimum: https://mas.owasp.org (official MASVS/MSTG), plus OWASP wiki pages, https://developer.android.com/google/play/integrity, https://support.google.com/googleplay/android-developer, https://developer.apple.com/app-store/review/ and https://developer.apple.com/documentation/devicecheck.\n\nDELIVERABLES returned in final message: (a) list of files written with paths, (b) a \"Sources\" list (URLs grouped by file) for merging into the root sources-and-references.md, (c) research-log notes: method used, coverage gaps, broken/unreachable resources, rejected sources, facts that could not be pinned. Do NOT write README.md, research-log.md, or sources-and-references.md at root — the main agent owns those.",
+      "status": "pending",
+      "activeForm": "Researching Mobile AppSec standards",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [
+        "4",
+        "5",
+        "6"
+      ],
+      "blockedBy": [],
+      "createdAt": 1787321338860,
+      "updatedAt": 1787321367944
+    },
+    {
+      "id": "4",
+      "subject": "Write root README.md (index + TOC + glossary + quick links)",
+      "description": "After leaf topics 1-3 complete, write /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/README.md — area index with TOC linking all leaf files, glossary of mobile security terms (SELinux, SEP, ATS, MASVS, MSTG, Play Integrity, jailbreak, root, pinning, etc.), and quick links section. Follow sibling conventions (see /Users/michal/.agents/knowledge/cryptography-cybersecurity/crypto-engineering/README.md). No emojis, valid markdown.",
+      "status": "pending",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [
+        "7"
+      ],
+      "blockedBy": [
+        "1",
+        "2",
+        "3"
+      ],
+      "createdAt": 1787321353064,
+      "updatedAt": 1787321367945
+    },
+    {
+      "id": "5",
+      "subject": "Write root sources-and-references.md (merged bibliography)",
+      "description": "After leaf topics complete, merge each subagent's \"Sources\" list into /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/sources-and-references.md — full bibliography, primary/official first then secondary, grouped by topic (1 Android, 2 iOS, 3 Standards), plus the 9 provided seed URLs and research engines used (Exa, parallel-cli). Follow sibling conventions in /Users/michal/.agents/knowledge/cryptography-cybersecurity/crypto-engineering/sources-and-references.md.",
+      "status": "pending",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [
+        "7"
+      ],
+      "blockedBy": [
+        "1",
+        "2",
+        "3"
+      ],
+      "createdAt": 1787321353065,
+      "updatedAt": 1787321367945
+    },
+    {
+      "id": "6",
+      "subject": "Write root research-log.md (merged build log)",
+      "description": "After leaf topics complete, merge each subagent's research-log notes into /Users/michal/.agents/knowledge/cryptography-cybersecurity/mobile-security/research-log.md — method (Exa + parallel, cross-checked), environment notes, coverage gaps, broken/unreachable resources, rejected sources. Follow sibling conventions in /Users/michal/.agents/knowledge/cryptography-cybersecurity/crypto-engineering/research-log.md. Do NOT touch research/issues-log.md.",
+      "status": "pending",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [
+        "7"
+      ],
+      "blockedBy": [
+        "1",
+        "2",
+        "3"
+      ],
+      "createdAt": 1787321353066,
+      "updatedAt": 1787321367945
+    },
+    {
+      "id": "7",
+      "subject": "QA pass: verify Mermaid, filenames, no truncation, cross-check key facts",
+      "description": "Final quality gate on the whole mobile-security knowledge base. Verify: (1) all files exist and filenames are lowercase-kebab-case.md; (2) every Mermaid block is valid syntax (well-formed ```mermaid fences, balanced braces, valid keywords graph/flowchart/sequenceDiagram); (3) no \"// TODO\", no literal \"etc.\", no \"...\" truncation markers; (4) no emojis; (5) cross-check critical exact facts against official docs (MASVS v2.0 control IDs, MASVS levels L1/L2/R, OWASP Mobile Top 10 list, Play Integrity verdict names, APK signing scheme versions) via quick verification; (6) README TOC links resolve to existing files. Fix any issues found. Report a checklist of pass/fail per gate.",
+      "status": "pending",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [
+        "4",
+        "5",
+        "6"
+      ],
+      "createdAt": 1787321353068,
+      "updatedAt": 1787321367945
+    }
+  ]
+}

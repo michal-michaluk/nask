@@ -1,0 +1,96 @@
+{
+  "nextId": 8,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research & write leaf 1: Protocols (OAuth2/OIDC/SAML/LDAP/Kerberos/RADIUS/SCIM/JWT/PASETO/FAPI)",
+      "description": "Run exa + parallel research, cross-check official RFCs/docs, write focused .md files under 01-protocols/ with exact RFC numbers and Mermaid diagrams.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396093,
+      "updatedAt": 1787320883448
+    },
+    {
+      "id": "2",
+      "subject": "Research & write leaf 2: Open-source identity providers",
+      "description": "Keycloak, Authentik, Zitadel, Authelia, Casdoor, Ory, Dex, FreeIPA, OpenLDAP, 389 DS, Gluu — official docs, current versions, architecture, Mermaid diagrams. Files under 02-identity-providers/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396094,
+      "updatedAt": 1787321184636
+    },
+    {
+      "id": "3",
+      "subject": "Research & write leaf 3: Authentication (hashing/MFA/step-up/NIST 800-63B)",
+      "description": "Argon2id/bcrypt/scrypt/PBKDF2, salt/pepper/cost, TOTP/HOTP/push/SMS, step-up & risk-based auth, CIBA, NIST SP 800-63B. Files under 03-authentication/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396095,
+      "updatedAt": 1787321312582
+    },
+    {
+      "id": "4",
+      "subject": "Research & write leaf 4: Authorization (RBAC/ABAC/ReBAC/OPA/Cedar/policy-as-code)",
+      "description": "RBAC, ABAC, ReBAC/Zanzibar, OpenFGA, SpiceDB, OPA/Rego, Cedar, policy-as-code. Files under 04-authorization/.",
+      "status": "completed",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396095,
+      "updatedAt": 1787321491680
+    },
+    {
+      "id": "5",
+      "subject": "Research & write leaf 5: Passwordless (FIDO2/WebAuthn/CTAP2/passkeys)",
+      "description": "FIDO2=WebAuthn+CTAP2, U2F, passkeys, resident/non-resident, AAL, libfido2/webauthn-rs/py_webauthn, hardware tokens. Files under 05-passwordless/.",
+      "status": "in_progress",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396095,
+      "updatedAt": 1787321491680
+    },
+    {
+      "id": "6",
+      "subject": "Research & write leaf 6: Zero Trust (NIST 800-207/OpenZiti/Firezone/Pomerium/mTLS/SPIFFE)",
+      "description": "NIST SP 800-207 PDP/PEP, OpenZiti, Firezone, Pomerium, oauth2-proxy, service mesh mTLS (Istio/Linkerd/Cilium), SPIFFE/SPIRE, IAP, microsegmentation. Files under 06-zero-trust/.",
+      "status": "pending",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396096,
+      "updatedAt": 1787319396096
+    },
+    {
+      "id": "7",
+      "subject": "Write README.md, sources-and-references.md, finalize research-log.md + QC",
+      "description": "Area index + TOC + glossary + quick links in README.md; consolidated sources-and-references.md; complete research-log.md; validate all Mermaid diagrams and cross-check facts.",
+      "status": "pending",
+      "metadata": {
+        "agentType": "general"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787319396096,
+      "updatedAt": 1787319396096
+    }
+  ]
+}

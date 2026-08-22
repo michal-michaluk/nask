@@ -1,0 +1,26 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - generic [ref=e8]:
+            - button "Pi Web" [ref=e9]
+            - generic [ref=e10]:
+              - button "New" [disabled] [ref=e11]
+              - button "Refresh" [ref=e13] [cursor=pointer]
+          - button [ref=e18] [cursor=pointer]
+        - generic [ref=e19]: Loading...
+      - generic [ref=e21]:
+        - button "Models" [ref=e22] [cursor=pointer]
+        - button "Skills" [disabled] [ref=e26]
+        - button "Plugins" [disabled] [ref=e31]
+    - separator "Resize sidebar" [ref=e34]
+    - generic [ref=e37]:
+      - button "Hide sidebar" [ref=e38] [cursor=pointer]
+      - button "System theme (click for light)" [ref=e41] [cursor=pointer]
+      - button "Language" [ref=e44] [cursor=pointer]
+      - button "Show file panel" [ref=e49] [cursor=pointer]
+    - generic:
+      - button "Hide file panel" [ref=e56] [cursor=pointer]
+      - generic [ref=e59]: No file open
+  - button "Open Next.js Dev Tools" [ref=e68] [cursor=pointer]

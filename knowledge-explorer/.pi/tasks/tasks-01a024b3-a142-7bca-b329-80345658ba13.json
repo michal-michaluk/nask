@@ -1,0 +1,137 @@
+{
+  "nextId": 13,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Topic 1: NIST frameworks (CSF 2.0, SP 800-53 rev5, 800-30, 800-171/171A, RMF, OSCAL, Privacy Framework)",
+      "description": "Research + write 01-nist-frameworks/ under TARGET with leaf files: csf-2.0.md, sp-800-53-rev5.md, sp-800-30-risk.md, sp-800-171-and-171a.md, rmf-sp-800-37-rev2.md, oscal.md, privacy-framework.md + index.md. Verify: CSF 2.0 (6 functions, category/subcategory counts, tiers 0-4, profiles, publish date 2024-02-26), SP 800-53 rev5 (control family count and list, ~1000 controls, Low/Moderate/High baselines, rev5 upd1 date), SP 800-30 rev1 (2012), SP 800-171 rev2 vs rev3 (14 families, requirement counts, dates), SP 800-37 rev2 (7 RMF steps), OSCAL models, Privacy Framework 1.0 (functions/categories counts).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360426,
+      "updatedAt": 1787322360426
+    },
+    {
+      "id": "2",
+      "subject": "Topic 2: ISO/IEC 27000 series",
+      "description": "Research + write 02-iso-iec-27000/ with leaf files: iso-27001-2022.md, iso-27002-2022.md, iso-27005-risk.md, iso-27701-privacy.md, iso-27017-27018-cloud.md, iso-27006-audit.md + index.md. Verify: 27001:2022 (93 Annex A controls, 4 themes with per-theme counts 37/8/14/34, 11 new controls, transition deadline 2025-10-31), 27002:2022 (93 controls, attributes), 27005:2022 (3rd ed), 27701:2019 (and revision status), 27017/27018 editions/dates, 27006:2024.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360426,
+      "updatedAt": 1787322360426
+    },
+    {
+      "id": "3",
+      "subject": "Topic 3: Audit & attestation (SOC 1/2/3, SSAE 18, ISAE 3402, Type I/II, bridge letters, FedRAMP)",
+      "description": "Research + write 03-audit-attestation/ with leaf files: soc-reports.md, isae-3402.md, type1-type2-bridge-letters.md, fedramp.md + index.md. Verify: SOC 1 (SSAE 18 / AT-C 320), SOC 2 (AT-C 105/205), SOC 3, AICPA Trust Services Criteria (5 categories, 9 common criteria CC1-CC9), Type I vs Type II, SSAE 18 effective date, ISAE 3402 (2011), bridge letter practice, FedRAMP Low/Moderate/High baselines, 3PAO accreditation, JAB vs agency authorization, Rev 5 baseline transition date.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360427,
+      "updatedAt": 1787322360427
+    },
+    {
+      "id": "4",
+      "subject": "Topic 4: Payment security (PCI DSS v4.0/4.0.1, SAQ, ROC, ASV, PA-DSS/SSF, 3-D Secure 2, PTS/PIN)",
+      "description": "Research + write 04-payment-security/ with leaf files: pci-dss-v4.md, saq-roc-asv.md, pci-ssf-pa-dss.md, 3d-secure-2.md, pts-p2pe.md + index.md. Verify: PCI DSS v4.0 (2022-03-31) vs v4.0.1 (2024-06), 6 goals/12 requirements, customized vs defined approach, future-dated requirements effective 2025-03-31, SAQ types A/A-EP/B/B-IP/C-VT/C/C-IP/D/P2PE, ROC/AOC, ASV quarterly scans, PA-DSS sunset + SSF (Secure SLC + Secure Software Requirements), 3-D Secure 2 (EMVCo 2.3.1), PTS POI, P2PE.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360427,
+      "updatedAt": 1787322360427
+    },
+    {
+      "id": "5",
+      "subject": "Topic 5: Healthcare (HIPAA, HITECH, HITRUST, FDA)",
+      "description": "Research + write 05-healthcare/ with leaf files: hipaa-overview.md, hitrust-csf.md, fda-medical-device-cybersecurity.md + index.md. Verify: HIPAA Privacy Rule (45 CFR 164.500-534), Security Rule (45 CFR 164.302-318, administrative/physical/technical safeguards, implementation specifications counts), Breach Notification Rule (45 CFR 164.400-414, 60 days), ePHI, BAA requirements (164.504(e)), HITECH 2009, Omnibus Rule 2013, penalty tiers, OCR enforcement, HITRUST CSF version (v11.x, domains/control categories counts), FDA premarket guidance Sept 2023 + Section 524B FD&C Act + SBOM requirements.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360427,
+      "updatedAt": 1787322360427
+    },
+    {
+      "id": "6",
+      "subject": "Topic 6: Privacy (GDPR, ePrivacy, CCPA/CPRA, LGPD, PIPEDA)",
+      "description": "Research + write 06-privacy/ with leaf files: gdpr.md, eprivacy.md, ccpa-cpra.md, lgpd.md, pipeda.md + index.md. Verify: GDPR (EU 2016/679, applied 2018-05-25, controller/processor Art. 4/24-28, breach Art. 33/34, DPIA Art. 35, fines Art. 83, rights Arts. 15-22, SCCs 2021/914, DPF adequacy 2023-07-10), ePrivacy Directive 2002/58/EC + 2009/136 amendment, CCPA (2018) + CPRA (effective 2023-01-01, CPPA, fines 2500/7500), LGPD (13.709/2018, effective 2020-09-18, ANPD, fines up to 2%/R$50M), PIPEDA (SC 2000 c.5, 10 principles, breach reporting since 2018).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360428,
+      "updatedAt": 1787322360428
+    },
+    {
+      "id": "7",
+      "subject": "Topic 7: EU cyber resilience (NIS2, CRA, DORA, EU Cybersecurity Act + EUCC)",
+      "description": "Research + write 07-eu-cyber-resilience/ with leaf files: nis2.md, cyber-resilience-act.md, dora.md, eu-cybersecurity-act-eucc.md + index.md. Verify: NIS2 (EU 2022/2555, transposition 2024-10-17, essential/important entities, sectors Annex I/II, incident reporting timelines 24h/72h/1 month, fines 10M/2% and 7M/1.4%), CRA (EU 2024/2847, applies 2027-12-11, reporting from 2026-09-11, categories, Annex I requirements, FOSS exclusion), DORA (EU 2022/2554, applies 2025-01-17, ICT risk management Arts. 5-16, incident reporting 17-23, TLPT Art. 26, register of information Art. 28, third-party oversight Arts. 31-42), EU CSA (EU 2019/881, ENISA, EUCC Implementing Regulation (EU) 2024/482).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360429,
+      "updatedAt": 1787322360429
+    },
+    {
+      "id": "8",
+      "subject": "Topic 8: Product & device certification (Common Criteria, FIPS 140-3, FIPS 201/PIV, NIAP, EUCC, CCRA)",
+      "description": "Research + write 08-product-device-cert/ with leaf files: common-criteria.md, fips-140-3.md, fips-201-piv.md, niap-ccra-eucc.md + index.md. Verify: Common Criteria ISO/IEC 15408 (2022 edition, EAL1-7, PP/ST/SFR/SAR/TOE, CCRA), FIPS 140-3 (approved 2019-03-22, ISO/IEC 19790:2012, levels 1-4, CMVP/CAVP, 140-2 transition end date), FIPS 201-3 (2022, PIV, SP 800-73-5/76/78/157 derived PIV), NIAP (NSA/NIST, PP-based, CCEVS), EUCC (EU 2024/482).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360429,
+      "updatedAt": 1787322360429
+    },
+    {
+      "id": "9",
+      "subject": "Topic 9: Defense & government (CMMC 2.0, 800-171, FedRAMP, DISA STIG/SRG, ATO, RMF)",
+      "description": "Research + write 09-defense-government/ with leaf files: cmmc-2.0.md, disa-stig-srg.md, ato-rmf-defense.md + index.md (cross-link to 01-nist-frameworks for 800-171/RMF detail). Verify: CMMC 2.0 (Levels 1/2/3, 17 practices L1, 110 L2, L3 incl. 800-172, C3PAO, 32 CFR Part 170 final rule dates, phased implementation), DISA STIG/SRG program (public.cyber.mil, DoD), ATO types (JAB provisional, agency, DoD), RMF in DoD context (eMASS).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360430,
+      "updatedAt": 1787322360430
+    },
+    {
+      "id": "10",
+      "subject": "Topic 10: Baseline controls & hardening (CIS Controls v8.1, CIS Benchmarks, OWASP ASVS, OWASP Top 10:2025)",
+      "description": "Research + write 10-baseline-hardening/ with leaf files: cis-controls-v8-1.md, cis-benchmarks.md, owasp-asvs.md, owasp-top-10-2025.md + index.md. Verify: CIS Controls v8.1 (18 controls, 153 safeguards, IG1-3, release date 2024-05), full 18-control list, CIS Benchmarks (100+), OWASP ASVS (4.0.3, 14 chapters, L1-L3, ~300 requirements; 5.0 status), OWASP Top 10:2025 (final list released Nov 2025, compare 2021 mapping).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360430,
+      "updatedAt": 1787322360430
+    },
+    {
+      "id": "11",
+      "subject": "Topic 11: Standards bodies & coordination orgs",
+      "description": "Research + write 11-standards-bodies/ with leaf files: us-cybersecurity-orgs.md, eu-and-international-orgs.md, owasp-and-community.md, incident-response-orgs.md + index.md. Verify: CISA (est. 2018, DHS), ENISA (est. 2004, EU 2019/881), FIRST (est. 1990, CVSS, PSIRT), NIST (Dept of Commerce), ISO/IEC JTC 1/SC 27 (est. 1990, WG structure), IETF (1986, RFCs, IANA), OWASP (2001), MITRE (FFRDC, CVE/CWE/ATT&CK), EFF (1990), CERT/CC (CMU SEI, 1988), CNA program (MITRE + 300+ CNAs), CSIRTs, ISACs/ISAOs (MS-ISAC, FS-ISAC, Health-ISAC, EO 13691).",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360431,
+      "updatedAt": 1787322360431
+    },
+    {
+      "id": "12",
+      "subject": "Compile README.md, sources-and-references.md, research-log.md + QA review",
+      "description": "After all 11 topic folders are written: compile top-level README.md (area index + TOC + glossary + quick links), sources-and-references.md (full bibliography grouped by topic), research-log.md (method, coverage gaps, broken resources). Then run a QA review: verify Mermaid blocks parse, no truncation markers, cross-check risky facts (control counts, article numbers, dates) against official sources, fix issues.",
+      "status": "pending",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322360432,
+      "updatedAt": 1787322360432
+    }
+  ]
+}

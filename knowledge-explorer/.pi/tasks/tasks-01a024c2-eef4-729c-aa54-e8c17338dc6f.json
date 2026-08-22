@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research cluster 1: auditing & analysis tools",
+      "description": "Run exa + parallel web search + content extraction for Slither, Mythril, Echidna, Manticore, Foundry, Hardhat, Certora Prover, Oyente, Securify. Save JSON under TARGET/.research/. Cross-check engines.",
+      "status": "in_progress",
+      "activeForm": "Researching auditing & analysis tools",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323246883,
+      "updatedAt": 1787323259528
+    },
+    {
+      "id": "2",
+      "subject": "Research cluster 2: EVM & vulnerabilities",
+      "description": "Run exa + parallel search + extracts for EVM internals, reentrancy, integer overflow, access control, oracle manipulation, flash loans, front-running/MEV, storage collision, delegatecall. Save JSON under TARGET/.research/.",
+      "status": "in_progress",
+      "activeForm": "Researching EVM & vulnerabilities",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323246883,
+      "updatedAt": 1787323259529
+    },
+    {
+      "id": "3",
+      "subject": "Research cluster 3: cryptographic underpinnings",
+      "description": "Run exa + parallel search + extracts for secp256k1/ECDSA, BLS, threshold signing/DKG, Merkle trees, consensus hash functions, ZK rollups. Save JSON under TARGET/.research/.",
+      "status": "in_progress",
+      "activeForm": "Researching cryptographic underpinnings",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323246884,
+      "updatedAt": 1787323259530
+    },
+    {
+      "id": "4",
+      "subject": "Research cluster 4: consensus & network security",
+      "description": "Run exa + parallel search + extracts for 51% attacks, sybil resistance, validator security, bridge vulnerabilities, wallet security/HD/BIP-39. Save JSON under TARGET/.research/.",
+      "status": "in_progress",
+      "activeForm": "Researching consensus & network security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323246884,
+      "updatedAt": 1787323259531
+    },
+    {
+      "id": "5",
+      "subject": "Write knowledge repo files",
+      "description": "Write all .md files under TARGET: README.md, sources-and-references.md, research-log.md, and one focused file per leaf subtopic (4 clusters, ~25 files). Valid Mermaid diagrams, no truncation, exact tool names/opcodes.",
+      "status": "pending",
+      "activeForm": "Writing knowledge repo files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323246885,
+      "updatedAt": 1787323246885
+    },
+    {
+      "id": "6",
+      "subject": "Validate deliverables",
+      "description": "Validate: all files under TARGET, filenames kebab-case .md, mermaid blocks parse, no TODO/truncation markers, cross-links resolve, bibliography complete.",
+      "status": "pending",
+      "activeForm": "Validating deliverables",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323246885,
+      "updatedAt": 1787323246885
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Read research skill and reference instructions",
+      "description": "Load /Users/michal/.agents/skills/research/SKILL.md and all files in references/ (exa-search, parallel-web-search, exa-contents, parallel-web-extract, parallel-deep-research) to understand the mandated research workflow.",
+      "status": "completed",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321000774,
+      "updatedAt": 1787321153887
+    },
+    {
+      "id": "2",
+      "subject": "Research leaf topics 1-2 (Wi-Fi, Bluetooth/BLE)",
+      "description": "Use exa + parallel engines, cross-check, collect exact tool names, standards numbers, official docs for Wi-Fi (WPA2/WPA3, SAE, PMF, aircrack-ng, Kismet, hostapd, PMKID, evil-twin) and Bluetooth/BLE (pairing, btlejack, bettercap BLE, nRF, BlueBorne).",
+      "status": "completed",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321000774,
+      "updatedAt": 1787321361342
+    },
+    {
+      "id": "3",
+      "subject": "Research leaf topics 3-4 (SDR, RFID/NFC)",
+      "description": "Research GNU Radio, HackRF, RTL-SDR, USRP, GSM/LTE sniffing, Proxmark3, Flipper Zero, Chameleon, Mifare weaknesses, relay attacks.",
+      "status": "completed",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321000775,
+      "updatedAt": 1787321361343
+    },
+    {
+      "id": "4",
+      "subject": "Research leaf topics 5-6 (Firmware, secure boot)",
+      "description": "Research binwalk, firmware-mod-kit, JTAG/SWD, chip-off, UART, squashfs/ubifs, UEFI Secure Boot, measured boot, root of trust, chain of trust, bootloader hardening.",
+      "status": "completed",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321000775,
+      "updatedAt": 1787321361343
+    },
+    {
+      "id": "5",
+      "subject": "Research leaf topic 7 (Embedded crypto/TLS + standards)",
+      "description": "Research wolfSSL, mbedTLS, lightweight ciphers, secure elements, OWASP IoT Top 10, ISO/SAE 21434, UNECE WP.29 R155/R156.",
+      "status": "completed",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321000775,
+      "updatedAt": 1787321361344
+    },
+    {
+      "id": "6",
+      "subject": "Write knowledge repository Markdown files",
+      "description": "Write README.md, sources-and-references.md, research-log.md, and one focused .md per leaf topic under TARGET. Valid Mermaid diagrams, kebab-case filenames.",
+      "status": "in_progress",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321000776,
+      "updatedAt": 1787321361344
+    }
+  ]
+}

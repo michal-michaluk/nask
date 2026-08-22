@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Load research skill instructions and set up workspace",
+      "description": "Read research/SKILL.md + research/references/ files (exa-search-instructions.md, parallel-web-search-instructions.md, exa-contents-instructions.md, parallel-web-extract-instructions.md, parallel-deep-research-instructions.md), pdf skill. Verify EXA_API_KEY. Create TARGET directory structure.",
+      "status": "completed",
+      "activeForm": "Loading research skill and setting up workspace",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322276177,
+      "updatedAt": 1787322429302
+    },
+    {
+      "id": "2",
+      "subject": "Research leaf 1: Smart contract auditing & analysis tools",
+      "description": "Deep research on Slither, Mythril, Echidna, Manticore, Foundry (forge/cast), Hardhat, Certora Prover, Oyente, Securify. Exact tool names, usage, capabilities, official docs. Produce focused .md files.",
+      "status": "in_progress",
+      "activeForm": "Researching smart contract auditing tools",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322276177,
+      "updatedAt": 1787322429303
+    },
+    {
+      "id": "3",
+      "subject": "Research leaf 2: EVM & smart contract vulnerabilities",
+      "description": "Deep research on reentrancy, integer overflow/underflow, access control flaws, oracle manipulation, flash-loan attacks, front-running/MEV, storage collision, delegatecall pitfalls. Include exact EVM opcode-level details, official docs.",
+      "status": "in_progress",
+      "activeForm": "Researching EVM & smart contract vulnerabilities",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322276178,
+      "updatedAt": 1787322429303
+    },
+    {
+      "id": "4",
+      "subject": "Research leaf 3: Cryptographic underpinnings",
+      "description": "Deep research on secp256k1 + ECDSA, BLS signatures, threshold signing / DKG, Merkle trees, hash functions in consensus (PoW/PoS), zero-knowledge rollups. Produce focused .md files.",
+      "status": "in_progress",
+      "activeForm": "Researching cryptographic underpinnings",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322276178,
+      "updatedAt": 1787322429304
+    },
+    {
+      "id": "5",
+      "subject": "Research leaf 4: Consensus & network security",
+      "description": "Deep research on 51% attacks, sybil resistance, validator security, bridge vulnerabilities, wallet security (HD wallets, BIP-39, key custody). Produce focused .md files.",
+      "status": "in_progress",
+      "activeForm": "Researching consensus & network security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322276179,
+      "updatedAt": 1787322429304
+    },
+    {
+      "id": "6",
+      "subject": "Assemble README.md, sources-and-references.md, research-log.md",
+      "description": "README.md with area index, TOC, glossary, quick links. sources-and-references.md full bibliography. research-log.md coverage gaps and broken resources. Validate Mermaid diagrams.",
+      "status": "pending",
+      "activeForm": "Assembling knowledge repository index files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322276179,
+      "updatedAt": 1787322276179
+    }
+  ]
+}

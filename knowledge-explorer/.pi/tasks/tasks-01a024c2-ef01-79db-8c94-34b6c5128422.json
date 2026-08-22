@@ -1,0 +1,65 @@
+{
+  "nextId": 6,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research topic 1: Adversarial ML (evasion, poisoning, extraction, inference, inversion, tools)",
+      "description": "Run exa + parallel searches on adversarial ML attack classes (evasion, poisoning, model extraction, membership inference, model inversion), attack/defense taxonomy, and tools (CleverHans, ART, Foolbox, TextAttack). Cross-check results. Save raw JSON to TARGET/_research/. Acceptance: 5+ distinct authoritative sources per sub-topic, exact technique names/IDs.",
+      "status": "in_progress",
+      "activeForm": "Researching adversarial ML",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323290240,
+      "updatedAt": 1787323321124
+    },
+    {
+      "id": "2",
+      "subject": "Research topic 2: LLM security (prompt injection, jailbreaks, OWASP Top 10, Garak, PyRIT)",
+      "description": "Run exa + parallel searches on prompt injection (direct/indirect), jailbreaks, LLM data leakage, tool-use abuse, OWASP Top 10 for LLM Applications (2025), red-teaming tools Garak and PyRIT. Cross-check. Acceptance: exact OWASP LLM01-LLM10 IDs and content, Garak/PyRIT current capabilities.",
+      "status": "pending",
+      "activeForm": "Researching LLM security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323290241,
+      "updatedAt": 1787323290241
+    },
+    {
+      "id": "3",
+      "subject": "Research topic 3: Frameworks & governance (MITRE ATLAS, NIST AI RMF, EU AI Act, OWASP AI Exchange)",
+      "description": "Run exa + parallel searches on MITRE ATLAS (technique IDs, matrix), NIST AI RMF 1.0 (govern/map/measure/manage, AI RMF Generative AI Profile), EU AI Act (risk tiers, GPAI obligations, timeline), OWASP AI Exchange. Cross-check. Acceptance: exact technique IDs (AML.T0001 etc.), AI RMF function names, EU AI Act risk categories and dates.",
+      "status": "pending",
+      "activeForm": "Researching frameworks & governance",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323290241,
+      "updatedAt": 1787323290241
+    },
+    {
+      "id": "4",
+      "subject": "Research topic 4: AI supply chain & ML lifecycle security",
+      "description": "Run exa + parallel searches on model provenance/SBOM, pickle and serialization attacks (torch.load, joblib), MLOps pipeline security (MLflow, Kubeflow, CI/CD poisoning), data poisoning in training sets (backdoor triggers, BadNets, CIFAR-10 poisoned benchmarks). Cross-check. Acceptance: named CVEs (CVE-2024-XXXX pickle), real incident examples, tool names.",
+      "status": "pending",
+      "activeForm": "Researching AI supply chain security",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323290242,
+      "updatedAt": 1787323290242
+    },
+    {
+      "id": "5",
+      "subject": "Write all knowledge repository files under TARGET",
+      "description": "Write all leaf .md files (01-adversarial-ml/, 02-llm-security/, 03-frameworks-governance/, 04-supply-chain-lifecycle/) plus README.md (index+TOC+glossary), sources-and-references.md, research-log.md under /Users/michal/.agents/knowledge/cryptography-cybersecurity/ai-ml-security/. All diagrams valid Mermaid, no truncation, lowercase kebab-case filenames.",
+      "status": "pending",
+      "activeForm": "Writing knowledge repository files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323321123,
+      "updatedAt": 1787323321123
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "search_id": "search_5565622ef16aef6400d031750e177d55",
+  "session_id": "session_5565622ef16aef6400d031750e177d55",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://inventivehq.com/tools/security/cve-lookup/kev",
+      "title": "CISA Known Exploited Vulnerabilities (KEV) Catalog",
+      "publish_date": null,
+      "excerpts": [
+        "... vulnerabilities by vendor, ransomware usage, and remediation due dates.\ntitle: CISA Known Exploited Vulnerabilities (KEV) Catalog\n---\n\n# CISA KEV Catalog\n\nBrowse CISA's catalog of actively ... What is the CISA KEV Catalog?\",\"acceptedAnswer\":{\"@ty"
+      ]
+    },
+    {
+      "url": "https://owasp.org/Top10/2025/en",
+      "title": "OWASP Top 10:2025",
+      "publish_date": null,
+      "excerpts": [
+        "[Skip to content](https://owasp.org/Top10/2025/)\n\n[logo](https://owasp.org/Top10/2025/ \"OWASP Top 10:2025\")\n\nOWASP Top 10:2025\n\nHome\n\n* [en - English](https://owasp.org/Top10/2025/en/)\n\nType to start searching\n\n[OWASP/Top10 * 5\\.8k * 1\\.1k](https://github.com/OWASP/Top10 \"Go to repository\")\n\n[logo](https://owasp.org/Top10/2025/ \"OWASP Top 10:2025\") OWASP Top 10:2025\n\n[OWASP/Top10 * 5\\.8k * 1\\.1k](https://github.com/OWASP/Top10 \"Go to repository\")\n\n* Home [Home](https://owasp.org/Top10/2025/)\n  \n  Table of contents\n  \n    + [About This Release](https://owasp.org/Top10/2025/)\n    + [Main Project Page](https://owasp.org/Top10/2025/)\n    + [Getting Started](https://owasp.org/Top10/2025/)\n    + [Navigation](https://owasp.org/Top10/2025/)\n        \n        - [Top 10:2025 List](https://owasp.org/Top10/2025/)\n* [Introduction](https://owasp.org/Top10/2025/0x00_2025-Introduction/)\n* [About OWASP](https://owasp.org/Top10/2025/0x01_2025-About_OWASP/)\n* [What are Application Security Risks?\n](https://owasp.org/Top10/2025/0x02_2025-What_are_Application_Security_Risks/)\n* [Establishing a Modern Application Security Program](https://owasp.org/Top10/2025/0x03_2025-Establishing_a_Modern_Application_Security_Program/)\n* Top 10:2025 List\n  \n  Top 10:2025 List\n  \n    + [A01 Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/)\n    + [A02 Security Misconfiguration](https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/)\n    + [A03 Software Supply Chain Failures](https://owasp.org/Top10/2025/A03_2025-Software_Supply_Chain_Failures/)\n    + [A04 Cryptographic Failures](https://owasp.org/Top10/2025/A04_2025-Cryptographic_Failures/)\n    + [A05 Injection](https://owasp.org/Top10/2025/A05_2025-Injection/)\n    + [A06 Insecure Design](https://owasp.org/Top10/2025/A06_2025-Insecure_Design/)\n    + [A07 Authentication Failures](https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/)\n    + [A08 Software or Data Integrity Failures](https://owasp.\norg/Top10/2025/A08_2025-Software_or_Data_Integrity_Failures/)\n    + [A09 Security Logging and Alerting Failures](https://owasp.org/Top10/2025/A09_2025-Security_Logging_and_Alerting_Failures/)\n    + [A10 Mishandling of Exceptional Conditions](https://owasp.org/Top10/2025/A10_2025-Mishandling_of_Exceptional_Conditions/)\n* [Next Steps](https://owasp.org/Top10/2025/X01_2025-Next_Steps/)\n\nTable of contents\n\n* [About This Release](https://owasp.org/Top10/2025/)\n* [Main Project Page](https://owasp.org/Top10/2025/)\n* [Getting Started](https://owasp.org/Top10/2025/)\n* [Navigation](https://owasp.org/Top10/2025/)\n  \n    + [Top 10:2025 List](https://owasp.org/Top10/2025/)\n\n# OWASP Top 10:2025\n\nWelcome to the OWASP Top 10:2025 Release.\n\nThe OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications.\n\n## About This Release\n\nThis is the **2025** version of the OWASP Top 10.\nThis version includes updates based on the latest data and security trends.\n\n## Main Project Page\n\nThe [main project page](https://github.com/OWASP/www-project-top-ten) has information about older versions and metadata about this project.\n\n## Getting Started\n\nStart with the [Introduction](https://owasp.org/Top10/2025/0x00_2025-Introduction/) to learn about what's new in the 2025 version.\n\n### Top 10:2025 List\n\n1. [A01:2025 - Broken Access Control](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/)\n2. [A02:2025 - Security Misconfiguration](https://owasp.org/Top10/2025/A02_2025-Security_Misconfiguration/)\n3. [A03:2025 - Software Supply Chain Failures](https://owasp.org/Top10/2025/A03_2025-Software_Supply_Chain_Failures/)\n4. [A04:2025 - Cryptographic Failures](https://owasp.org/Top10/2025/A04_2025-Cryptographic_Failures/)\n5. [A05:2025 - Injection](https://owasp.org/Top10/2025/A05_2025-Injection/)\n6. [A06:2025 - Insecure Design](https://owasp.\norg/Top10/2025/A06_2025-Insecure_Design/)\n7. [A07:2025 - Authentication Failures](https://owasp.org/Top10/2025/A07_2025-Authentication_Failures/)\n8. [A08:2025 - Software or Data Integrity Failures](https://owasp.org/Top10/2025/A08_2025-Software_or_Data_Integrity_Failures/)\n9. [A09:2025 - Security Logging and Alerting Failures](https://owasp.org/Top10/2025/A09_2025-Security_Logging_and_Alerting_Failures/)\n10. [A10:2025 - Mishandling of Exceptional Conditions](https://owasp.org/Top10/2025/A10_2025-Mishandling_of_Exceptional_Conditions/)\n\n* * *\n\n**Note:** Translations will be added as they become available.\n\nMade with [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)"
+      ]
+    },
+    {
+      "url": "https://thecyberexpress.com/cisa-known-exploited-vulnerabilities-catalog-2",
+      "title": "Known Exploited Vulnerabilities (KEV) Catalog By CISA",
+      "publish_date": "2023-10-13",
+      "excerpts": [
+        "[The Cyber Express](https://thecyberexpress.com/)\n\nNo Result\n\nView All Result\n\n[Home](https://thecyberexpress.com) [Features](https://thecyberexpress.com/features/) [Cyber Warfare](https://thecyberexpress.com/features/cyber-warfare/)\n\n# CISA\u2019s Known Exploited Vulnerabilities Catalog: A Ray of Hope in the Dark Age of Ransomware\n\n## CISA has urged organizations and all federal agencies to strictly follow the Known Exploited Vulnerabilities catalog as a step against ransomware attacks.\n\nEditorial by [Editorial](https://thecyberexpress.com/author/editorial/)\n\n[October 13, 2023](https://thecyberexpress.com/cisa-known-exploited-vulnerabilities-catalog-2/)\n\nin [Cyber Warfare](https://thecyberexpress.com/features/cyber-warfare/) , [Firewall Daily](https://thecyberexpress.com/firewall-daily/)\n\n[0](https://thecyberexpress.com/cisa-known-exploited-vulnerabilities-catalog-2/)\n\n[Known Exploited Vulnerabilities](https://thecyberexpress.com/wp-content/uploads/2023/10/shutterstock_2010923726.jpg)\n\n...\n\ncom%2Fcisa-known-exploited-vulnerabilities-catalog-2%2F)  [](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fthecyberexpress.com%2Fcisa-known-exploited-vulnerabilities-catalog-2%2F&title=CISA%E2%80%99s%20Known%20Exploited%20Vulnerabilities%20Catalog%3A%20A%20Ray%20of%20Hope%20in%20the%20Dark%20Age%20of%20Ransomware)\n\nThe Cybersecurity and Infrastructure Security Agency (CISA) of the United States has taken yet another step to make vulnerability management easier. Along with the ongoing efforts around the Cybersecurity Awareness Month campaigns all throughout October, CISA has been regularly updating all the Known Exploited Vulnerabilities (KEV) in a catalog.\n\nThis Known Exploited Vulnerabilities catalog by CISA is meant to prevent vulnerability exploitation that makes and has made ransomware attacks and data encryption possible for threat actors. The KEV catalog outlines steps to mitigate [risks](https://thecyberexpress.\ncom/what-are-risks-in-cybersecurity/ \"risks\") faster and create clarity about vulnerabilities that may be lingering in legacy devices.\n\n### Known Exploited Vulnerabilities Catalog to Stop Ransomware\n\nKnown Exploited Vulnerabilities (Photo: [Cybersecurity](https://thecyberexpress.com/ \"Cybersecurity\") and Infrastructure Agency)\n\nAddressing the concern of known common vulnerabilities and exposures (CVE), CISA stated, \u201c\u2026.many organizations may be unaware that a vulnerability used by [ransomware](https://cyble.com/knowledge-hub/what-is-ransomware/ \"ransomware\") threat actors is present on their network.\u201d\n\n\u201cTo help organizations overcome this potential blind spot, the Cybersecurity and Infrastructure Security Agency (CISA) [established the Ransomware Vulnerability Warning Pilot](https://www.cisa."
+      ]
+    },
+    {
+      "url": "https://apify.com/parseforge/cisa-kev-scraper",
+      "title": "CISA KEV Known Exploited Vulnerabilities Scraper (parseforge/cisa-kev-scraper) Actor",
+      "publish_date": null,
+      "excerpts": [
+        "Bearer <YOUR_API_TOKEN>\"\n            ]\n        }\n    }\n}\n\n```\n\n## OpenAPI specification\n\n```json\n{\n    \"open"
+      ]
+    },
+    {
+      "url": "https://support.holmsecurity.com/knowledge/what-is-metasploit-exploit-database",
+      "title": "What is Metasploit Exploit Database?",
+      "publish_date": null,
+      "excerpts": [
+        "The Metasploit Framework maintains a large exploit database called the Metasploit Exploit Database (MSF-Exploits). This database <strong>contains a wide range of known vulnerabilities and associated exploit modules that can be used with Metasploit</strong>. These exploits cover various software, operating systems,"
+      ]
+    },
+    {
+      "url": "https://owasp.org/Top10/2025",
+      "title": "OWASP Top 10:2025",
+      "publish_date": null,
+      "excerpts": [
+        "logo\n\nOWASP Top 10:2025\n\nHome\n\nInitializing search\n\n[OWASP/Top10](https://github.com/OWASP/Top10 \"Go to repository\")\n\nlogo OWASP Top 10:2025\n\n[OWASP/Top10](https://github.com/OWASP/Top10 \"Go to repository\")\n\n* Home Home\n  \n  Table of contents\n  \n    + About This Release\n    + Main Project Page\n    + Getting Started\n    + Navigation\n        \n        - Top 10:2025 List\n* Introduction\n* About OWASP\n* What are Application Security Risks?\n* Establishing a Modern Application Security Program\n* Top 10:2025 List\n  \n  Top 10:2025 List\n  \n    + A01 Broken Access Control\n    + A02 Security Misconfiguration\n    + A03 Software Supply Chain Failures\n    + A04 Cryptographic Failures\n    + A05 Injection\n    + A06 Insecure Design\n    + A07 Authentication Failures\n    + A08 Software or Data Integrity Failures\n    + A09 Security Logging and Alerting Failures\n    + A10 Mishandling of Exceptional Conditions\n* Next Steps\n\nTable of contents\n\n* About This Release\n* Main Project Page\n* Getting Started\n* Navigation\n  \n    + Top 10:2025 List\n\n# OWASP Top 10:2025\n\nWelcome to the OWASP Top 10:2025 Release.\n\nThe OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications.\n\n## About This Release\n\nThis is the **2025** version of the OWASP Top 10. This version includes updates based on the latest data and security trends.\n\n## Main Project Page\n\nThe [main project page](https://github.com/OWASP/www-project-top-ten) has information about older versions and metadata about this project.\n\n## Getting Started\n\nStart with the Introduction to learn about what's new in the 2025 version.\n\n### Top 10:2025 List\n\n1. A01:2025 - Broken Access Control\n2. A02:2025 - Security Misconfiguration\n3. A03:2025 - Software Supply Chain Failures\n4. A04:2025 - Cryptographic Failures\n5. A05:2025 - Injection\n6. A06:2025 - Insecure Design\n7. A07:2025 - Authentication Failures\n8.\nA08:2025 - Software or Data Integrity Failures\n9. A09:2025 - Security Logging and Alerting Failures\n10. A10:2025 - Mishandling of Exceptional Conditions\n\n* * *\n\n**Note:** Translations will be added as they become available.\n\nMade with [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)"
+      ]
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/06/18/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "publish_date": "2026-06-18",
+      "excerpts": [
+        "BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s Known Exploited Vulnerabilities (KEV) Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.\n\nWhile BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria .\n\nAware of an exploited vulnerability not currently listed in the KEV Catalog?"
+      ]
+    },
+    {
+      "url": "https://phoenix.security/what-is-cisa-kev",
+      "title": "What is CISA KEV Known Exploited Vulnerability, and how to use it in prioritization?",
+      "publish_date": "2023-10-07",
+      "excerpts": [
+        "## blog\n\n# What is CISA KEV Known Exploited Vulnerability, and how to use it in prioritization?\n\nwhat is cisa kev\n\nFor the benefit of the cybersecurity community and network defenders\u2014and to help every organization better manage vulnerabilities and keep pace with threat activity\u2014CISA maintains the authoritative source of vulnerabilities exploited in the wild: the [Known Exploited Vulnerability (KEV) catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) .\n\n## What is the CISA KEV Catalog?\n\nThe KEV Catalog is a list of known vulnerabilities that cybercriminals have exploited in recent attacks. The catalog is maintained by CISA, which is a government agency responsible for cybersecurity and infrastructure security in the United States. The purpose of the catalog is to provide information to organizations and individuals about the vulnerabilities that are currently being targeted by cybercriminals, so they can take steps to protect themselves from these attacks.\n\n...\n\nThe two key takeaways for active exploitation are: the intent of the actor is to succeed in exploitation and the attack(s) occurred in real-time, or \u201cin the wild.\u201d\n\nEvents that do not constitute as active exploitation, in relation to the KEV catalog, include:\n\n* Scanning\n* Security research of an exploit\n* Proof of Concept (PoC)\n\nWhat Regulation is affected by CISA KEV\n\nWhile the CISA KEV is available worldwide only the USA has mandated the resolution of vulnerabilities within CISA KEV.\n\nNonetheless, CISA KEV is a great source of information to refer to when triaging and fixing vulnerabilities.\n\n\u201cAll federal civilian executive branch (FCEB) agencies are required to remediate vulnerabilities in the KEV catalog within prescribed timeframes under [Binding Operational Directive (BOD) 22-01](https://www.cisa.gov/binding-operational-directive-22-01) , Reducing the Significant Risk of Known Exploited Vulnerabilities."
+      ]
+    },
+    {
+      "url": "https://www.brightdefense.com/news/cis-v8-1-updates-for-nist-csf-2-0-and-cloud-security",
+      "title": "CIS v8.1 Updates For NIST CSF 2.0 And Cloud Security",
+      "publish_date": null,
+      "excerpts": [
+        "CIS v8.1 Updates For NIST CSF 2.0 And Cloud Security\nCIS Controls v8.1 is an iterative update to CIS Controls v8.0 that maps CIS Safeguards to NIST CSF 2.0, adds a Govern security function, revises asset classes"
+      ]
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/07/07/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "publish_date": "2026-07-07",
+      "excerpts": [
+        "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.\n\n* [CVE-2026-48908](https://www.cve.org/CVERecord?id=CVE-2026-48908) JoomShaper SP Page Builder Unrestricted Upload of File with Dangerous Type Vulnerability\n* [CVE-2026-55255](https://www.cve.org/CVERecord?id=CVE-2026-55255) Langflow Authorization Bypass Through User-Controlled Key Vulnerability\n* [CVE-2026-56290](https://www.cve.org/CVERecord?id=CVE-2026-56290) Joomlack Page Builder Improper Access Control Vulnerability\n\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\n\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    }
+  ],
+  "warnings": []
+}

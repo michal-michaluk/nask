@@ -1,0 +1,77 @@
+{
+  "nextId": 7,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research & write leaf 1: browser security model (7 files)",
+      "description": "Agent researches via exa + parallel (both engines, cross-checked) and writes: browser-security-model.md, same-origin-policy.md, content-security-policy.md, cors-and-cross-origin-sharing.md, subresource-integrity.md, cross-origin-isolation.md, cookie-security.md under TARGET. Plus _staging/research-log-leaf-1.md and _staging/sources-leaf-1.md. Acceptance: all 7 files exist, valid mermaid, no truncation markers, exact directive/header names, inline citations.",
+      "status": "pending",
+      "activeForm": "Researching & writing leaf 1 (browser security model)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322416328,
+      "updatedAt": 1787322416328
+    },
+    {
+      "id": "2",
+      "subject": "Research & write leaf 2: client-side web attacks (7 files)",
+      "description": "Agent researches via exa + parallel (both engines, cross-checked) and writes: xss.md, csrf.md, clickjacking.md, open-redirect.md, prototype-pollution.md, postmessage-security.md, defense-in-depth-headers.md under TARGET. Plus _staging/research-log-leaf-2.md and _staging/sources-leaf-2.md. Acceptance: all 7 files exist, valid mermaid, no truncation markers, exact attack class definitions, inline citations.",
+      "status": "pending",
+      "activeForm": "Researching & writing leaf 2 (client-side attacks)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322416328,
+      "updatedAt": 1787322416328
+    },
+    {
+      "id": "3",
+      "subject": "Research & write leaf 3: browser isolation & extensions (3 files)",
+      "description": "Agent researches via exa + parallel (both engines, cross-checked) and writes: remote-browser-isolation.md, browser-extension-security.md, supply-chain-security.md under TARGET. Plus _staging/research-log-leaf-3.md and _staging/sources-leaf-3.md. Acceptance: all 3 files exist, valid mermaid, no truncation markers, MV2/MV3 specifics verified, supply-chain incidents dated, inline citations.",
+      "status": "pending",
+      "activeForm": "Researching & writing leaf 3 (isolation & extensions)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322416329,
+      "updatedAt": 1787322416329
+    },
+    {
+      "id": "4",
+      "subject": "Research & write leaf 4: standards & testing (3 files)",
+      "description": "Agent researches via exa + parallel (both engines, cross-checked) and writes: owasp-web-security-testing-guide.md, portswigger-research.md, security-header-scanners.md under TARGET. Plus _staging/research-log-leaf-4.md and _staging/sources-leaf-4.md. Acceptance: all 3 files exist, valid mermaid, no truncation markers, WSTG version/test IDs verified, inline citations.",
+      "status": "pending",
+      "activeForm": "Researching & writing leaf 4 (standards & testing)",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322416329,
+      "updatedAt": 1787322416329
+    },
+    {
+      "id": "5",
+      "subject": "QA gates: mermaid validation, truncation check, accuracy spot-check",
+      "description": "Deterministic gates: (1) all 20 content files exist under TARGET with lowercase-kebab-case names; (2) grep for forbidden truncation markers (TODO, 'etc.', '...'); (3) validate every ```mermaid block parses (mermaid.parse via node+jsdom in /tmp scratch); (4) spot-read files and cross-check key facts (WSTG version, CSP directives, cookie attributes, MV3 timeline) against extracted official pages. Fix any issues found.",
+      "status": "pending",
+      "activeForm": "Running QA gates",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322416329,
+      "updatedAt": 1787322416329
+    },
+    {
+      "id": "6",
+      "subject": "Assemble README.md, sources-and-references.md, research-log.md; cleanup _staging",
+      "description": "Write TARGET/README.md (area index, TOC, glossary, quick links to all 20 files), merge _staging/sources-leaf-*.md into sources-and-references.md, merge _staging/research-log-leaf-*.md into research-log.md, then delete _staging/. Acceptance: 3 meta files complete and consistent with final file list.",
+      "status": "pending",
+      "activeForm": "Assembling meta files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787322416330,
+      "updatedAt": 1787322416330
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "nextId": 5,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research ICS/OT protocols (Modbus, DNP3, OPC-UA, IEC 61850, S7comm, BACnet, Profinet, EtherNet/IP)",
+      "description": "Research the 8 industrial protocols using BOTH exa search and parallel-cli web search, plus primary source extraction (modbus.org, dnp.org, opcfoundation.org). Load research skill references first (/Users/michal/.agents/skills/research/references/exa-search-instructions.md and parallel-web-search-instructions.md and parallel-web-extract-instructions.md). EXA_API_KEY is set in the environment; parallel-cli is at /Users/michal/.local/bin/parallel-cli (in PATH). Use curl for exa: POST https://api.exa.ai/search with header x-api-key: $EXA_API_KEY.\n\nFor EACH protocol gather EXACT technical details: Modbus TCP (port 502, MBAP header, function codes 0x01-0x17 including Read Coils 01, Read Discrete Inputs 02, Read Holding Registers 03, Read Input Registers 04, Write Single Coil 05, Write Single Register 06, Write Multiple Coils 0F, Write Multiple Registers 10), Modbus RTU (RS-485, CRC16, slave addressing, no auth/plaintext); DNP3 (port 20000, data link layer, transport, application layer, function codes, object groups, time sync, Secure Authentication SAv5); OPC-UA (port 4840, TCP, HTTPS/8443, binary UA-TCP, PubSub, security profiles None/Basic256Sha256/Aes256Sha256, certificates, information model, address space); IEC 61850 (MMS port 102, GOOSE layer 2 multicast, SV Sampled Values, SCL files, logical nodes); S7comm (port 102, ISO-TSAP, COTP, Siemens S7, PUT/GET, block types DB); BACnet (port 47808 UDP BACnet/IP, services, object types, device instance); PROFINET (EtherType 0x8892, Real-Time/IRT, DCP, port 34964); EtherNet/IP (CIP, TCP/UDP port 44818, EtherNet/IP encapsulation port 44818, CIP object model, implicit/explicit messaging). Also gather the COMMON WEAKNESSES: no authentication, no encryption, plaintext, lack of integrity, replay. Cross-check every claim across both engines and primary sources. Report findings as structured markdown per protocol with inline URLs. Save raw JSON/search notes under /Users/michal/.agents/knowledge/cryptography-cybersecurity/ics-ot-security/_research/ if possible, else include in report.",
+      "status": "pending",
+      "activeForm": "Researching ICS/OT protocols",
+      "metadata": {
+        "agentType": "Explore"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321220923,
+      "updatedAt": 1787321220923
+    },
+    {
+      "id": "2",
+      "subject": "Research ICS/OT standards & frameworks (IEC 62443, NIST SP 800-82, NIST CSF OT, CISA advisories, Purdue model)",
+      "description": "Research standards and frameworks using BOTH exa search and parallel-cli web search plus primary sources (isa.org IEC 62443 series page, csrc.nist.gov SP 800-82 Rev.3, cisa.gov ICS advisories). Load /Users/michal/.agents/skills/research/references/exa-search-instructions.md and parallel-web-search-instructions.md. EXA_API_KEY set; parallel-cli at /Users/michal/.local/bin/parallel-cli. Use curl POST https://api.exa.ai/search header x-api-key.\n\nGather EXACT details: IEC 62443 / ISA-62443 series — the full part list (ISA-62443-1-1 through 4-2, 3-3, 2-1, 2-4, 3-2, 4-1, 2-3 etc.), ISASecure certification levels, zones and conduits concept, Security Levels SL 0-4 definitions, Foundational Requirements FR1-FR7 (identification & auth, use control, system integrity, data confidentiality, restricted data flow, timely response to events, resource availability), maturity levels; NIST SP 800-82 Rev.3 (May 2023) — OT/ICS/SCADA scope, overlays, Purdue model reference, risk management, capabilities vs the CSF; NIST CSF 2.0 and its OT/ICS application (CSF for OT, functions Govern/Identify/Protect/Detect/Respond/Recover); CISA ICS advisories (format, CVSS, ICS-CERT/known exploited vulnerabilities, CISA free services); Purdue Enterprise Reference Architecture (PERA) — levels 0-5 (0 process, 1 basic control, 2 supervisory, 3 operations/site, 4 enterprise IT/business, 5 enterprise network/cloud), DMZ level 3.5, IT/OT boundary. Cross-check across engines. Report structured markdown with inline URLs.",
+      "status": "pending",
+      "activeForm": "Researching standards & frameworks",
+      "metadata": {
+        "agentType": "Explore"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321220923,
+      "updatedAt": 1787321220923
+    },
+    {
+      "id": "3",
+      "subject": "Research ICS/OT security tools & defense (GRASSMARLIN, Shodan, Zeek, Conpot, Snort/Suricata, network monitoring)",
+      "description": "Research defense tools using BOTH exa search and parallel-cli web search plus primary sources (github.com/nsacyber/GRASSMARLIN, conpot.org, zeek.org, snort.org, suricata.io, shodan.io). Load /Users/michal/.agents/skills/research/references/exa-search-instructions.md and parallel-web-search-instructions.md. EXA_API_KEY set; parallel-cli at /Users/michal/.local/bin/parallel-cli. Use curl POST https://api.exa.ai/search header x-api-key.\n\nGather EXACT details: GRASSMARLIN (NSA, passive network mapper, PCAP analysis, firmware fingerprinting, what it does, GitHub repo, limitations, alternatives like Dragonfly); Shodan ICS/OT exposure (search filters like port:502, product:Modbus, country, \"ICS\" facet, historical studies of exposed devices, Project Sonar correlation, CISA advisories on exposed OT); Zeek (Bro) ICS protocol parsers — DNP3, Modbus, S7, BACnet analyzers, ICSNPP plugins, what logs they produce; Conpot honeypot (ICS/SCADA honeypot, emulated protocols Modbus/S7/BACnet/IPMI/HTTP/SNMP, XML templates, deployment, Shodan-honeyscore); Snort/Suricata ICS rules (Snort3, Suricata, Emerging Threats Open rules for Modbus/DNP3/S7, Quickdraw SCADA IDS by Digital Bond, rule examples, SIDs); OT network monitoring (passive monitoring, SPAN/TAP, deep packet inspection, protocol-aware anomaly detection, baselining, deterministic vs IT traffic, where to deploy, commercial+open source). Cross-check across engines. Report structured markdown with inline URLs.",
+      "status": "pending",
+      "activeForm": "Researching defense tools",
+      "metadata": {
+        "agentType": "Explore"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321220923,
+      "updatedAt": 1787321220923
+    },
+    {
+      "id": "4",
+      "subject": "Research ICS/OT attack surface & threats (PLC/HMI attacks, Stuxnet/TRITON/Industroyer, IT/OT convergence, air-gap)",
+      "description": "Research attack surface and threats using BOTH exa search and parallel-cli web search plus primary sources (CISA advisories, MITRE ATT&CK for ICS, vendor advisories). Load /Users/michal/.agents/skills/research/references/exa-search-instructions.md and parallel-web-search-instructions.md. EXA_API_KEY set; parallel-cli at /Users/michal/.local/bin/parallel-cli. Use curl POST https://api.exa.ai/search header x-api-key.\n\nGather EXACT details: PLC compromise (logic injection, firmware, ladder logic modification, remote I/O, CVE examples, MITRE ATT&CK for ICS techniques T0833/T0878/T0886, ladder logic attacks); HMI attacks (web HMI CVEs, VNC default creds, screen hijacking, MITRE techniques); Stuxnet case study (2010, zero-days LNK CVE-2010-2568, WinCC hardcoded password, PLC rootkit on S7-300/S7-400, 417, URSA/BUCKSHOT, Natanz centrifuges, IR-1/IR-2); TRITON/TRISIS (2017, Schneider Electric Triconex TriStation Safety System, TRITON malware, CVE-2018-7522, safety instrumented system SIS, XENOTIME, Petro Rabigh Saudi Arabia); Industroyer/CRASHOVERRIDE (2016, Ukraine power grid, 4 payload components, IEC 60870-5-101/104, IEC 61850 GOOSE, OPC DA, wiper KillDisk, 2015 BlackEnergy); IT/OT convergence (attack surface expansion, remote access, ransomware on OT — Colonial Pipeline 2021, convergence risks and controls); air-gap gaps (air-gap bypass, USB, supply chain, acoustics/electromagnetic side channels, ProjectSauron, Agent.BTZ, Fanny, Brida, USBHarpoon, Ramsay). Cross-check across engines. Report structured markdown with inline URLs.",
+      "status": "pending",
+      "activeForm": "Researching attack surface & threats",
+      "metadata": {
+        "agentType": "Explore"
+      },
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787321220924,
+      "updatedAt": 1787321220924
+    }
+  ]
+}

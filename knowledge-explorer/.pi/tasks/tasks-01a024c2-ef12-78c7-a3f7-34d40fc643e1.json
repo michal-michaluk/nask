@@ -1,0 +1,65 @@
+{
+  "nextId": 6,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Research leaf 1: browser security model",
+      "description": "Research SOP, CSP, CORS, SRI, COOP/COEP/CORP, cookie attributes, sandboxing, site isolation using exa + parallel engines. Collect sources and exact directive/header details from official MDN/spec/OWASP docs.",
+      "status": "in_progress",
+      "activeForm": "Researching browser security model",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323237309,
+      "updatedAt": 1787323387934
+    },
+    {
+      "id": "2",
+      "subject": "Research leaf 2: client-side web attacks",
+      "description": "Research XSS (reflected/stored/DOM), CSRF, clickjacking, open redirect, prototype pollution, postMessage misuse, defense-in-depth headers (HSTS, XFO, Referrer-Policy, Permissions-Policy).",
+      "status": "pending",
+      "activeForm": "Researching client-side web attacks",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323237310,
+      "updatedAt": 1787323237310
+    },
+    {
+      "id": "3",
+      "subject": "Research leaf 3: browser isolation & extensions",
+      "description": "Research remote browser isolation, extension security model MV2/MV3, supply-chain risks in extensions and npm packages.",
+      "status": "pending",
+      "activeForm": "Researching browser isolation & extensions",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323237310,
+      "updatedAt": 1787323237310
+    },
+    {
+      "id": "4",
+      "subject": "Research leaf 4: web security standards & testing",
+      "description": "Research OWASP WSTG, PortSwigger research, browser devtools and security-header scanners.",
+      "status": "pending",
+      "activeForm": "Researching web security standards & testing",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323237311,
+      "updatedAt": 1787323237311
+    },
+    {
+      "id": "5",
+      "subject": "Write knowledge repository files",
+      "description": "Write per-leaf-topic .md files under TARGET (/Users/michal/.agents/knowledge/cryptography-cybersecurity/web-browser-security/) plus README.md, sources-and-references.md, research-log.md. Valid Mermaid diagrams, no truncation.",
+      "status": "pending",
+      "activeForm": "Writing knowledge repository files",
+      "metadata": {},
+      "blocks": [],
+      "blockedBy": [],
+      "createdAt": 1787323237311,
+      "updatedAt": 1787323237311
+    }
+  ]
+}

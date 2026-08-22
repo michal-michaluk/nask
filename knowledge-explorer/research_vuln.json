@@ -1,0 +1,78 @@
+{
+  "search_id": "search_c8f86fe1166ee17a735687520182265a",
+  "session_id": "session_c8f86fe1166ee17a735687520182265a",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://vulert.com/blog/category/epss-vs-cvss",
+      "title": "EPSS vs CVSS - Vulert",
+      "publish_date": null,
+      "excerpts": [
+        "[Vulert](https://vulert.com/blog/)\n\nOpen Source Security Blog\n\n[Vulert](https://vulert.com/blog/)\n\nOpen Source Security Blog\n\n* Home\n* [Vulnerability Scanner](https://vulert.com/abom \"Vulnerability Scanner\")\n* [Vulnerability DB](https://vulert.com/vuln-db \"Vulnerability DB\")\n* [Company](https://vulert.com/about-us \"Company\")\n\n \n\n# EPSS vs CVSS\n\n+ [Home](https://vulert.com/blog/)\n    + EPSS vs CVSS\n\n[](https://vulert.com/blog/epss-score-vulnerability-prioritization/)\n\n[EPSS](https://vulert.com/blog/category/epss/ \"View all posts in EPSS\") [CVSS](https://vulert.com/blog/category/cvss/ \"View all posts in CVSS\") [EPSS vs CVSS](https://vulert.com/blog/category/epss-vs-cvss/ \"View all posts in EPSS vs CVSS\") [Vulnerabilities](https://vulert.com/blog/category/vulnerabilities/ \"View all posts in Vulnerabilities\")\n\n#### [EPSS Explained \u2014 A Better Way to Prioritize Which Vulnerabilities to Fix First](https://vulert.com/blog/epss-score-vulnerability-prioritization/)\nA backlog with 1,000 vulnerable packages does not mean your team has 1,000 equally urgent fires. Some vulnerabilities have scary severity scores but almost no attacker interest. Others look \u201cmedium\u201d\u2026\n\n[Uncategorized](https://vulert.com/blog/category/uncategorized/ \"View all posts in Uncategorized\") [CVE](https://vulert.com/blog/category/cve/ \"View all posts in CVE\") [Cybersecurity](https://vulert.com/blog/category/cybersecurity/ \"View all posts in Cybersecurity\") [Open Source](https://vulert.com/blog/category/open-source/ \"View all posts in Open Source\") [SCA Addresses](https://vulert.com/blog/category/sca-addresses/ \"View all posts in SCA Addresses\") [Vulert](https://vulert.com/blog/category/vulert/ \"View all posts in Vulert\")\n\n#### [Urgent Security Roundup: Critical Open Source CVEs You Should Patch Now](https://vulert.com/blog/critical-open-source-cves-security-roundup/ \"Permalink to: Urgent Security Roundup: Critical Open Source CVEs You Should Patch Now\")\n\n[](https://vulert.\ncom/blog/critical-open-source-cves-security-roundup/)\n\n[Vulert](https://vulert.com/blog/)\n\nOpen Source Security Blog\n\n* [](https://www.facebook.com/vulertOfficial)\n* [](https://twitter.com/vulert_official)\n* [](https://www.linkedin.com/company/vulert)\n\nSearch for:"
+      ]
+    },
+    {
+      "url": "https://osv.dev/?accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE2NzM5MjA5MjEsImZpbGVHVUlEIjoidWJQaXQyTlNoSE1DeWtLWiIsImlhdCI6MTY3MzkyMDYyMSwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwidXNlcklkIjo2MjMyOH0.zprXrnS836Ms2LhAJBFR_pgPBDApmCqgseBtzghAq9E",
+      "title": "OSV - Open Source Vulnerabilities",
+      "publish_date": null,
+      "excerpts": [
+        "... Open Source\n\nAn open, precise, and distributed approach to producing and consuming vulnerability information for\nopen\nsource.\n\n[search Search Vulnerability Database](/list) [Use the API](#use-the-api)\n\n[Vulnerability Scanner](#use-vulnerability-s"
+      ]
+    },
+    {
+      "url": "https://nvd.nist.gov/general/news/cisa-exploit-catalog",
+      "title": "Known Exploited Vulnerabilities",
+      "publish_date": null,
+      "excerpts": [
+        "...  added information to its CVE detail pages to identify vulnerabilities appearing in CISA\u2019s Known Exploited Vulnerabilities (KEV) Catalog. CVE appearing in the catalog will now contain a text reference and a hyperlink to the catalog. CVE not\nappea"
+      ]
+    },
+    {
+      "url": "https://osv.dev/",
+      "title": "OSV - Open Source Vulnerabilities",
+      "publish_date": null,
+      "excerpts": [
+        "OSV logo OSV logo\n\n* Vulnerability Database\n* Blog\n* [FAQ](https://google.github.io/osv.dev/faq/)\n* [Docs](https://google.github.io/osv.dev/)\n    + arrow\\_forward search\n    + light\\_mode dark\\_mode\n    + [Github Logo](https://github.com/google/osv.dev)\n\n# A distributed vulnerability database for Open Source\n\nAn open, precise, and distributed approach to producing and consuming vulnerability information for\nopen\nsource.\n\nsearch Search Vulnerability Database Use the API\n\nVulnerability Scanner Remediation Tools GitHub Workflows\n\n## OSV schema\n\nAll advisories in this database use the [OpenSSF OSV format](https://ossf.github.io/osv-schema/) , which\nwas developed in collaboration with open source communities.\n\nThe OSV schema provides a human and machine readable data format to\ndescribe vulnerabilities in a way that precisely maps to open source\npackage versions or commit hashes.\n\n```\n{\n  \"schema_version\": \"1.7.4\",\n  \"id\": \"GHSA-c3g4-w6cv-6v7h\",\n  \"modified\": \"2022-04-01T13:56:42Z\",\n\"published\": \"2022-04-01T13:56:42Z\",\n  \"aliases\": [ \"CVE-2022-27651\" ],\n  \"summary\": \"Non-empty default inheritable capabilities for linux container in Buildah\",\n  \"details\": \"A bug was found in Buildah where containers were created ...\",\n  \"affected\": [\n    {\n      \"package\": {\n        \"ecosystem\": \"Go\",\n        \"name\": \"github.com/containers/buildah\"\n      },\n      \"ranges\": [\n        {\n          \"type\": \"SEMVER\",\n          \"events\": [\n            {\n              \"introduced\": \"0\"\n            },\n            {\n              \"fixed\": \"1.25.0\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"type\": \"WEB\",\n      \"url\": \"https://github.com/containers/buildah/commit/...\"\n    },\n    {\n      \"type\": \"PACKAGE\",\n      \"url\": \"https://github.com/containers/buildah\"\n    }\n  ]\n}\n```\n\n[OSV Schema](https://ossf.github.io/osv-schema/) [Blog post](https://security.googleblog.com/2021/06/announcing-unified-vulnerability-schema.html)\n\n## Data sources\nThis infrastructure serves as an aggregator of vulnerability databases\nthat have adopted the [OSV schema](https://ossf.github.io/osv-schema/) , including [GitHub Security Advisories](https://github.com/github/advisory-database) , [PyPA](https://github.com/pypa/advisory-database) , [RustSec](https://github.com/RustSec/advisory-db) , and [Global Security Database](https://github.com/cloudsecurityalliance/gsd-database) , and\nmore.\n\n[Learn more](https://google.github.io/osv.dev/data/)\n\n## Use the API\n\nAn easy-to-use API is available to query for all known vulnerabilities\nby either a commit hash, or a package version.\n\n### Query by commit hash\n\n```\ncurl -d \\\n  '{\"commit\": \"6879efc2c1596d11a6a6ad296f80063b558d5e0f\"}' \\\n  \"https://api.osv.dev/v1/query\"\n```\n\ncontent\\_copy\n\n### Query by version number\n\n```\ncurl -d \\\n  '{\"version\": \"2.4.1\",\n    \"package\": {\"name\": \"jinja2\", \"ecosystem\": \"PyPI\"}}' \\\n  \"https://api.osv.dev/v1/query\"\n```\n\ncontent\\_copy\n\n[API Documentation](https://google.github.\n\n...\n\ncom/google/osv-scanner) to scan your container images for known vulnerabilities.\n\n### Scan container image\n\n```\nosv-scanner scan image --serve alpine:3.12\n```\n\ncontent\\_copy\n\nScreenshot of container scan HTML output\n\n## GitHub Workflows\n\nOSV-Scanner also provides reusable GitHub workflows that can be easily\nintegrated into CI/CD pipelines to provide continuous vulnerability scanning coverage. This can scan\nnewly added dependencies in pull requests for introduced vulnerabilities, as well as perform regular\nvulnerability scans for the entire project.\n\nScreenshot of OSV-Scanner GitHub Action\n\n[Learn more](https://google.github.io/osv-scanner/github-action/)\n\n## Open source\n\nThis "
+      ]
+    },
+    {
+      "url": "https://www.picussecurity.com/resource/blog/what-is-kev-known-exploited-vulnerabilities-catalog",
+      "title": "What Is Known Exploited Vulnerabilities Catalog (KEV)?",
+      "publish_date": "2026-05-15",
+      "excerpts": [
+        "|**CVSS** |Theoretical severity |Vendor and community scoring |Measure the technical impact and severity of a vulnerability |\n|**EPSS** |Probability of future exploitation |Machine learning on threat intelligence and internet scanning |Predict how likely a vulnerability is to be exploited in the near future |\n|**KEV** |Confirmed real-world exploitation |Incident reports, threat intelligence, verified campaigns |Identify which vulnerabilities are currently or have been actively exploited |\n|**LEV** |Probability of past exploitation |Retrospective analysis of EPSS and observed exploit data |Estimate the likelihood that a vulnerability has already been exploited |\n CVSS reflects theoretical severity. EPSS estimates the likelihood of future exploitation. LEV looks backward to assess the probability of past exploitation. KEV offers a binary view based on confirmed real-world abuse. Together, they provide a broader perspective from potential to proven risk."
+      ]
+    },
+    {
+      "url": "https://nvd.nist.gov/General/News/cisa-exploit-catalog",
+      "title": "Known Exploited Vulnerabilities",
+      "publish_date": null,
+      "excerpts": [
+        "...  added information to its CVE detail pages to identify vulnerabilities appearing in CISA\u2019s Known Exploited Vulnerabilities (KEV) Catalog. CVE appearing in the catalog will now contain a text reference and a hyperlink to the catalog. CVE not\nappea"
+      ]
+    },
+    {
+      "url": "https://test.osv.dev/",
+      "title": "OSV - Open Source Vulnerabilities",
+      "publish_date": null,
+      "excerpts": [
+        "OSV logo OSV logo\n\n* Vulnerability Database\n* Blog\n* [FAQ](https://google.github.io/osv.dev/faq/)\n* [Docs](https://google.github.io/osv.dev/)\n    + arrow\\_forward search\n    + light\\_mode dark\\_mode\n    + [Github Logo](https://github.com/google/osv.dev)\n\n# A distributed vulnerability database for Open Source\n\nAn open, precise, and distributed approach to producing and consuming vulnerability information for\nopen\nsource.\n\nsearch Search Vulnerability Database Use the API\n\nVulnerability Scanner Remediation Tools GitHub Workflows\n\n## OSV schema\n\nAll advisories in this database use the [OpenSSF OSV format](https://ossf.github.io/osv-schema/) , which\nwas developed in collaboration with open source communities.\n\nThe OSV schema provides a human and machine readable data format to\ndescribe vulnerabilities in a way that precisely maps to open source\npackage versions or commit hashes.\n\n```\n{\n  \"schema_version\": \"1.7.4\",\n  \"id\": \"GHSA-c3g4-w6cv-6v7h\",\n  \"modified\": \"2022-04-01T13:56:42Z\",\n\"published\": \"2022-04-01T13:56:42Z\",\n  \"aliases\": [ \"CVE-2022-27651\" ],\n  \"summary\": \"Non-empty default inheritable capabilities for linux container in Buildah\",\n  \"details\": \"A bug was found in Buildah where containers were created ...\",\n  \"affected\": [\n    {\n      \"package\": {\n        \"ecosystem\": \"Go\",\n        \"name\": \"github.com/containers/buildah\"\n      },\n      \"ranges\": [\n        {\n          \"type\": \"SEMVER\",\n          \"events\": [\n            {\n              \"introduced\": \"0\"\n            },\n            {\n              \"fixed\": \"1.25.0\"\n            }\n          ]\n        }\n      ]\n    }\n  ],\n  \"references\": [\n    {\n      \"type\": \"WEB\",\n      \"url\": \"https://github.com/containers/buildah/commit/...\"\n    },\n    {\n      \"type\": \"PACKAGE\",\n      \"url\": \"https://github.com/containers/buildah\"\n    }\n  ]\n}\n```\n\n[OSV Schema](https://ossf.github.io/osv-schema/) [Blog post](https://security.googleblog.com/2021/06/announcing-unified-vulnerability-schema.html)\n\n## Data sources\nThis infrastructure serves as an aggregator of vulnerability databases\nthat have adopted the [OSV schema](https://ossf.github.io/osv-schema/) , including [GitHub Security Advisories](https://github.com/github/advisory-database) , [PyPA](https://github.com/pypa/advisory-database) , [RustSec](https://github.com/RustSec/advisory-db) , and [Global Security Database](https://github.com/cloudsecurityalliance/gsd-database) , and\nmore.\n\n[Learn more](https://google.github.io/osv.dev/data/)\n\n## Use the API\n\nAn easy-to-use API is available to query for all known vulnerabilities\nby either a commit hash, or a package version.\n\n### Query by commit hash\n\n```\ncurl -d \\\n  '{\"commit\": \"6879efc2c1596d11a6a6ad296f80063b558d5e0f\"}' \\\n  \"https://api.osv.dev/v1/query\"\n```\n\ncontent\\_copy\n\n### Query by version number\n\n```\ncurl -d \\\n  '{\"version\": \"2.4.1\",\n    \"package\": {\"name\": \"jinja2\", \"ecosystem\": \"PyPI\"}}' \\\n  \"https://api.osv.dev/v1/query\"\n```\n\ncontent\\_copy\n\n[API Documentation](https://google.github.\n\n...\n\ncom/google/osv-scanner) to scan your container images for known vulnerabilities.\n\n### Scan container image\n\n```\nosv-scanner scan image --serve alpine:3.12\n```\n\ncontent\\_copy\n\nScreenshot of container scan HTML output\n\n## GitHub Workflows\n\nOSV-Scanner also provides reusable GitHub workflows that can be easily\nintegrated into CI/CD pipelines to provide continuous vulnerability scanning coverage. This can scan\nnewly added dependencies in pull requests for introduced vulnerabilities, as well as perform regular\nvulnerability scans for the entire project.\n\nScreenshot of OSV-Scanner GitHub Action\n\n[Learn more](https://google.github.io/osv-scanner/github-action/)\n\n## Open source\n\nThis "
+      ]
+    },
+    {
+      "url": "https://buaq.net/go-404964.html",
+      "title": "CVSS v4.0: The Practical Field Guide for Vulnerability Management",
+      "publish_date": null,
+      "excerpts": [
+        "# Low EPSS, not in KEV - no exploitation evidence  \n        return \"E:U\"  \n# Example: Enrich a list of CVEs from your scanner  \ncves_from_scanner = [  \n    \"CVE-2021-44228\",  # Log4Shell  \n    \"CVE-2023-4966\",   # CitrixBleed  \n    \"CVE-2023-34362\",  # MOVEit SQLi  \n    \"CVE-2024-21762\",  # FortiOS SSL VPN  \n    \"CVE-2025-32433\",  # Erlang/OTP SSH  \n]  \nkev = load_kev()  \nepss = load_epss(cves_from_scanner)  \nprint(f\"{'CVE':<20} {'KEV':>5} {'EPSS':>8} {'E Value':<10}\")  \nprint(\"-\" * 50)  \nfor cve in cves_from_scanner:  \n    in_kev = \"YES\" if cve in kev else \"NO\"  \n    epss_score = epss.get(cve, 0.0)  \n    e_value = determine_exploit_maturity(cve, kev, epss)  \n    print(f\"{cve:<20} {in_kev:>5} {epss_score:>8.4f} {e_value:<10}\")\n```\n\n### EPSS \u2014 The Probabilistic Complement to CVSS\n\nThe **Exploit Prediction Scoring System (EPSS)** is a machine learning model maintained by FIRST.org that predicts the probability of a CVE being exploited in the wild within 30 days."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    }
+  ],
+  "warnings": []
+}
