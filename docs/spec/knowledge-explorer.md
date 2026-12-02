@@ -47,7 +47,7 @@ czatu klienckiego + niezbędne narzędzia: custom tool `rag_search` i `read`).
 - pi SDK: `@earendil-works/pi-coding-agent` (`createAgentSession`, `defineTool`,
   `systemPromptOverride`, `extensionFactories` — zweryfikowane w dist typach)
 - Custom agent pi: `.pi/agents/consultant.md` (w repo; format agentów pi-subagents:
-  `~/.pi/agent/git/github.com/michal-michaluk/pi-subagents/src/custom-agents.ts`)
+  `~/.pi/agent/npm/node_modules/@michal-michaluk/pi-subagents/src/custom-agents.ts`)
 
 ### Business Rules
 
