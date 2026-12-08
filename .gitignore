@@ -71,6 +71,9 @@ tmp/
 # Agent scaffolding cache
 .agents/
 
+# playwright-cli session dumps (console logs, page snapshots) — tool state, not source
+.playwright-cli/
+
 # Pi runtime task tracking
 .pi/tasks/
 
