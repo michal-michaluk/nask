@@ -82,3 +82,6 @@ tmp/
 .parcel-cache/
 .eslintcache
 *.local
+
+# screen recordings — demo output, never source
+*.webm
